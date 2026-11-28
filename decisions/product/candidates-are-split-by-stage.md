@@ -6,7 +6,7 @@ description: "Licence-register places without a known website wait on their own 
 
 **Date:** 2026-11-27
 **Status:** Decided
-**Executed:** 2026-11-27, built and committed; not yet on the home server
+**Executed:** 2026-11-28, v0.1.24 on the home server (built 27.11)
 **Area:** Sourcing
 
 ---

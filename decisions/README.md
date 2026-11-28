@@ -58,7 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
-| [[decisions/product/candidates-are-split-by-stage]] | Licence-register places without a website wait on Lista zezwoleń; Kandydaci shows only candidates with a website, from either source; a place moves by itself when its website is found | Decided and built 27.11 |
+| [[decisions/product/a-chains-branch-page-can-be-a-places-site]] | A page below a site's homepage that gives the register's address makes the place a location of that site, only on a domain carrying the place's name whose homepage reads as a venue; directory, press and blog pages never count | Decided 28.11, built v0.1.25–v0.1.27 |
+| [[decisions/product/a-site-that-refuses-unibot-is-noted-not-missed]] | A place's own site that refuses UNIbot (robots.txt, TDM) gets its own note and is never retried; other refusing sites are counted in the miss note | Decided 28.11, built v0.1.25 |
+| [[decisions/product/candidates-are-split-by-stage]] | Licence-register places without a website wait on Lista zezwoleń; Kandydaci shows only candidates with a website, from either source; a place moves by itself when its website is found | Decided 27.11, on the home server 28.11 (v0.1.24) |
 | [[decisions/product/a-page-drawn-by-javascript-is-read-from-its-published-menu]] | A menu page whose visible text is unusable or has no number is read from its schema.org menu, sections as headings; with neither, the read fails visibly and nothing is sent | Decided and built 27.11 |
 | [[decisions/product/a-menu-on-a-qr-menu-vendors-page-is-the-venues-own]] | A menu on a QR-menu vendor's page (ChoiceQR, eatbu, UpMenu) is the venue's own; the vendor page is the website only when the venue has none; never publish a vendor's full card or price list | Decided 27.11, standing rule |
 | [[decisions/product/a-rotating-menu-is-checked-more-often]] | A venue whose card rotates gets its own refresh interval (7–90 days, empty = 28; Taproom 7); the refresh runs daily and counts calendar days | Decided and built 26.11 |
