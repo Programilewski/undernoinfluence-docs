@@ -58,6 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/a-social-post-lists-venues-north-to-south]] | A post listing venues orders them north to south, numbered to match the pins on its cover map; never alphabetical, never by a score | Decided 30.11, standing rule for posts |
+| [[decisions/product/a-social-post-needs-five-venues]] | A district × category post is made only with at least five active venues; the site's pages still index from three | Decided 30.11, standing rule for posts |
+| [[decisions/product/a-social-post-names-no-brand]] | Posts follow the site: no brand, label or logo; a line is its style with a count, only a shared recipe is named | Decided 30.11, standing rule for posts |
 | [[decisions/product/a-menu-with-no-drinks-yet-is-checked-again]] | A read menu without a venue where no line could count is checked again every 28 days, after venues' menus in the daily batch; "no alcohol-free drinks" is no longer a rejection reason | Decided 29.11, on the home server (v0.1.29) |
 | [[decisions/product/a-menus-verdict-says-what-to-do-next]] | Verdicts read "Ma napój bezalkoholowy", "Czeka na decyzje", "Na razie brak napojów"; a venue is still created from its menu, Biblioteka menu says why, and "Utwórz lokale" skips menus with nothing to add; deciding lines before the venue exists held in reserve | Decided 29.11, on the home server (v0.1.29) |
 | [[decisions/product/a-model-does-not-pick-a-places-site-from-search-results]] | Source B keeps its rules for choosing a place's site: Haiku measured on 40 misses and 15 hits found no readable site they miss; no scraping of Brave's web page; a short name with a sign (U&MI) is found written without it | Decided 29.11, name fix on the home server (v0.1.28) |
