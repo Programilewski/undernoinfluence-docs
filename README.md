@@ -77,7 +77,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-01 |
 | [v1.md](roadmap/v1.md) | V1, Data Authority MVP: what it is and what is exposed at launch. | 2026-08-27 |
 | [v2.md](roadmap/v2.md) | V2, Engagement and Trust Loop: features and entry triggers. | ≤ 2026-09-22 |
-| [v3.md](roadmap/v3.md) | V3, Expansion and Monetisation: the entry gate and features. | ≤ 2026-09-22 |
+| [v3.md](roadmap/v3.md) | V3, Expansion and Monetisation: the entry gate and features. | 2026-12-01 |
 
 ### `product/` — What the product is
 
@@ -146,7 +146,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [README.md](business/README.md) | Business documentation folder: what each file covers. | 2026-05-13 |
 | [brd.docx](business/brd.docx) | The business requirements document as Word. | ≤ 2026-09-22 |
 | [brd.html](business/brd.html) | The business requirements document rendered as HTML. | ≤ 2026-09-22 |
-| [brd.md](business/brd.md) | Business requirements document v1.0, 19.06. | ≤ 2026-09-22 |
+| [brd.md](business/brd.md) | Business requirements document v1.0, 19.06. | 2026-12-01 |
 | [competitors.md](business/competitors.md) | Competitor and positioning notes. Draft. | 2026-05-13 |
 | [Growth Strategy.md](business/Growth%20Strategy.md) | Growth channels that run without ongoing effort. Contradicts some superseded records. | ≤ 2026-09-22 |
 | [metrics.md](business/metrics.md) | Business metrics. Empty template; the event catalogue in the journals is what exists. | 2026-08-18 |
