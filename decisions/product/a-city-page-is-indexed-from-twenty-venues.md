@@ -6,7 +6,7 @@ description: "A city's landing page is indexed and in the sitemap only from 20 a
 
 **Date:** 2026-12-01
 **Status:** Decided by Paweł, 01.12: "City indexing gate, make it 20"
-**Executed:** no — phase 6 of the 01.12 plan
+**Executed:** yes, v0.1.37 (01.12): `uni.min_venues_for_indexable_city` = 20, `SeoCluster::cityIsIndexable`; the city page and its city × category pages are noindex, follow below it and left out of the sitemap (CityGateAndPagesTest).
 **Area:** UI/UX | Venues
 
 ---

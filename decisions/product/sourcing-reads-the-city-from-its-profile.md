@@ -6,7 +6,7 @@ description: "Nothing in the code names a city: every city-specific fact sourcin
 
 **Date:** 2026-12-01
 **Status:** Decided by Paweł, 01.12: "I don't see a fit for classes that have a city name in them, it should be general"
-**Executed:** partly — 2026-12-01, `v0.1.32` on the home server: city profiles, every Warsaw spot in sourcing, Wesoła, the district's TERYT code, `search`, `uni.sourcing.brightdata` and `uni.sourcing.site_search`, the `Geocoder` role; the website check still inside `LicenceList` (phase 3) and the phase 5 names (`$views30d`, `geocode_gugik`, `$krs`) remain
+**Executed:** partly — 2026-12-01, `v0.1.32` on the home server: city profiles, every Warsaw spot in sourcing, Wesoła, the district's TERYT code, `search`, `uni.sourcing.brightdata` and `uni.sourcing.site_search`, the `Geocoder` role; the rest on 01.12: the website check moved to `PlaceSiteCheck` (v0.1.34), the searches behind `WebSearch`/`WebSearches` (v0.1.35), and the phase 5 names (`$recentViews`, `geocode`, `$krsNumber`, v0.1.36). Executed.
 **Area:** Sourcing | Data Model
 
 ---

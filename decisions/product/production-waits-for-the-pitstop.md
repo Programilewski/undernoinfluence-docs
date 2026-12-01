@@ -6,7 +6,7 @@ description: "The first production deploy waits for the seven-phase plan of 01.1
 
 **Date:** 2026-12-01
 **Status:** Decided by Paweł, 01.12: "prod after phase 7"
-**Executed:** no — the plan is the task
+**Executed:** the seven phases are built and on the home server, 01.12: v0.1.32 (1), v0.1.33 (2), v0.1.34 (3), v0.1.35 (4), v0.1.36 (5), v0.1.37 (6), v0.1.38 (7). Left before production: Paweł's look at the phase 7 copy and the district phrases on the home server, the DuckDB role run on the home server, and the Overture import measured there.
 **Area:** Release
 
 ---
