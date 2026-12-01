@@ -6,7 +6,7 @@ description: "When Wyodrębnij reads a menu, every branded line without a certai
 
 **Date:** 2026-12-01
 **Status:** Decided by Paweł, 01.12: "I want the process to be as automatic as possible"; "what counts as matched, do as recommended, ai limit keep 5$, house drinks with no ai answer"
-**Executed:** no — phase 2 of the 01.12 plan
+**Executed:** 2026-12-01, `v0.1.33` on the home server: `CheckMenuLines` / `CheckMenuLinesAction`, `menu_lines.ai_check`, the venue gate removed from `queueFor`, $5 a day counting both, "Przygotuj odpowiedzi AI" on Biblioteka menu for menus read before
 **Area:** Sourcing | Catalogue
 
 ---
