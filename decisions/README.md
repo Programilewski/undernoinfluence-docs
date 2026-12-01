@@ -52,12 +52,19 @@ Adopted 2026-09-16.
 | ADR-009 | [[decisions/adr/ADR-009 AI Scraping Protection]] | Decided: 4-layer protection, implemented |
 | ADR-010 | [[decisions/adr/ADR-010-migration-squash]] | Decided: one migration per table, 27 files; **revisited 12.09** — schema dump deleted, five later migrations folded in, test guards it |
 | ADR-011 | [[decisions/adr/ADR-011-reserved-top-level-paths]] | Decided: static top-level paths reserved; a city slug may not take one, guarded at the model and by a test that walks the router |
-| ADR-012 | [[decisions/adr/ADR-012-automated-venue-sourcing]] | Decided 11.11: candidates found and menus read automatically (Brave, Warsaw permit list), first-party only, opt-outs honoured; nothing publishes without approval. Supersedes ADR-002's manual enrichment. **Amended 01.12:** Google through Bright Data as a second search for both sources (templates carry an engine; source B's Brave misses), results never stored, 4,500 requests a month at most (`v0.1.31`); Bing measured (+2 sites in 40, 54 s a query) and kept off |
+| ADR-012 | [[decisions/adr/ADR-012-automated-venue-sourcing]] | Decided 11.11: candidates found and menus read automatically (Brave, Warsaw permit list), first-party only, opt-outs honoured; nothing publishes without approval. Supersedes ADR-002's manual enrichment. **Amended 01.12:** Google through Bright Data as a second search for both sources (templates carry an engine; source B's Brave misses), results never stored, 4,500 requests a month at most (`v0.1.31`); Bing measured (+2 sites in 40, 54 s a query) and kept off · **Amended 01.12:** Overture as a source of places, a list's website checked before any search |
 
 ## Product Decisions
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/production-waits-for-the-pitstop]] | The first production deploy waits for the seven-phase plan of 01.12; migrations stay editable until then | Decided 01.12, the plan is the task |
+| [[decisions/product/a-second-city-opens-when-warsaws-lists-are-exhausted]] | A second city opens when Warsaw's lists are exhausted, not on claims or traffic; Kraków, Trójmiasto, Wrocław, Poznań | Decided 01.12, standing rule |
+| [[decisions/product/a-city-page-is-indexed-from-twenty-venues]] | A city page is indexed and in the sitemap only from 20 active venues; districts keep 3 | Decided 01.12, phase 6 |
+| [[decisions/product/sourcing-reads-the-city-from-its-profile]] | City facts (postal codes, names, search location, sourcing on/off) live in a config profile; the code names no city; fixes Wesoła | Decided 01.12, phase 1 |
+| [[decisions/product/ai-answers-are-ready-when-a-menu-is-read]] | AI prepares every non-certain branded line at Wyodrębnij: a check without search first, then searched lookups; $5 a day; none for house drinks | Decided 01.12, phase 2 |
+| [[decisions/product/a-place-is-one-candidate-however-many-lists-name-it]] | Every list is imported as place_listings and merged by itself into one candidate per place; a list's website is only a hint | Decided 01.12, phase 3 |
+| [[decisions/product/full-bar-permit-places-are-searched-first]] | Brave searches full-bar permit places first, then other permits, then places without one; nothing excluded | Decided 01.12, phase 3 |
 | [[decisions/product/a-social-post-lists-venues-north-to-south]] | A post listing venues orders them north to south, numbered to match the pins on its cover map; never alphabetical, never by a score | Decided 30.11, standing rule for posts |
 | [[decisions/product/a-social-post-needs-five-venues]] | A district × category post is made only with at least five active venues; the site's pages still index from three | Decided 30.11, standing rule for posts |
 | [[decisions/product/a-social-post-names-no-brand]] | Posts follow the site: no brand, label or logo; a line is its style with a count, only a shared recipe is named | Decided 30.11, standing rule for posts |

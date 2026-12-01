@@ -103,7 +103,7 @@ No tool in Poland today maps verified, depth-scored NoLo offerings to venue disc
 
 ### Phase Gate to V2
 
-V2 (owner self-service + monetization) unlocks when: Warsaw has ≥100 venues, ≥30 are claimed, and there are ≥3 organic inbound requests from venues in a second Polish city.
+V2 (owner self-service + monetization) unlocks when: Warsaw has ≥100 venues, ≥30 are claimed, and there are ≥3 organic inbound requests from venues in a second Polish city. *(01.12.2026: the second city is no longer tied to this gate, see [[decisions/product/a-second-city-opens-when-warsaws-lists-are-exhausted]].)*
 
 ---
 
@@ -254,7 +254,7 @@ There is no direct Polish competitor for verified NoLo venue discovery. Indirect
 | Inaccuracy report (public UI) | Backend model ready; no public form in V1 | V1.5 |
 | Venue claim form (owner self-service) | Email-only for first 20–30 owners | V2 |
 | Owner analytics dashboard | No owners yet; no data to show | V2 |
-| Multi-city support (Kraków, Gdańsk etc.) | Warsaw only; flip via env flag when ready | V2+ |
+| Multi-city support (Kraków, Gdańsk etc.) | Warsaw only; flip via env flag when ready. *Superseded 2026-12-01: a second city opens when Warsaw's lists are exhausted, see [[decisions/product/a-second-city-opens-when-warsaws-lists-are-exhausted]]* | V2+ |
 | Venue photos | Columns exist; Filament wiring not complete | V2 |
 | Custom drink photos | Placeholder divs live; S3 wiring not complete | V2 |
 | Opening hours display | Data model incomplete; call venue for now | V2 |

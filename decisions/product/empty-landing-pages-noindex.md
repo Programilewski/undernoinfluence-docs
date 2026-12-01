@@ -3,6 +3,7 @@
 **Date:** 2026-08-14
 **Status:** Decided
 **Executed:** yes — verified in the code 2026-09-14
+**Superseded:** 2026-12-01 in part by [[decisions/product/a-city-page-is-indexed-from-twenty-venues]] — a city page is indexed from 20 active venues, not from its first; empty pages are still noindexed, not 404
 **Area:** UI/UX | Venues | Analytics
 
 ---

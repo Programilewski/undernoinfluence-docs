@@ -2,7 +2,7 @@
 description: "The backlog: every open item, sorted into Launch, After launch, V2 and V3."
 version: 1.1
 owner: Paweł Milewski
-updated: 2026-11-30
+updated: 2026-12-01
 status: living — the single list of what has not been done
 ---
 
@@ -32,6 +32,7 @@ Everything here is checkable. The last section says how to regenerate the list, 
 
 | Item | Why it can't wait | Source |
 |---|---|---|
+| **⏳ The pitstop, phases 1–7, before production** (decided 01.12). (1) Sourcing for any city: city profiles, the six Warsaw spots, venues created in their own city, Wesoła's 05-07x, `brave_content` → `search`, sourcing indexes, District/SourcingSearch factories, Kraków tests. (2) AI answers at Wyodrębnij: no venue gate, a check without search per menu, $5 a day. (3) Listings and merging; the home server's 2,612 places moved with their state; full-bar first. (4) Overture through DuckDB 2.0.1 (Ansible); a list's website checked before Brave; one web-search interface. (5) One source per rule: `CategorySlug` enum (`'drinki'` ×14), venue types, prices, freshness (owner panel's 30 days), retention, the contact address (~15 places), local time zone and the schedule, `EventType` enum (30 events), missing casts, unused relations, comments citing docs paths, tests for 6 untested admin screens. (6) Public site at scale: pagination past 100 venues, the city gate of 20, district locative ("w Mokotów, Warszawa" on every venue page), chain titles, drink titles ≤ 65, remaining foreign-key indexes, inline icons → heroicons. (7) True copy (jak-to-działa "wizyta w lokalu", FAQ "Nic nie zmienia się automatycznie", "Zespół") and PostHog options pinned | Before production, migrations are edited in place and only the home server's data moves; after it, each is a live migration. Phase 7 is launch-blocking: the site says things that are not true | [[decisions/product/production-waits-for-the-pitstop]]; `journals/2026-12-01.md` (the scan) |
 | **The venues: about 30 catalogued, then launch.** Decided 07.10: launch at ~30 rather than 50–60, keep adding after launch; every eligible venue found is added (no "best first" filter); the 35 done so far are in your own file, so no exporter is needed. Before launch, each district to be indexed needs 3 live venues | The only thing that sets the launch date | `ops/adding-a-venue.md` (the procedure); `journals/2026-10-04.md`: Open Questions 16–18, Decision Register 1 and 2 |
 | ✅ **Brand spelling in the products import: done 08.10.** The import finds a brand ignoring capitals and extra spaces and never creates one; an unknown brand fails the row with the nearest name; the admin forms and the database refuse a brand differing only in capitals; Polish characters are not ignored | — | `ops/adding-a-venue.md` §8; journal 2026-10-08, Session 3 |
 | ✅ **Shared recipes (formerly "classics"): done 08.10.** A well-known drink is a brandless product marked `is_recipe`; a venue's own version is a house drink linked by `recipe_product_id` and shows "Wariant klasyka"; `virgin_classic` and "Własna receptura" retired; committed, full suite green. Next in Launch: the brand check, then fault 9 | — | [[decisions/product/shared-recipes]]; journal 2026-10-08, Session 2 |

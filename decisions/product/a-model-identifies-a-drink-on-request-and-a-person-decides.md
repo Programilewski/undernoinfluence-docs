@@ -3,6 +3,7 @@
 **Date:** 2026-11-20
 **Status:** Decided by Paweł, 20.11: "zbuduj to, wersja na żądanie"
 **Executed:** 2026-11-20, `v0.1.19`. "Zapytaj AI" (key I) and "Kopiuj nazwę" in Przegląd pozycji; `menu_lines.ai_lookup` and `ai_looked_up_at`. **Amended 2026-12-01: asked by itself** (option 2), see the amendment below
+**Amended:** 2026-12-01 (later) by [[decisions/product/ai-answers-are-ready-when-a-menu-is-read]] — asked when a menu is read, not once it is a venue; a check without web search first for lines with catalogue candidates; $5 a day; no answer for house drinks
 **Area:** Sourcing | Catalogue
 
 ---

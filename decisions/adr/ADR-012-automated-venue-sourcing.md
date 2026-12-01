@@ -3,6 +3,7 @@
 **Date:** 2026-11-11
 **Status:** Decided
 **Executed:** partly — built 11.11–12.11 in the admin panel: source A, menu finding, reading twice (and with page images on request), matching, approval, refresh, chain locations; source B (the permit list) built 16.11.2026: the register's CSV uploaded on Kandydaci, and each place's site found by one search and its name and register address on the page. **Amended 2026-12-01:** Google through Bright Data as a second search, `v0.1.31` on the home server; Bing measured and kept off, below
+**Amended:** 2026-12-01 — Overture is a source of places beside the permit register, and a place's website is taken from a list before any search; see the amendment "Overture as a source of places" below and [[decisions/product/a-place-is-one-candidate-however-many-lists-name-it]]
 **Area:** Venues | Data Model | Catalogue
 
 ---
@@ -49,6 +50,19 @@ Stay manual. Automate the whole chain including publishing. Automate finding and
 - **Bing is built in and off** until a measurement shows it finds sites neither Brave nor Google does. **Measured 01.12 and kept off:** on 40 permit-list places with source B's query, Brave found 20 sites, Google 18, Bing 21; Brave + Google 24, all three 27. Of Bing's 3 sites no other search found, one is a ticket shop (kupbilecik.pl) and one, Kufloteka, is a directory page (ontap.pl) where Brave had the venue's own domain, so it adds about 2 real sites in 40 (5%). It is slow: median 54 s a query against Google's 5 s, up to 205 s. Not worth a credit and a minute per place now; revisit if source B's misses become the bottleneck.
 
 **The principle, said plainly.** This is scraping Google through an intermediary, not a licensed index; Google's terms forbid automated queries, and Google has sued a scraping provider (SerpApi, 2025). UNI's exposure is small (the provider sends the queries; UNI keeps no result), and each search sits behind one class, so dropping Google means switching its templates off and one config line. **Revisit when** Google or a court acts against a provider's customers, Bright Data changes its free tier, or Google's yield per template (measured from candidates like Brave's) stops justifying it.
+
+## Amended 2026-12-01 — Overture as a source of places
+
+**Problem.** Brave is paid for every place, including the nine in ten that never become a venue, and source B works only where a city publishes its permit register as a file (Warsaw does; Kraków and Gdańsk don't). Of 100 register places searched, Brave found 44 sites and 7 venues.
+
+**Decision (Paweł, 01.12: "Source of places"; "Let's build it then").** Overture Maps' places (a Linux Foundation project founded by AWS, Meta, Microsoft and TomTom; free; per-record licences CDLA-Permissive-2.0, Apache-2.0 for Foursquare's records, CC0) are a second list of places for every Polish city. A place's website from any list is checked by UNIbot first, for free; Brave and then Google run only where no list's website passes. Measured on the same 100 places: Overture gave a website for 48, agreed with Brave on 26 of 31 where both had one, and had 17 Brave missed.
+
+**Rules, added to the ones above.**
+- **A hint, never a source of truth.** Overture says itself it "is known to contain duplicates, a high junk rate, and low property completeness", and 8,720 of Warsaw's 9,045 food and drink places carry no operating status. Nothing from it is published; its website must pass the same check as a search result, and its name and address only help merging.
+- **Stored, unlike search results.** Overture's licences allow keeping the data; Brave's and Google's results are still never stored. Only name, address, category, website, coordinates, confidence and licence are imported: never e-mail addresses or phone numbers, which it carries for 3,940 of 6,783 Warsaw restaurants, bars, pubs and cafés.
+- **UNI keeps its own copy.** Overture removes a release after 60 days, so each import keeps the extract it read, with the release's date. Breaking schema changes come quarterly (March, June, September, December; the next on 16.12.2026), so the import reads only stable fields and fails visibly.
+- **Food and drink places and hotels.** Hotels are imported only to match the register's hotel bars, never as candidates of their own; clubs and juice bars are left out.
+- **Free means no promise.** No fee exists and nothing binds it to stay free; what was downloaded stays usable under its licence if Overture closes or changes.
 
 ## What this prevents
 
