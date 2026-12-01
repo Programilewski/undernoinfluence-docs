@@ -33,6 +33,21 @@ The stay metric after launch shows the style lines aren't enough, or KCPU reads 
 
 **Open, 26.10:** (1) the closed list. Proposed: lager, pils, pszeniczne, IPA, stout, radler, sour; wine: musujące, białe, czerwone, różowe; cydr. Spirit alternatives to be named. (2) Whether draught vs bottle is recorded: a strong signal, but a new fact per venue to keep current. (3) ~~Whether a follow-up to KCPU asks about generic style words and cocktail-named recipes~~ **asked 27.10** in the follow-up; no answer yet. **Closed 11.11:** KCPU's 10.11 answer (DP.44.237.2026) restated the test (a brand's trademark or mark, versus an ordinary, customary name), and style words and classic cocktail names are ordinary names; the list stands. **27.10:** the list is accepted, with spirit alternatives named by use ("alternatywa aperitifu", "bitter") until KCPU answers, and it may still change before V1. Draught vs bottle is not recorded for launch.
 
+
+## Amended 2026-12-01 — tasting notes
+
+**Problem.** A style is expert knowledge: most people don't know an ale from a lager, so "IPA" or "pszeniczne" doesn't tell them what they would be drinking. Paweł (01.12): the visitor should see the variety at a glance, in plain language, without a description of every drink — which is more than a brand name ever told them, since a brand only helps someone who already knows it.
+
+**Decision.** A branded beer may carry up to **three tasting notes** ("nuty smakowe") from a closed list, each shown with an icon beside its style line: on the venue page as icon + word, on the venue tile as icons with the words on hover and for screen readers. The list (18, beer only for now): chmielowa, cytrusowa, tropikalna, żywiczna, kwiatowa, ziołowa, zbożowa, karmelowa, orzechowa, palona, kawowa, czekoladowa, bananowa, korzenna, czerwone owoce, owoce pestkowe, jabłkowa, kwaśna. It follows how beer flavour is usually described: what comes from hops, from malt, from yeast, and from added fruit (the Meilgaard flavour wheel; Cicerone's malt / hops / yeast framing), plus the fruit Polish 0,0% radlers are sold with (cherry, forest fruits, apple-pear, peach). Wine and the other categories get their own notes later, in the same list.
+
+**Rules.** This replaces "flavour only as part of a style" and keeps the rest. (1) A note comes from the **producer's own description** of the drink, never from reviews or from what the style usually tastes like. "Zapytaj AI" is told the same, and a person confirms the notes in *Utwórz produkt* or the product form. (2) **No praise**: "orzeźwiająca", "rześka", "wyjątkowa" are not notes; the list holds plain words for tastes, the ordinary, customary words KCPU's 10.11 answer (DP.44.237.2026) set against a brand's mark. (3) **At most three per product**, so style + notes + 0,0% can't add up to one recognisable product. (4) A shared recipe has none, like a style. House drinks have none: they vary too much along taste and combinations to fit a list (Paweł, 01.12).
+
+**Kept where.** An enum in code (`App\Enums\FlavourNote`), with its icons as SVG files in the repository (Lucide, ISC; one drawn for UNI), and `products.flavour_notes` (jsonb), which the database holds to 1–3 values from the list. Rejected: a table edited in Filament, which would let the list grow back into a style list and puts SVG into the database (see the SVG icon sanitization record).
+
+**Executed** 01.12 in code (v0.1.30, home server). **Not done:** notes entered for the products already in the catalogue — the same data entry as styles, in the Launch backlog; the AI suggests them only for lines asked about after 01.12.
+
+**Revisit when** the list proves too coarse or too fine once the catalogue has notes (two notes that always appear together, or a common description no note fits), or when wine gets its notes.
+
 ---
 
 *See also: [[decisions/product/no-brand-names-on-public-drink-labels]] · [[decisions/product/abv-trust-model]] · [[decisions/product/shared-recipes]] · [[decisions/product/one-ordering-for-every-venue-list]] · [[briefings/commute-2026-10-18]]*
