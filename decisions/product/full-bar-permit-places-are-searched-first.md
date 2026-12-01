@@ -6,7 +6,7 @@ description: "Places whose website no list gives are searched with Brave in this
 
 **Date:** 2026-12-01
 **Status:** Decided by Paweł, 01.12: "Full-bar permits first"
-**Executed:** no — phase 3 of the 01.12 plan
+**Executed:** yes, v0.1.34 (01.12): `place_listings.search_rank` (1 permits A+B+C, 2 any other, 3 none, written by each list's importer), the candidate's rank = its current listings' lowest, `FindVenueSiteAction::next` orders by it. Rehearsed on a copy of the home server's database with items.csv: 1,697 places rank 1, 915 rank 2.
 **Area:** Sourcing
 
 ---
