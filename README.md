@@ -117,6 +117,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [change-flows.md](tech/change-flows.md) | What every admin and owner panel action writes and sets off, with ten faults. | 2026-10-28 |
 | [dependencies.md](tech/dependencies.md) | Dependency inventory and risk notes. Draft. | 2026-10-09 |
 | [freshness-and-verification.md](tech/freshness-and-verification.md) | The freshness and verification badges exactly as implemented, 31.08. | 2026-10-28 |
+| [local-test-scenarios.md](tech/local-test-scenarios.md) | Every way data reaches UNI going wrong — search, sites, menus, the model, lists, geocoding — and every shape a public page must survive, ranked from most to least likely, each marked with the automated test that covers it and whether it can be seen on the PC. The inventory the local fake outside world is built from. | 2026-12-02 |
 | [migration-lessons.md](tech/migration-lessons.md) | The rules the Fedora migration taught. Read before any environment move. | 2026-08-26 |
 | [obsidian-sync.md](tech/obsidian-sync.md) | Opening docs/ as an Obsidian vault and syncing it with Syncthing. | 2026-08-10 |
 | [reference-material.md](tech/reference-material.md) | Where third-party reference material went when it left the vault. | 2026-10-07 |
