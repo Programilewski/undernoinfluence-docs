@@ -392,7 +392,7 @@ tailscale serve status                                  # now uni-next
 
 ## Phase 5 — Prove it (~2 h)
 
-### 5.1 Rollback
+### 5.1 Rollback — **done 02.12**
 
 ```bash
 # ==== PC ====
@@ -402,6 +402,8 @@ ssh uni-home cat /var/www/undernoinfluence/current/REVISION
 ```
 
 **Check:** the site stays up throughout. `/admin`'s heartbeat stays green, which proves no deploy step cleared the database cache. `ps -o lstart= -C php` shows the workers restarted after the rollback, which proves Finding 5's fix.
+
+**Done 02.12, passed on the third run.** Measured by requesting the home page every 0.3–0.5 s from the PC throughout. Run 1 (v0.1.40 → rollback → v0.1.40): 134 × 200 and **one 502 at each switch** — PHP-FPM's `process_control_timeout` was the default 0, so a reload killed the requests in flight; the php role now sets 10 s (provision ended changed=3: that line, its restart, and the timezone task rewriting `/etc/localtime` from `Etc/UTC` to `UTC`, the clock already UTC). Run 2: no 502, **one 500** — compiled views lived in the shared `storage/framework/views`, and the new release's `view:cache` cleared them while the old release still served from them; `config/view.php` now compiles into each release's `bootstrap/cache/views` (made 2775 by the deploy step `uni:views`), shipped as v0.1.41. Run 3 (deploy v0.1.41 → rollback → v0.1.41): **125 × 200, nothing else**; heartbeat fresh, both workers restarted, no error in the log. Left for 5.2: the timezone task should name `Etc/UTC`, as tzdata does, so a second run stays changed=0; the old compiled views in the shared folder can go once v0.1.40 is no longer a rollback target.
 
 ### 5.2 Rebuild from nothing
 
