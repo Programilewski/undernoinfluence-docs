@@ -56,6 +56,8 @@ The stay metric after launch shows the style lines aren't enough, or KCPU reads 
 
 **Executed** 02.12 in code (v0.1.43).
 
+**Later the same day — notes for wine, sparkling, cider and (nie)mocne; a style-less line leads with its notes.** Paweł (02.12): a beer has one defined style and taste, a mixed drink doesn't, since it is up to the venue — so notes apply to wine, sparkling, cider and (nie)mocne, never to drinki. Six notes join the list (24 in all): wytrawna, słodka, gorzka, dębowa, dymna, jałowcowa; each note names the categories it fits, so the wine form never offers "palona". A product with no style used to repeat its category ("Cydr" under "Cydr 0%"); when it has notes, the notes lead its line instead. Executed in code 02.12, local only; the home server needs its `products_flavour_notes_check` constraint widened by hand before the tag that carries it.
+
 ---
 
 *See also: [[decisions/product/no-brand-names-on-public-drink-labels]] · [[decisions/product/abv-trust-model]] · [[decisions/product/shared-recipes]] · [[decisions/product/one-ordering-for-every-venue-list]] · [[briefings/commute-2026-10-18]]*
