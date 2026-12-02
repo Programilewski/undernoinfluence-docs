@@ -113,8 +113,8 @@ The whole pipeline was clicked through on a freshly seeded PC: register upload �
 
 1. **Bug, fixed: a register row with more fields than the header crashed the whole upload** (`array_combine` ValueError). Such a row has shifted columns and nothing in it can be trusted, so it is now skipped, as Overture's already were. A short row is still padded.
 2. **Bug, fixed: an empty trailing row (`,,,,,`) became a blank listing.** Spreadsheet exports end with such rows; a row with neither a place nor an address is now skipped.
-3. **Open: a register file saved in Windows-1250 instead of UTF-8 imports, but 9 of its 31 places lose their names** (the Polish letters break the name rule) and are counted "unnamed". Whether the importer should detect the encoding and convert, or refuse the file and say why, is a decision for Paweł. The file to try it with is `storage/app/fake-outside/rejestr-cp1250.csv`.
-4. **Open, not a bug: a line that breaks off in an unclosed quote (`"bar ""Urwany`) swallows every row after it into one field**, which is how CSV works. The upload then reports fewer places than the file has, with no word of why.
+3. **Fixed 02.12 on Paweł's call: a register file saved in Windows-1250 instead of UTF-8 lost the names of 9 of its 31 places** (the Polish letters broke the name rule). The upload now detects a file that is not UTF-8, converts it from Windows-1250 (Excel's default on a Polish Windows), and says so in the result.
+4. **Fixed 02.12 on Paweł's call: a quote left open swallowed the line after it with no word of why.** CSV pairs the open quote with the next line's first one, so one place is lost and reading picks up again after it. The upload now names the row and the lines it swallowed, lists any rows skipped for shifted columns, and keeps that result on screen until it is closed ("— sprawdź plik").
 
 ## The fake outside world: built 02.12
 
