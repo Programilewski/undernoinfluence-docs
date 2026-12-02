@@ -4,6 +4,8 @@ description: "02.12: every piece of content a V1 visitor needs, gathered in one 
 
 # V1 content and pages — what a visitor needs, and where it lives
 
+**Answered 2026-12-02:** Paweł delegated all six questions; each went with its recommendation and was built the same day — see [[decisions/product/one-page-says-how-uni-works]]. Findings 2, 3 and 6 are fixed; 4 and 5 are settled by the same record; 7 (your read of the remaining pages) is still yours.
+
 **Date:** 2026-12-02 · **Asked by Paweł:** do we need the FAQ, does it have SEO value, the same for Dry January; gather all V1 content in one place, then sort it into pages. · **Read from:** the rendered pages on the home server (v0.1.41), the templates, the sitemap, and the records faq-gets-its-own-page, dry-january-is-a-permanent-page, seo-cluster-entry-points and landing-page-copy-comes-from-the-data.
 
 ## The short answer

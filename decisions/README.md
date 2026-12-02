@@ -262,8 +262,9 @@ Adopted 2026-09-16.
 | [[decisions/product/custom-drink-photo-gate-retired]] | House-drink photo requirement retired for V1 — generated images killed the cost barrier and nobody can self-submit | Decided; **extended beyond V1 on 26.10** by no-venue-photos-v1 |
 | [[decisions/product/brand-and-product-pages]] | Brand and drink pages become a primary search surface; text-only at launch, images only with provenance | Decided; **superseded in part 26.10:** no brand is named publicly |
 | [[decisions/product/discovery-filters-are-not-indexable]] | Filter combinations carry noindex-follow; the existing city cluster is the search surface | Decided |
-| [[decisions/product/faq-gets-its-own-page]] | FAQ moves to `/faq` at eight questions or more; `/jak-to-dziala` links instead of repeating. Supersedes the 19.06 in-page decision | Decided |
-| [[decisions/product/dry-january-is-a-permanent-page]] | `/suchy-styczen` exists all year at one address, carries a live venue list, and is refreshed rather than rebuilt | Decided |
+| [[decisions/product/faq-gets-its-own-page]] | FAQ moves to `/faq` at eight questions or more; `/jak-to-dziala` links instead of repeating. Supersedes the 19.06 in-page decision | Superseded 02.12 |
+| [[decisions/product/one-page-says-how-uni-works]] | `/jak-to-dziala` ("Jak działa UNI") is the one page about UNI; `/faq` and `/o-nas` folded in and removed; definitions only on `/slownik`; public freshness = the date and the badge | Decided |
+| [[decisions/product/dry-january-is-a-permanent-page]] | `/suchy-styczen` exists all year at one address, carries a live venue list, and is refreshed rather than rebuilt; amended 02.12: does not move the launch | Decided |
 | [[decisions/product/one-result-tile]] | One discovery tile — the lighter card; the dark skin, its prop and `UNI_DISCOVERY_TILE` deleted | Decided |
 | [[decisions/product/v2-work-is-not-built-early]] | V2 features are not built early, hidden or otherwise; the exception is data that cannot be backfilled | Decided; **superseded in part 18.09** — the owner panel is built complete behind `UNI_OWNER_ACCESS` |
 | [[decisions/product/every-page-shows-the-trail-it-publishes]] | One breadcrumb array per page feeds both the visible trail and the structured data; every trail starts at the home page | Decided |

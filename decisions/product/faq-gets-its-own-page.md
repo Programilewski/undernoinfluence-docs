@@ -1,7 +1,7 @@
 # The FAQ moves to /faq, and the page it came from links rather than repeats
 
 **Date:** 2026-09-17
-**Status:** Decided
+**Status:** Superseded 2026-12-02 by [[decisions/product/one-page-says-how-uni-works]] — /faq removed, its own answers moved to /jak-to-dziala
 **Executed:** 2026-09-17 — `/faq` live with fourteen questions, `resources/views/faq.blade.php`
 **Area:** SEO | Content | Public site
 

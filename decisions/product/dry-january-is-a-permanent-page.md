@@ -48,3 +48,7 @@ It carries five things, and the third is what makes it a page rather than an art
 ## What this prevents
 
 A page that starts from zero every year. A stub indexed as thin in September and still carrying that reputation in January. And the failure the mission record was written after — a harm-reduction product opening its most-read seasonal page with a sentence about what other people should be allowed to drink.
+
+## Amended 2026-12-02
+
+The v1-content-and-pages briefing confirmed the page and settled two things around it. **It does not move the launch date**: the page has to be indexed weeks before the season and production is not live on 02.12, so this January it is a link to share, and a page that has lived through one season by next December. Its "Częste pytania" button now points to "Jak działa UNI", since /faq is gone ([[decisions/product/one-page-says-how-uni-works]]). Its venue list now counts each venue's own drinks, which it missed before.
