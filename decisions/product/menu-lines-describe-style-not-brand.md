@@ -48,6 +48,14 @@ The stay metric after launch shows the style lines aren't enough, or KCPU reads 
 
 **Revisit when** the list proves too coarse or too fine once the catalogue has notes (two notes that always appear together, or a common description no note fits), or when wine gets its notes.
 
+## Amended 2026-12-02 — one line per product, coloured notes
+
+**Problem.** With notes on the home server's test data, Taproom read "IPA ×6", "Radler ×7": one line per style, its notes merged. Paweł (02.12): "if we present stout ×6, it does not look like variety" — the notes exist to show the variety, and merging hid it.
+
+**Decision.** On the venue page **each product is its own line**: style, its own notes, its strength. Only products that read exactly the same (style, notes and strength) merge into one line with a count. Lines of one style stay together. Each note's icon carries the colour of its taste (green hops, amber malt, brown roast, red fruit), each at least 4.5:1 on the dark chip. The tile keeps summing a category's notes, capped at six with "+N". The structured data keeps one item per style, since a bare name would repeat. This does not loosen the brand rule: a line shows nothing a product didn't already show, and rule (3) of the amendment above still holds.
+
+**Executed** 02.12 in code (v0.1.43).
+
 ---
 
 *See also: [[decisions/product/no-brand-names-on-public-drink-labels]] · [[decisions/product/abv-trust-model]] · [[decisions/product/shared-recipes]] · [[decisions/product/one-ordering-for-every-venue-list]] · [[briefings/commute-2026-10-18]]*
