@@ -58,6 +58,12 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/one-page-says-how-uni-works]] | `/jak-to-dziala` ("Jak działa UNI") is the one page about UNI; `/faq` and `/o-nas` folded in and removed; definitions only on `/slownik`; public freshness = the date and the badge | Decided 02.12, v0.1.44 |
+| [[decisions/product/map-pins-show-what-a-venue-pours]] | A pin shows up to three of its venue's categories, a filtered one first, "+" for more; `PIN_CONTENT = 'top-count'` reverts it; a picked pin is let go by a click elsewhere, Esc or the close button | Decided 02.12, v0.1.44 |
+| [[decisions/product/a-tile-names-its-city-in-a-mixed-list]] | A tile reads "City · District" only when its list spans several cities; one-city lists show the district alone, or nothing | Decided 02.12, v0.1.44 |
+| [[decisions/product/the-map-shows-cities-before-venues]] | Below zoom 9 one bubble per city with its name and count; venues from zoom 9; a bubble zooms into its city | Decided 02.12, v0.1.44 |
+| [[decisions/product/a-register-upload-says-what-it-could-not-read]] | A Windows-1250 register is converted; shifted or empty rows skipped; an open quote named by its row; a partial read stays on screen as a warning | Decided 02.12, v0.1.44 |
+| [[decisions/product/the-pc-fakes-the-outside-world]] | `UNI_FAKE_OUTSIDE=true` on the PC answers every outside service from invented scenarios, local only; the local seed is a rich invented city | Decided 02.12 |
 | [[decisions/product/a-place-already-in-uni-is-not-searched-for-again]] | A list's place with a venue's or awaiting candidate's street, number and a name in common is rejected as its twin before any site search or check; the address alone is never enough | Decided 02.12, v0.1.39 on the home server |
 | [[decisions/product/production-waits-for-the-pitstop]] | The first production deploy waits for the seven-phase plan of 01.12; migrations stay editable until then | Decided 01.12, the plan is the task |
 | [[decisions/product/a-second-city-opens-when-warsaws-lists-are-exhausted]] | A second city opens when Warsaw's lists are exhausted, not on claims or traffic; Kraków, Trójmiasto, Wrocław, Poznań | Decided 01.12, standing rule |
@@ -263,7 +269,6 @@ Adopted 2026-09-16.
 | [[decisions/product/brand-and-product-pages]] | Brand and drink pages become a primary search surface; text-only at launch, images only with provenance | Decided; **superseded in part 26.10:** no brand is named publicly |
 | [[decisions/product/discovery-filters-are-not-indexable]] | Filter combinations carry noindex-follow; the existing city cluster is the search surface | Decided |
 | [[decisions/product/faq-gets-its-own-page]] | FAQ moves to `/faq` at eight questions or more; `/jak-to-dziala` links instead of repeating. Supersedes the 19.06 in-page decision | Superseded 02.12 |
-| [[decisions/product/one-page-says-how-uni-works]] | `/jak-to-dziala` ("Jak działa UNI") is the one page about UNI; `/faq` and `/o-nas` folded in and removed; definitions only on `/slownik`; public freshness = the date and the badge | Decided |
 | [[decisions/product/dry-january-is-a-permanent-page]] | `/suchy-styczen` exists all year at one address, carries a live venue list, and is refreshed rather than rebuilt; amended 02.12: does not move the launch | Decided |
 | [[decisions/product/one-result-tile]] | One discovery tile — the lighter card; the dark skin, its prop and `UNI_DISCOVERY_TILE` deleted | Decided |
 | [[decisions/product/v2-work-is-not-built-early]] | V2 features are not built early, hidden or otherwise; the exception is data that cannot be backfilled | Decided; **superseded in part 18.09** — the owner panel is built complete behind `UNI_OWNER_ACCESS` |
