@@ -66,7 +66,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | Folder | What it holds | Index |
 |---|---|---|
 | `decisions/` | 251 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 116 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `journals/` | 117 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
@@ -286,7 +286,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [next-session-2026-09-20.md](briefings/next-session-2026-09-20.md) | Brief prepared on 19.09 for the next working session. | 2026-09-19 |
 | [next-session-2026-10-28.md](briefings/next-session-2026-10-28.md) | What is left of the 28.10 engineering audit: F1 done in the evening; four decisions to take one at a time (F3 next), and two follow-ups. | 2026-11-11 |
 | [next-session-2026-11-10.md](briefings/next-session-2026-11-10.md) | Resume point for the venue-sourcing pipeline: the 10.11 findings, the extraction schema, the decisions, and the build — all of steps 3–6 done 11.11 (§11 lists what is open). | 2026-11-12 |
-| [v1-content-and-pages-2026-12-02.md](briefings/v1-content-and-pages-2026-12-02.md) | 02.12: every piece of content a V1 visitor needs, gathered in one place from the live pages on the home server, then sorted into pages — which pages earn search traffic, which only build trust, which repeat each other; recommends folding /faq and /o-nas into /jak-to-dziala and keeping /suchy-styczen and /slownik. | — |
+| [v1-content-and-pages-2026-12-02.md](briefings/v1-content-and-pages-2026-12-02.md) | 02.12: every piece of content a V1 visitor needs, gathered in one place from the live pages on the home server, then sorted into pages — which pages earn search traffic, which only build trust, which repeat each other; recommends folding /faq and /o-nas into /jak-to-dziala and keeping /suchy-styczen and /slownik. | 2026-12-02 |
 
 ### `inbox/` — Raw capture, not yet sorted
 

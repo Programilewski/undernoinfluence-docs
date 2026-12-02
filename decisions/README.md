@@ -58,7 +58,7 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
-| [[decisions/product/a-place-already-in-uni-is-not-searched-for-again]] | A list's place with a venue's or awaiting candidate's street, number and a name in common is rejected as its twin before any site search or check; the address alone is never enough | Decided 02.12, on main |
+| [[decisions/product/a-place-already-in-uni-is-not-searched-for-again]] | A list's place with a venue's or awaiting candidate's street, number and a name in common is rejected as its twin before any site search or check; the address alone is never enough | Decided 02.12, v0.1.39 on the home server |
 | [[decisions/product/production-waits-for-the-pitstop]] | The first production deploy waits for the seven-phase plan of 01.12; migrations stay editable until then | Decided 01.12, the plan is the task |
 | [[decisions/product/a-second-city-opens-when-warsaws-lists-are-exhausted]] | A second city opens when Warsaw's lists are exhausted, not on claims or traffic; Kraków, Trójmiasto, Wrocław, Poznań | Decided 01.12, standing rule |
 | [[decisions/product/a-city-page-is-indexed-from-twenty-venues]] | A city page is indexed and in the sitemap only from 20 active venues; districts keep 3 | Decided 01.12, phase 6 |
@@ -205,7 +205,7 @@ Adopted 2026-09-16.
 | [[decisions/product/a-deploy-is-proved-by-a-clean-clone]] | A deploy claim is proved by cloning somewhere empty and running it, not by reading the file that declares it | Decided 22.09 |
 | [[decisions/product/a-deploy-needs-more-than-git-carries]] | Gitignored runtime assets are enumerated in the runbook; a 200 is not proof, the content type is checked | Decided 22.09 |
 | [[decisions/product/demo-data-is-allowed-everywhere-except-production]] | Invented data may exist anywhere but production; one entry point, DemoDataSeeder, which throws rather than no-ops | Decided 22.09 |
-| [[decisions/product/three-environments-and-what-each-is-for]] | Local, home server (Tailscale, real devices), staging, production — each with one stated job; supersedes INFRA-01's "no preprod" | Decided 22.09 |
+| [[decisions/product/three-environments-and-what-each-is-for]] | Local, home server (Tailscale, real devices), staging, production — each with one stated job; supersedes INFRA-01's "no preprod". Amended 02.12: the home server tests sourcing, never sources; paid runs there are test-sized | Decided 22.09, amended 02.12 |
 | [[decisions/product/a-release-is-a-tag-deployed-from-git]] | Every environment deploys the same git tag; nothing is ever copied from one environment to another | Decided 22.09 |
 | [[decisions/product/the-workspace-git-store-lives-outside-syncthing]] | The workspace repository is created with `--separate-git-dir`, so its object store is never inside the Syncthing folder | Decided 22.09 |
 | [[decisions/product/hero-live-social-proof]] | Hero shows live venue count from DB + floating category cards — trust signal over static claims | **Superseded 15.08** (the city-agnostic homepage change, then homepage-showcase-real-components); recorded 18.09 |

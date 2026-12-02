@@ -6,7 +6,7 @@ description: "A place on a list that is already in UNI (same street and number, 
 
 **Date:** 2026-12-02
 **Status:** Decided by Paweł, 02.12 ("do as recommended")
-**Executed:** yes, 02.12 on main — `FindVenueSiteAction::leaveOutTwins`, run at the start of every site search, list-site check and automatic re-try; "Sprawdź strony z list" lost its 500 cap in the same change.
+**Executed:** yes, v0.1.39 on the home server (02.12) — `FindVenueSiteAction::leaveOutTwins`, run at the start of every site search, list-site check and automatic re-try; "Sprawdź strony z list" lost its 500 cap in the same change.
 **Area:** Sourcing | Venues
 
 ---

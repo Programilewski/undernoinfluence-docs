@@ -3,6 +3,7 @@
 **Date:** 2026-09-22
 **Status:** Decided
 **Executed:** partly — the home server is next; staging and production do not exist yet
+**Amended:** 2026-12-02 — the home server is test-only for sourcing too; paid runs there are test-sized (below)
 **Supersedes:** INFRA-01 in the 27.08 phone note, *"Local development plus production. No preprod for now"*, and with it the line that kept the home server *"dedicated to n8n, restic backups, and Metabase later"*
 **Area:** Infrastructure
 
@@ -48,6 +49,18 @@ Prevents three environments nobody can tell apart, and the drift that follows. P
 ## Revisit when
 
 A second person deploys, or production has paying venues. Both change what a bad deploy costs, which is the number INFRA-01 was right to reason from.
+
+## Amendment, 2026-12-02 — the home server tests the sourcing pipeline, it does not source
+
+**Problem.** Since the Overture import (01.12) the home server holds 8,661 real candidates, and the free and paid site searches had started to run there at full scale (3,849 list sites checked on 02.12, 7,338 places waiting for a paid search). Paweł, 02.12: the home server "was supposed to imitate prod as closely as possible to catch what would be catastrophic in prod … or are we actually now just sourcing the data like we're trying to get a prod-like DB?" By the records it is the second only by drift: the rule above ("no real data"), the-real-catalogue-reaches-production-only and the 18.11 agreement all say nothing on the home server is copied to production.
+
+**Options.** Keep it test-only and source on production after the first deploy; or make the home server the sourcing workbench and export approved candidates to production.
+
+**Decision (Paweł, 02.12: "i agree to keep home server test-only").** Test-only. Real sourcing (Overture import, items.csv, free list checks, paid searches by rank) starts on production after its first deploy. On the home server a paid run is as large as the change it tests needs (about 50–100 places), never the whole list. The workbench was rejected because it brings back the mixed real-and-test data the records exist to prevent, and would be new code written to move data once.
+
+**What volume did earn.** Real volume found what fixtures never would: on 02.12, three overlapping list-check runs queued 1,409 checks of 614 places, and the same flaw would have paid Brave twice for a place (fixed in v0.1.40). And it measured yields production can plan with (27% of list sites found free, 52% among full-bar permits). That is the home server doing its job; the data it produced is still throwaway.
+
+**What follows.** Before production, runbook 5.2 rebuilds the home server from nothing and production's first day is rehearsed on its empty database. The schema drift that this record's hand-changes could cause was checked the same day: the home server's schema matched one built fresh from the v0.1.40 migrations (two kinds of cosmetic difference only).
 
 ---
 
