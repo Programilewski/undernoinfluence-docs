@@ -58,6 +58,7 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/a-place-already-in-uni-is-not-searched-for-again]] | A list's place with a venue's or awaiting candidate's street, number and a name in common is rejected as its twin before any site search or check; the address alone is never enough | Decided 02.12, on main |
 | [[decisions/product/production-waits-for-the-pitstop]] | The first production deploy waits for the seven-phase plan of 01.12; migrations stay editable until then | Decided 01.12, the plan is the task |
 | [[decisions/product/a-second-city-opens-when-warsaws-lists-are-exhausted]] | A second city opens when Warsaw's lists are exhausted, not on claims or traffic; Kraków, Trójmiasto, Wrocław, Poznań | Decided 01.12, standing rule |
 | [[decisions/product/a-city-page-is-indexed-from-twenty-venues]] | A city page is indexed and in the sitemap only from 20 active venues; districts keep 3 | Decided 01.12, phase 6 |
