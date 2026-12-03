@@ -513,6 +513,8 @@ POSTHOG_SERVER_ENABLED=true
 
 **PostHog has its own production project** (decided 03.12). Before this step, in PostHog (EU) → *New project* → "UNI production"; its project key goes here and nowhere else. The existing project keeps the PC and the home server, so testing never mixes with the launch numbers. Analytics are on from launch (Paweł, 03.12). **Check:** after 7.9, open the site with blockers off, accept the banner, and the visit appears in the production project's *Activity* within about a minute — not in the test project.
 
+**Through our own domain, and no IP kept** (decided 03.12). The browser sends to `/goblin` on our domain, which nginx passes to PostHog (Ansible's `analytics_proxy_path`; `POSTHOG_BROWSER_HOST` stays unset here, its default is that path). In the new project: *Settings → Project → IP data capture* is **off** (an EU organisation's default; check it, don't assume it): PostHog then works out country and city and drops the address before storing the event. **Check after the deploy (7.8):** accept the banner in Brave with Shields on, open a page, and see the pageview arrive in the production project's *Activity* within a minute; in the browser's network tab every request goes to `/goblin/…`, none to `posthog.com`.
+
 Mail in 7.6, backups in 7.7, the monitor in 7.11.
 
 ### 7.6 Mail — Scaleway TEM
