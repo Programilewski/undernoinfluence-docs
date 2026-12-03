@@ -58,6 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/analytics-are-on-from-launch]] | PostHog on from production's first day, in its own production project, sent through our own domain; `.env.example` stays off, production's values in runbook 7.5 | Decided 03.12, partly executed |
+| [[decisions/product/public-copy-is-written-last]] | The public copy is written once, just before production, after the system is proven; it never blocks 5.2 | Decided 03.12, standing rule |
+| [[decisions/product/the-old-home-server-is-kept-as-a-detached-backup]] | The old home server's database and storage archived on the PC, detached; never a seed for production | Decided 03.12, executed |
 | [[decisions/product/one-page-says-how-uni-works]] | `/jak-to-dziala` ("Jak działa UNI") is the one page about UNI; `/faq` and `/o-nas` folded in and removed; definitions only on `/slownik`; public freshness = the date and the badge | Decided 02.12, v0.1.44 |
 | [[decisions/product/map-pins-show-what-a-venue-pours]] | A pin shows up to three of its venue's categories, a filtered one first, "+" for more; `PIN_CONTENT = 'top-count'` reverts it; a picked pin is let go by a click elsewhere, Esc or the close button | Decided 02.12, v0.1.44 |
 | [[decisions/product/a-tile-names-its-city-in-a-mixed-list]] | A tile reads "City · District" only when its list spans several cities; one-city lists show the district alone, or nothing | Decided 02.12, v0.1.44 |
