@@ -504,7 +504,14 @@ SESSION_DOMAIN=undernoinfluence.pl
 
 HSTS_MAX_AGE=300
 UNI_OWNER_ACCESS=false
+
+POSTHOG_KEY=<the production project's key>
+POSTHOG_HOST=https://eu.i.posthog.com
+POSTHOG_PUBLIC_ENABLED=true
+POSTHOG_SERVER_ENABLED=true
 ```
+
+**PostHog has its own production project** (decided 03.12). Before this step, in PostHog (EU) → *New project* → "UNI production"; its project key goes here and nowhere else. The existing project keeps the PC and the home server, so testing never mixes with the launch numbers. Analytics are on from launch (Paweł, 03.12). **Check:** after 7.9, open the site with blockers off, accept the banner, and the visit appears in the production project's *Activity* within about a minute — not in the test project.
 
 Mail in 7.6, backups in 7.7, the monitor in 7.11.
 
