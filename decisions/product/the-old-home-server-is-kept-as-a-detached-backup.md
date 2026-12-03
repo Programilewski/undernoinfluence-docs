@@ -6,7 +6,7 @@ description: "03.12: before runbook 5.2 rebuilt the home server, the old box's d
 
 **Date:** 2026-12-03
 **Status:** Decided
-**Executed:** 2026-12-03 — `~/backups/uni-home-before-5.2-2026-12-03/` on the PC (database dump with a tested restore, the full storage archive, the code version, checksums); the old container `uni-next` still exists, to be deleted next session
+**Executed:** 2026-12-03 — `~/backups/uni-home-before-5.2-2026-12-03/` on the PC (database dump with a tested restore, the full storage archive, the code version, checksums); the old container `uni-next` deleted 03.12 (Session 10) after Paweł confirmed
 **Area:** Infrastructure
 
 ---

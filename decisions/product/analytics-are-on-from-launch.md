@@ -6,7 +6,7 @@ description: "03.12: PostHog is on from production's first day, in its own produ
 
 **Date:** 2026-12-03
 **Status:** Decided
-**Executed:** partly — consent banner verified on the home server 03.12 and runbook 7.5 updated; the reverse proxy and the production project are not done (Launch backlog)
+**Executed:** partly — consent banner verified on the home server 03.12 and runbook 7.5 updated; the reverse proxy built and live on the home server 03.12 (v0.1.50–v0.1.51, [[decisions/product/the-analytics-proxy-at-goblin]]); the production project is created at runbook 7.5
 **Area:** Analytics
 
 ---

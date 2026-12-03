@@ -58,6 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-analytics-proxy-at-goblin]] | The browser's analytics through `/goblin` to PostHog EU: our cookies stripped, the address as nginx saw it, nothing of PostHog's set on our domain (no cookie, HSTS or CORS), PostHog's blocked paths renamed, heatmaps off | Decided 03.12, executed on the home server |
+| [[decisions/product/a-paid-site-search-takes-any-number-of-places]] | "Znajdź strony lokali" takes any number or all, in batches of 30, within $5 of searches a day, going on by itself the next day; Zatrzymaj; the heartbeat ping on its own queue | Decided 03.12, executed |
+| [[decisions/product/fetched-menu-files-stay-out-of-the-backup]] | Fetched menu files left out of the nightly backup; the database keeps what was read | Decided 03.12, executed |
 | [[decisions/product/analytics-are-on-from-launch]] | PostHog on from production's first day, in its own production project, sent through our own domain; `.env.example` stays off, production's values in runbook 7.5 | Decided 03.12, partly executed |
 | [[decisions/product/public-copy-is-written-last]] | The public copy is written once, just before production, after the system is proven; it never blocks 5.2 | Decided 03.12, standing rule |
 | [[decisions/product/the-old-home-server-is-kept-as-a-detached-backup]] | The old home server's database and storage archived on the PC, detached; never a seed for production | Decided 03.12, executed |
