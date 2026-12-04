@@ -32,3 +32,11 @@ User confusion from overlapping categories and SEO fragmentation from unstable s
 ## Revisit when
 
 Multi-tag categorization may be needed if product diversity grows beyond what single-category assignment can handle. The (Nie)mocne category activates when there's enough product variety to justify it.
+
+## Amended 2026-12-04 — (Nie)mocne shown, new icons
+
+**Decision.** (Nie)mocne is visible (`is_visible` on in the category seeder): the real catalogue holds 19 such products, as many as wine, so the reason it was hidden ("enough variety to justify it") is met. Paweł (04.12): "add it maybe?" Two icons were redrawn after his screenshot of the home page: Musujące is a flute with bubbles (the old two glasses read as blobs), (Nie)mocne a tumbler with ice (not a lab flask).
+
+**On the icons and the law.** Paweł asked whether the category icons could count as promoting the alcohol-free line of a brand that also sells alcohol. They are generic drawn shapes (a glass, a bottle) with no brand's name, colour or mark, which is the line KCPU's 10.11 answer (DP.44.237.2026) draws for words; asking KCPU about images too is open to him if he wants certainty.
+
+**Executed** 2026-12-04 in code; the home server needs the category seeder run after the deploy.

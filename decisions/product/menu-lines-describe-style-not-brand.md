@@ -61,3 +61,15 @@ The stay metric after launch shows the style lines aren't enough, or KCPU reads 
 ---
 
 *See also: [[decisions/product/no-brand-names-on-public-drink-labels]] · [[decisions/product/abv-trust-model]] · [[decisions/product/shared-recipes]] · [[decisions/product/one-ordering-for-every-venue-list]] · [[briefings/commute-2026-10-18]]*
+
+## Amended 2026-12-04 — notes off the tile, no counts, a line that reads as a phrase
+
+**Problem.** Paweł's screenshots (04.12): the map's tiles with tasting-note icons beside the dots were too cluttered; "Lager ×4" on a venue page read as a quantity; and the notes as a row of chips under each style looked scattered.
+
+**Decision.** (1) The map's venue tiles show **no tasting notes**; the venue page still does. (2) Products that read exactly alike are **one line with no count**: four lagers nobody can tell apart without their brands are one thing to order (the category's number still counts each product, and the count stays in the data). (3) A line reads as **one phrase**: the style, then its notes as adjectives agreeing with it — "Lager zbożowy, karmelowy", "IPA cytrusowa", "Białe kwiatowe, jabłkowe, wytrawne" — each note in its own colour with its icon in front, the two kept together when the line wraps; the two fruit groups follow as "z nutą czerwonych owoców". A line without a style leads with its notes. Paweł proposed a "kompozycja:" label before the notes; I advised against it (it reads like perfume, and the colours and icons already mark the taste), with "w smaku:" as the one-word option if he still wants one — not answered.
+
+**Rules.** Every style and category carries a grammatical gender; each note's forms follow from its feminine label. Nothing here adds a word a product did not already show, so the brand rule and the three-note cap are unchanged.
+
+**Executed** 2026-12-04 in code (not yet deployed).
+
+**Open.** Products with no style (13 of the (Nie)mocne products, and e.g. a sweet wine, a rosé, a red, a cider, a tonic and a kombucha) have no title of their own on the line. Proposed to Paweł, not yet answered: styles *botaniczny*, *słodowy*, *trzcinowy*, *agawowy* for (Nie)mocne, a style required in the product form, a fallback noun ("Piwo", "Wino", "Destylat"), and styles entered for the ~22 products; and whether the tonic and the kombucha, filed under Musujące, belong in the catalogue there.

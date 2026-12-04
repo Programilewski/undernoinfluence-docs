@@ -58,6 +58,8 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-home-category-tiles-open-the-map]] | The home page's category tiles open the map with that category on; the map remembers the last chosen city (`uni_city`, slug only, 12 months) when a link names none and more than one city is live | Decided 04.12, executed in code |
+| [[decisions/product/the-home-page-is-a-set-of-shortcuts-into-the-map]] | The home page is shortcuts ordered by use: hero, map preview, categories, the three trust filters (0.0% admin-confirmed only, fresh data, Sprawdzona karta), then how it works, owners, contact; cities in the footer | Decided 04.12, executed in code |
 | [[decisions/product/the-analytics-proxy-at-goblin]] | The browser's analytics through `/goblin` to PostHog EU: our cookies stripped, the address as nginx saw it, nothing of PostHog's set on our domain (no cookie, HSTS or CORS), PostHog's blocked paths renamed, heatmaps off | Decided 03.12, executed on the home server |
 | [[decisions/product/a-paid-site-search-takes-any-number-of-places]] | "Znajdź strony lokali" takes any number or all, in batches of 30, within $5 of searches a day, going on by itself the next day; Zatrzymaj; the heartbeat ping on its own queue | Decided 03.12, executed |
 | [[decisions/product/fetched-menu-files-stay-out-of-the-backup]] | Fetched menu files left out of the nightly backup; the database keeps what was read | Decided 03.12, executed |
