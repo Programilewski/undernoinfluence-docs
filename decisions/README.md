@@ -58,6 +58,7 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-menu-says-why-it-names-no-brand]] | A short note above a venue's menu: the rules on alcohol advertising mean that in most cases we cannot show brands or producers; lines are described by category, style, notes and strength; the full menu is on the venue's website when it has one | Decided and built 07.12, not deployed |
 | [[decisions/product/the-venue-map-is-a-picture-until-touched]] | A venue page shows a still picture of its map (~37 KB, rendered on our server with Node and headless Chrome); the live map (~1 MB) loads only on a touch; the map stays under the venue's name | Decided and built 07.12, not deployed |
 | [[decisions/product/market-words-on-a-menu-line]] | At most one market word per menu line: "W wielu lokalach" from launch (≥10 venues and ≥15% of menus, a chain once), "Nowość w karcie" owner-only; "Rzadko w kartach w okolicy" later per district | Decided and partly built 07.12 |
 | [[decisions/product/character-words]] | One character word per line (gorzki, pełny, wytrawny, mętny…), only from a producer's, importer's or shop's words with the quote kept; bitterness first; the beer's colour gathered but hidden for now | Decided and partly built 07.12 |
