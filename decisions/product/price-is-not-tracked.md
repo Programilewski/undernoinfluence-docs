@@ -1,7 +1,7 @@
 # Price is not tracked
 
 **Date:** 2026-09-04
-**Status:** Decided, with one narrower option open
+**Status:** Decided — amended 2026-12-07: prices are recorded internally as dated observations, still never shown
 **Executed:** yes — verified in the code 2026-09-14 (no price fields; the one remaining option was closed on 2026-09-10)
 **Area:** Data Model | Venues
 
@@ -22,6 +22,8 @@ Record full prices per product per venue and surface them. Record price bands ra
 ## Rules
 
 No price field on products or on the venue–product relation, and no price displayed anywhere. The one remaining option is a **single enum on the venue** recording whether non-alcoholic options cost less, about the same, or more than comparable alcoholic ones, set during the same visit that records the drinks and never shown as a figure — this is left open rather than adopted. If it is not adopted, price is out entirely; a half-maintained field is worse than an absent one.
+
+**Amended 2026-12-07 — prices are recorded as dated observations, never shown.** The objection above was to a price someone had to keep current by hand, shown on a public page. Since 11.2026 menus are read by a model, so a price arrives with each reading at almost no cost, and it never has to be shown. Each alcohol-free line now keeps its price and serving size exactly as printed, and the reading keeps the alcoholic offer's prices in a short form. Every one is an observation: what this menu printed, dated by the menu's own evidence (the date printed on it, its file's metadata, its upload path, when UNI first saw it). Old data is never wrong, only old. Nothing changes publicly: no price is displayed anywhere, and "is 0.0 cheaper than beer here?" is answered internally first, for reports and decisions. Decided by Paweł on 07.12 with the whole-menu rule ([[decisions/product/the-whole-menu-is-read-and-kept]]).
 
 ## What this prevents
 

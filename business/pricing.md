@@ -2,11 +2,13 @@
 description: "Pricing assumptions and packaging. Draft."
 version: 0.1
 owner: Paweł Milewski
-updated: 2026-05-13
+updated: 2026-12-07
 status: draft
 ---
 
 # Pricing
+
+> **07.12.2026: the paying side changed to producers** ([[decisions/product/producers-pay-for-reports-venues-stay-free]]). Venues pay nothing; the owner modules below stay as entitlements, free, and the data behind them, aggregated, is what a producer report is built from. Report pricing waits for the sample report shown to producers after launch. The tables below are the earlier venue-paid draft, kept for the module list.
 
 Pricing assumptions and packaging for the marketplace.
 

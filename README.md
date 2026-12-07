@@ -65,8 +65,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 265 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 118 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `decisions/` | 271 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `journals/` | 119 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
@@ -151,8 +151,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [competitors.md](business/competitors.md) | Competitor and positioning notes. Draft. | 2026-05-13 |
 | [Growth Strategy.md](business/Growth%20Strategy.md) | Growth channels that run without ongoing effort. Contradicts some superseded records. | ≤ 2026-09-22 |
 | [metrics.md](business/metrics.md) | Business metrics. Empty template; the event catalogue in the journals is what exists. | 2026-08-18 |
-| [model.md](business/model.md) | The business model: B2B analytics subscription, no ads, no pay-to-rank. | 2026-07-24 |
-| [pricing.md](business/pricing.md) | Pricing assumptions and packaging. Draft. | 2026-05-13 |
+| [model.md](business/model.md) | The business model: market reports sold to producers (decided 07.12), venues free, no ads, no pay-to-rank. | 2026-12-07 |
+| [pricing.md](business/pricing.md) | Pricing assumptions and packaging. Draft. | 2026-12-07 |
 | [user-stories.docx](business/user-stories.docx) | The user stories as Word. | ≤ 2026-09-22 |
 | [user-stories.html](business/user-stories.html) | The user stories rendered as HTML. | ≤ 2026-09-22 |
 | [user-stories.md](business/user-stories.md) | User stories. Retired as a status document 17.09; the checkboxes are not maintained. | ≤ 2026-09-22 |

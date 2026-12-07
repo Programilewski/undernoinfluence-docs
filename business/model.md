@@ -1,20 +1,22 @@
 ---
-description: "The business model: B2B analytics subscription, no ads, no pay-to-rank."
+description: "The business model: market reports sold to producers (decided 07.12), venues free, no ads, no pay-to-rank."
 version: 1.0
 owner: Paweł Milewski
-updated: 2026-07-24
+updated: 2026-12-07
 status: approved
 ---
 
 # Business Model
 
-B2B premium analytics subscription for venue owners. No ads, no pay-to-rank, no promoted
-placement — these would destroy the data authority the product is built on.
+**Changed 07.12.2026: producers pay, venues stay free** ([[decisions/product/producers-pay-for-reports-venues-stay-free]]). Warsaw venue owners, by the best account available, will not pay even 20–30 zł a month. The paying side is producers, large groups and small makers alike, buying market reports built from what venues pour and what people look for: where alcohol-free options are missing, menu share, prices, demand. A report buys information, never ranking, inclusion or placement. No ads, no pay-to-rank, no promoted placement — these would destroy the data authority the product is built on.
+
+The venue analytics below stay as designed, now free: they keep owners maintaining their listing, which is what makes the producer reports current.
 
 ## Marketplace sides
 
 - **B2C users** — people looking for a genuine alcohol-free offer nearby. Free, no login required.
-- **Venue owners (B2B)** — claim their venue, maintain their NoLo listing, buy premium analytics.
+- **Venue owners** — claim their venue, maintain their NoLo listing; free, including the insights below.
+- **Producers (B2B, the paying side)** — buy market reports: gaps, menu share, prices, demand, never placement.
 - **Administrators** — approve claims, moderate flags, control catalog data.
 
 ## Three analytics tiers
@@ -42,7 +44,7 @@ Basic insights every owner sees. Keeps them engaged and maintaining their listin
 - Flags received (which products, reconfirmation deadlines)
 - Products listed (total count per category)
 
-### Tier 3: Premium Owner Insights (Paid B2B Subscription)
+### Tier 3: Owner Insights (no paying side until decided; the same data, aggregated, feeds the producer reports)
 
 Aggregated, anonymized data that helps owners make business decisions.
 
@@ -60,11 +62,7 @@ Entitlement is per-feature, not per-plan-name — see [[tech/analytics#Analytics
 
 ## Pricing
 
-Deferred until product-market fit is proven. Initial thinking:
-
-- Free tier generous enough to keep owners engaged
-- Premium priced to be accessible for small venues (PLN range TBD)
-- No contracts, monthly subscription
+Deferred until a sample report has been shown to producers after launch traction: what they would pay for decides the product and its price ([[decisions/product/producers-pay-for-reports-venues-stay-free]]). Venues pay nothing.
 
 Detail and open questions live in [`pricing.md`](pricing.md).
 
@@ -75,7 +73,7 @@ Primary channel: [[business/Growth Strategy#Physical Touchpoints]] plus the
 
 ## What UNI will not monetize
 
-- Selling user data to third parties
+- Selling user data to third parties. A producer report holds facts about businesses (what venues pour, at what price) and anonymous counts, never anything about a person
 - Pay-to-rank or promoted placement
 - Ads in the product
 - Sponsored search results
@@ -86,8 +84,8 @@ Primary channel: [[business/Growth Strategy#Physical Touchpoints]] plus the
 The entire scoring and display system is designed so that venue owners improve their NoLo
 offering to gain visibility. See [[product/features/Verified Checkmark]] — owners cannot pay
 for a checkmark, they earn it through data quality. This creates a virtuous cycle: better
-listings → better user experience → more users → more valuable analytics → higher B2B
-willingness to pay.
+listings → better user experience → more users → more valuable market data → reports
+producers will pay for.
 
 ## Key risks
 

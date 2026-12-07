@@ -58,6 +58,10 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-whole-menu-is-read-and-kept]] | A menu is read whole and kept whole (alcoholic offer, prices, sizes, tap, soft drinks, food summary, printed date, the model's full answer); only what serves someone tonight is shown | Decided and built 07.12 |
+| [[decisions/product/tap-is-recorded-not-shown]] | Tap, bottle or can recorded on each menu line, not shown and not part of the taxonomy | Decided and built 07.12 |
+| [[decisions/product/observations-not-facts]] | Every figure read off a menu is an observation with its source and date; a menu's age is all its date evidence, most trusted first | Decided 07.12, built for menu files and printed dates |
+| [[decisions/product/producers-pay-for-reports-venues-stay-free]] | Producers, alcohol groups included, are the intended paying side through market reports; venues and the owner panel stay free; a report never buys placement; UNI follows the market and the law. Tested after launch with a sample report | Decided 07.12 |
 | [[decisions/product/the-home-category-tiles-open-the-map]] | The home page's category tiles open the map with that category on; the map remembers the last chosen city (`uni_city`, slug only, 12 months) when a link names none and more than one city is live | Decided 04.12, executed in code |
 | [[decisions/product/the-home-page-is-a-set-of-shortcuts-into-the-map]] | The home page is shortcuts ordered by use: hero, map preview, categories, the three trust filters (0.0% admin-confirmed only, fresh data, Sprawdzona karta), then how it works, owners, contact; cities in the footer | Decided 04.12, executed in code |
 | [[decisions/product/the-analytics-proxy-at-goblin]] | The browser's analytics through `/goblin` to PostHog EU: our cookies stripped, the address as nginx saw it, nothing of PostHog's set on our domain (no cookie, HSTS or CORS), PostHog's blocked paths renamed, heatmaps off | Decided 03.12, executed on the home server |
@@ -168,7 +172,7 @@ Adopted 2026-09-16.
 | [[decisions/product/country-names-come-from-icu]] | Country names resolved through ICU in the app locale, not a hardcoded list | Decided |
 | [[decisions/product/server-side-get-filtering]] | All filters submit as GET params for shareable, indexable URLs | Decided |
 | [[decisions/product/mission-is-the-healthy-choice]] | **Foundational.** The mission is the healthy choice; venues, brands and products are instruments | Decided |
-| [[decisions/product/price-is-not-tracked]] | Prices not recorded — unmaintainable, and a stale price discredits the freshness claim | Decided |
+| [[decisions/product/price-is-not-tracked]] | Prices not shown or maintained by hand; since 07.12 recorded internally as dated observations read off menus | Decided, amended 07.12 |
 | [[decisions/product/catalogue-excludes-actual-alcohol]] | Only genuinely non-alcoholic drinks — nothing above 0,5% ABV, ever | Decided |
 | [[decisions/product/what-belongs-in-the-catalogue]] | Three tests — the place, the offer, the drink — all required; **11.11:** smoothies, shakes, lemonades and juices are out under any heading | Decided; amended 11.11 |
 | [[decisions/product/admin-access-is-three-layers]] | nginx allowlist, then TOTP, then a per-account counter — and `/panel` behind none of them | Decided |
