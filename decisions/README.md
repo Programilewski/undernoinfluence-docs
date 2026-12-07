@@ -59,6 +59,7 @@ Adopted 2026-09-16.
 | File | Decision | Status |
 |---|---|---|
 | [[decisions/product/the-whole-menu-is-read-and-kept]] | A menu is read whole and kept whole (alcoholic offer, prices, sizes, tap, soft drinks, food summary, printed date, the model's full answer); only what serves someone tonight is shown | Decided and built 07.12 |
+| [[decisions/product/no-nutrition-values-on-the-menu]] | No sugars, kcal, IBU or any measured number on the menu, nor a scale built from them: UNI is not a food-facts app | Decided 07.12 |
 | [[decisions/product/tap-is-recorded-not-shown]] | Tap, bottle or can recorded on each menu line, not shown and not part of the taxonomy | Decided and built 07.12 |
 | [[decisions/product/observations-not-facts]] | Every figure read off a menu is an observation with its source and date; a menu's age is all its date evidence, most trusted first | Decided 07.12, built for menu files and printed dates |
 | [[decisions/product/producers-pay-for-reports-venues-stay-free]] | Producers, alcohol groups included, are the intended paying side through market reports; venues and the owner panel stay free; a report never buys placement; UNI follows the market and the law. Tested after launch with a sample report | Decided 07.12 |
