@@ -65,8 +65,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 272 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 119 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `decisions/` | 274 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `journals/` | 120 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
