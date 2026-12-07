@@ -73,3 +73,13 @@ The stay metric after launch shows the style lines aren't enough, or KCPU reads 
 **Executed** 2026-12-04 in code (not yet deployed).
 
 **Open.** Products with no style (13 of the (Nie)mocne products, and e.g. a sweet wine, a rosé, a red, a cider, a tonic and a kombucha) have no title of their own on the line. Proposed to Paweł, not yet answered: styles *botaniczny*, *słodowy*, *trzcinowy*, *agawowy* for (Nie)mocne, a style required in the product form, a fallback noun ("Piwo", "Wino", "Destylat"), and styles entered for the ~22 products; and whether the tonic and the kombucha, filed under Musujące, belong in the catalogue there.
+
+## Amended 2026-12-07 — grouped by taste, and a line built for scanning
+
+**Problem.** Paweł (07.12): on a venue with 50 beers "it all blends together", and "nobody will read" the tasting notes.
+
+**Decision.** (1) Within a category, lines are **grouped by taste family** (`App\Enums\FlavourFamily`: Zbożowe i karmelowe, Chmielowe i cytrusowe — Cytrusowe i kwiatowe outside beer —, Owocowe i kwaśne, Korzenne i bananowe, Palone i kawowe, Wytrawne i gorzkie, Słodkie, then Pozostałe), each line under the family most of its notes fall in; the style stays the line's first word. (2) Each line, built step by step from Paweł's screenshots: the **style's own icon** (Lucide, ISC) in its colour, in a square with **one neutral background**; the **strength under the icon**; the **style name large** (17 px); the **tasting notes on the next row**, wrapping, each note a coloured word (13 px), **no note icons**; the market word top right ([[decisions/product/market-words-on-a-menu-line]]). (3) A **house drink** takes a wand-with-sparkles icon in its category's colour. (4) **Category headers** sit above everything: a band tinted with the category's colour, a solid square with the icon, 20 px name, a dark gap between categories. (5) Lines halved in side padding (8 px), 10 px between lines.
+
+**Tried and dropped on 07.12:** the style name above its icon (Paweł: "looks bad"); each note on its own row (too tall); the beer's colour beside the style ([[decisions/product/character-words]]).
+
+**Executed** 2026-12-07 in code, not deployed. **Open:** notes as coloured words or tinted chips (a preview switch, `?nuty=kolor`, shows words; chips are the default; I recommend words); the character word above the style (built as a preview — I recommended putting it before the notes, "wyraźnie gorzka · cytrusowa"); country of origin, asked by Paweł and conflicting with this record's rule against it — not answered.

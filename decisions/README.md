@@ -58,6 +58,8 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/market-words-on-a-menu-line]] | At most one market word per menu line: "W wielu lokalach" from launch (≥10 venues and ≥15% of menus, a chain once), "Nowość w karcie" owner-only; "Rzadko w kartach w okolicy" later per district | Decided and partly built 07.12 |
+| [[decisions/product/character-words]] | One character word per line (gorzki, pełny, wytrawny, mętny…), only from a producer's, importer's or shop's words with the quote kept; bitterness first; the beer's colour gathered but hidden for now | Decided and partly built 07.12 |
 | [[decisions/product/the-whole-menu-is-read-and-kept]] | A menu is read whole and kept whole (alcoholic offer, prices, sizes, tap, soft drinks, food summary, printed date, the model's full answer); only what serves someone tonight is shown | Decided and built 07.12 |
 | [[decisions/product/no-nutrition-values-on-the-menu]] | No sugars, kcal, IBU or any measured number on the menu, nor a scale built from them: UNI is not a food-facts app | Decided 07.12 |
 | [[decisions/product/tap-is-recorded-not-shown]] | Tap, bottle or can recorded on each menu line, not shown and not part of the taxonomy | Decided and built 07.12 |
