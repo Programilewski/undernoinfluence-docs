@@ -1,11 +1,11 @@
 ---
-description: "02.12: a venue tile names its city only when the list holds venues from more than one city (\"Warszawa · Mokotów\", or \"Kraków\" for a city without districts); in a one-city list the district stands alone, or nothing shows."
+description: "Superseded 09.12, every tile names its city and district. Was 02.12: a venue tile names its city only when the list holds venues from more than one city (\"Warszawa · Mokotów\", or \"Kraków\" for a city without districts); in a one-city list the district stands alone, or nothing shows."
 ---
 
 # A tile names its city only in a list of several cities
 
 **Date:** 2026-12-02
-**Status:** Decided
+**Status:** Superseded 09.12 — every tile names its city
 **Executed:** 2026-12-02 in v0.1.44 — the `showCity` prop of `x-venue-tile`, set by the discovery page from the cities in its result
 **Area:** UI/UX | Venues
 
@@ -26,6 +26,10 @@ The list decides. When the venues in it come from more than one city, each tile 
 ## What this prevents
 
 A "Śródmieście" tile in a mixed list that could be in four cities, and a Kraków tile with no place on it at all.
+
+## Amendment 09.12: the city always shows
+
+On his phone Paweł found a Warsaw tile reading only "Pub": in a one-city list a venue with no district said nothing about where it is. Every tile now reads "City · District", or the city alone; the `showCity` prop and the list's check for several cities are gone. Repeating "Warszawa" down the Warsaw list is the accepted cost.
 
 ## Revisit when
 

@@ -77,6 +77,8 @@ indexed in time, weeks before the traffic it was built for arrives.
 | `venue_category_viewed` | A category accordion opened | venue_id, category |
 | `venue_directions_clicked` | "Nawiguj" tapped | venue_id, venue_name, venue_slug |
 | `venue_website_clicked`, `venue_instagram_clicked`, `venue_maps_clicked` | Outbound link tapped | venue_id, type |
+| `discovery_viewed` | The venue list and map loaded | city_slug, **city_source** (`url` / `param` / `cookie` / `default`, since 09.12: how the map's city was decided), entry_source, device |
+| `discovery_city_changed` | **Since 09.12:** a city chosen on the page, in the filter or by a city bubble | city_slug, via (`filter` / `map_bubble`), city_source, seconds_since_open — the share of `default` views changed within 60 s judges the Warsaw default ([[decisions/product/the-map-opens-on-a-city]]) |
 | `discovery_searched` | A search is **committed** — typing settles for 1s, or Enter | query, result_count |
 | `discovery_category_filtered` | Category filter changed | categories, result_count |
 | `discovery_empty_results` | A filter state returns nothing, **once per distinct filter state** | full filter state |
@@ -100,7 +102,7 @@ de-duplicated on `Filters::fingerprint()`. See
 
 Browser-only events (captured through `resources/js/discovery.js`, never written to `events`):
 `filter_applied` (filter_type, filter_value), `venue_navigate_clicked`, card impressions,
-`map_area_searched`. **Known defect carried since 14.08:** an anonymous visitor has three different
+`map_area_searched`, `default_city_change_tapped` ("Zmień" on the default-city line, 09.12). **Known defect carried since 14.08:** an anonymous visitor has three different
 identities across the server layer, the frontend and PostHog, which breaks funnel reading. Fix it
 before real traffic arrives — the history cannot be reconstructed afterwards.
 

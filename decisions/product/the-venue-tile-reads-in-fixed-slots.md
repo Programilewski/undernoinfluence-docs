@@ -5,7 +5,7 @@ description: "09.12: a venue tile on the map list shows all six categories in fi
 # The venue tile reads in fixed slots
 
 **Date:** 2026-12-09
-**Status:** Decided
+**Status:** Decided (amended 09.12 evening)
 **Executed:** 2026-12-09 in code (committed on the PC, not pushed or deployed)
 **Area:** UI/UX | Venues
 
@@ -26,6 +26,10 @@ Every tile shows the same six categories in the same two-column grid, always in 
 ## Rules
 
 The categories keep their fixed order even while a category filter is on; the filtered category is not moved, the others are dimmed (amends [[decisions/product/the-discovery-tile-brings-the-filtered-category-forward]]). Status ("Sprawdzona karta", freshness) is in the text colour; the accent colour is for things you can press. Labels are not set in capitals, except the menu's category headers on a venue page. The venue's name is the one large element; the type, the district and the badges sit under it in one muted block.
+
+**Amendment 09.12 (evening): colour in three layers.** Paweł felt the tile was overloaded with colour (six hues on icons and up to thirty bar segments, plus the accent). Read in full: Stephen Few, *Practical Rules for Using Color in Charts* (2008: use colour only for differences of meaning; coloured bars whose labels already name them "add no meaning or value, but their presence suggests that they do"; soft colours for most, bright to highlight; quantity in one hue); Maureen Stone, *Choosing Colors for Data Visualization* (2006: hue contrast is easily overused into clutter; a few saturated colours among greys and muted ones); Healey on preattentive pop-out (a target pops out only by a feature its neighbours lack; varied surroundings slow search); NN/g on list indicators (colour with an icon helps tell items apart). Now: the bars are one colour, the text colour (grey bars read to Paweł as "unavailable", bars tinted in each category's colour as still too many colours), and the icons a muted tint of the category's colour (kept for the link to the map's pins, which Paweł liked as an accent), and full colour only for the trust accent and for a category that matches the active filter. The map, the filters and the home category list keep full colour: there colour separates things that have no fixed place. None of the sources tested a venue card; the strongest evidence is Few's, on exactly this kind of small bar display.
+
+**Amendment 09.12 (evening): the bar counts one to one.** On his phone Paweł asked why "Drinki 0% · 14" had a bar with one step missing: the doubling floors (1, 2, 4, 8, 16) could not be seen, so 14 looked broken and 8 looked the same as 15. The bar is now ten segments, one per item, full from ten. Cost, accepted: above ten every bar is full (12 and 54 alike) — the reason the doubling was chosen in the morning — and the count beside the bar carries the difference; for an evening out, more than ten choices is plenty either way.
 
 ## What this prevents
 

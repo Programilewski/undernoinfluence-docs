@@ -9,6 +9,10 @@ description: "04.12: a category tile on the home page opens the map with that ca
 **Executed:** 2026-12-04 in code (not yet deployed)
 **Area:** UI/UX | Venues
 
+## Amendment 09.12 (night): the server remembers a bubble's city
+
+A city bubble no longer writes `uni_city` from the map's script: it asks the server, which sets the same cookie, because Safari drops a cookie a script wrote after seven days without a visit. Built on `design/mix`; see [[decisions/product/the-map-opens-on-a-city]].
+
 ---
 
 ## Problem
@@ -25,7 +29,7 @@ The tiles open `/mapa` with the category filter on. The map remembers the city a
 
 ## Rules
 
-Chosen means an explicit act: one city ticked in the filter, `/mapa/{city}` opened, or a city bubble tapped. Ticking several cities is a comparison and leaves the remembered one alone; clearing the city or every filter forgets it. A city named in the link always wins. The cookie (`uni_city`) holds a city's slug and nothing else, lasts 12 months, is unencrypted so the map's script can write it, and is accepted only as an active city's slug. With one live city it is never applied. The privacy policy names it.
+Chosen means an explicit act: one city ticked in the filter, `/lokale/{city}` (`/mapa/{city}` until 09.12) opened, or a city bubble tapped. Ticking several cities is a comparison and leaves the remembered one alone; clearing the city or every filter forgets it. A city named in the link always wins. The cookie (`uni_city`) holds a city's slug and nothing else, lasts 12 months, is unencrypted so the map's script can write it, and is accepted only as an active city's slug. With one live city it is never applied. The privacy policy names it.
 
 ## What this prevents
 
@@ -36,3 +40,8 @@ A home-page shortcut that drops a visitor in Kraków onto a map of Warsaw, or on
 Several cities are live and the analytics show visitors switching city right after a tile; or the cookie consent design changes what may be stored without consent.
 
 *See also:* [[decisions/product/the-home-page-is-a-set-of-shortcuts-into-the-map]] · [[decisions/product/a-tile-names-its-city-in-a-mixed-list]] · [[decisions/product/the-privacy-policy-is-written-with-the-copy]]
+
+
+## Amendment 09.12 (night): the categories move into the hero
+
+Paweł wanted a visitor to know what the app is from the first screen. The six categories are now one quiet line of text under "Bez % na 100%" — small muted icon and name, no chips or boxes, which read as buttons or ads, and no dots between them, since a dot began each wrapped line — each still a link to `/lokale/{city}` with that category on. The category list lower on the page is gone: six names twice on one page read as filler, and its descriptions belong to the list itself.

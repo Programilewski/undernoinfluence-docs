@@ -1,5 +1,5 @@
 ---
-description: "02.12: below zoom 9 the map shows one bubble per city with its name and venue count; venues appear only once zoomed into a city; a bubble zooms into its city, and a list spanning several cities opens on all of them. Amends map-pins-as-a-data-layer."
+description: "Amended 09.12: with no city chosen the map opens on the default city, not all of them. 02.12: below zoom 9 the map shows one bubble per city with its name and venue count; venues appear only once zoomed into a city; a bubble zooms into its city, and a list spanning several cities opens on all of them. Amends map-pins-as-a-data-layer."
 ---
 
 # The map shows cities before venues
@@ -34,6 +34,10 @@ A country view that looks broken, and clusters that mix two cities into one numb
 ## Revisit when
 
 A city grows large enough that its single bubble hides districts worth seeing, or a region (Trójmiasto) is better shown as one place.
+
+## Amendment 09.12: the map opens on a city
+
+A list spanning several cities no longer opens the map on all of them when no city was chosen: it opens on the default city, Warsaw, framed to its venues, and says so ([[decisions/product/the-map-opens-on-a-city]]). Several cities chosen together still open on all of them. A bubble now frames its city's venues instead of a fixed zoom, grows with the square root of its count from a 44 px minimum, and its choice is remembered by the server ([[decisions/product/the-country-view-fits-poland]]). Built on `design/mix`.
 
 ---
 
