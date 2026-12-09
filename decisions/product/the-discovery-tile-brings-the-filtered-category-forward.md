@@ -30,3 +30,5 @@ A filter that narrows the list but leaves every tile reading the same, and a hig
 ## Revisit when
 
 The first real venues are in and the tiles can be judged with real menus, or anyone finds the moved rows confusing.
+
+**Amendment 2026-12-09:** the filtered category is no longer moved to the top; every category keeps its fixed place on the tile and the others are dimmed — see [[decisions/product/the-venue-tile-reads-in-fixed-slots]].

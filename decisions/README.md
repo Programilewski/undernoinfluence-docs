@@ -58,6 +58,8 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-public-look-is-chosen-in-a-trial]] | The public colours and fonts are picked by Paweł on his phone from a local-only bar (17 schemes, 45 fonts); one palette still ships; drink colours pass a colour-blindness check; no glows; no header folding away on scroll | Open — built 09.12, not chosen |
+| [[decisions/product/the-venue-tile-reads-in-fixed-slots]] | A venue tile shows all six categories in fixed places (empty = dash), choice as a five-step bar (1/2/4/8/16), a stale menu by a clock, and "Na mapie" / "Nawiguj" at the foot | Decided and built 09.12, not deployed |
 | [[decisions/product/the-menu-says-why-it-names-no-brand]] | A short note above a venue's menu: the rules on alcohol advertising mean that in most cases we cannot show brands or producers; lines are described by category, style, notes and strength; the full menu is on the venue's website when it has one | Decided and built 07.12, not deployed |
 | [[decisions/product/the-venue-map-is-a-picture-until-touched]] | A venue page shows a still picture of its map (~37 KB, rendered on our server with Node and headless Chrome); the live map (~1 MB) loads only on a touch; the map stays under the venue's name | Decided and built 07.12, not deployed |
 | [[decisions/product/market-words-on-a-menu-line]] | At most one market word per menu line: "W wielu lokalach" from launch (≥10 venues and ≥15% of menus, a chain once), "Nowość w karcie" owner-only; "Rzadko w kartach w okolicy" later per district | Decided and partly built 07.12 |

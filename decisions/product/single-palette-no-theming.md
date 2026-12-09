@@ -32,3 +32,5 @@ Two palettes in one file is a trap that fires later, not now: someone edits the 
 Accessibility work calls for a genuine high-contrast mode. That is a different feature with a different justification — it is about legibility thresholds, not about taste or time of day — and it should be specified as such rather than as the return of light mode.
 
 See also: `discovery-tile-skin-tokens.md`, `dark-map-tile-provider.md`, `prefers-reduced-motion.md`
+
+**Note 2026-12-09:** a local-only bar now switches between 17 trial schemes on the dev server to choose the next palette; it never ships, and one palette still does — see [[decisions/product/the-public-look-is-chosen-in-a-trial]].

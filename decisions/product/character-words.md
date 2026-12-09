@@ -6,7 +6,7 @@ description: "07.12: a menu line may carry one character word — how the drink 
 
 **Date:** 2026-12-07
 **Status:** Decided — where the word sits on the line is a preview, still open
-**Executed:** partly — `products.character_words`, `App\Enums\CharacterWord` and its display built 07.12 (not deployed); the lookup step that fills the column for new products is not built; local data loaded by hand
+**Executed:** `products.character_words`, `App\Enums\CharacterWord` and its display built 07.12; 09.12 "Zapytaj AI" brings the words with their quotes and "Utwórz produkt" stores them (committed on the PC, not pushed or deployed)
 **Area:** UI/UX | Data Model
 
 ---
