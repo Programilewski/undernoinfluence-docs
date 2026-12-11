@@ -27,7 +27,7 @@ The filters are hidden on every screen until "Filtry" is tapped. On a desktop th
 
 The "Filtry" button shows how many filters are on, and "Wyczyść" sits beside it whenever any is, so a hidden filter is never a forgotten one.
 
-**Amended 2026-12-11 — the open filters read as a table on a desktop (Paweł).** Stacked, title over chips, four sections took about 300 px above the list. Each section is now one row with its title in a fixed column beside its chips; where the list is wide enough for two sections side by side (about 1360 px) they form two aligned columns. Wrapping the sections freely was tried first and rejected: as short, but the titles scattered, and people look for a table. The phone's sheet is unchanged.
+**Amended 2026-12-11 — the filters fold (Paweł).** First, the same day, a table on a desktop (titles in one column beside their chips, two columns on a wide list): shorter than stacking, but still about 200 px. Then, from a list-style sheet he showed: the categories always open as chips, and Rodzaj lokalu, Karta and Zaktualizowano fold — on a phone a row with the title and what is picked that opens in place (a section with a choice opens by itself), on a desktop a dropdown button after the category chips reading "Rodzaj lokalu: Bar" once something is picked. "Wyczyść" moved to the sheet's header. This reverses the 09.12 rule of no dropdown behind a chip; the control inside is still the chip. Kept open: the categories, because seeing "Piwo 0% · Wino 0% · …" tells a first visitor what UNI covers.
 
 ## What this prevents
 
