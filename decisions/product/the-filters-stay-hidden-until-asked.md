@@ -42,6 +42,11 @@ Analytics show desktop visitors rarely open the filters, or ask for them open by
 
 On a phone the sheet shows every section open, its title over its chips, as the trial's sheet does (Paweł: the structure, not its colours): Kategorie, Rodzaj lokalu, Karta, Zaktualizowano. The rows that opened one by one and said what was picked are gone. On a desktop the three sections after the categories stay dropdowns.
 
+
+## Amendment 11.12 (night): nothing folds, on a desktop either
+
+Paweł: "the count of filters is small enough to keep it expanded", in two lines, with a label for the categories too. On a desktop every group is open, a small label over its chips; a 1920 screen shows two lines (Kategorie and Rodzaj lokalu, then Karta and Zaktualizowano), a narrower one more. The dropdowns of the afternoon are gone. The sheet itself still opens from "Filtry".
+
 ---
 
 *See also: [[decisions/product/the-design-mix-keeps-the-old-layout]] · [[decisions/product/the-public-look-is-chosen-in-a-trial]]*
