@@ -37,6 +37,11 @@ A list that starts below a wall of chips, and a filter left on without the visit
 
 Analytics show desktop visitors rarely open the filters, or ask for them open by default.
 
+
+## Amendment 11.12 (evening): the phone sheet opens every section
+
+On a phone the sheet shows every section open, its title over its chips, as the trial's sheet does (Paweł: the structure, not its colours): Kategorie, Rodzaj lokalu, Karta, Zaktualizowano. The rows that opened one by one and said what was picked are gone. On a desktop the three sections after the categories stay dropdowns.
+
 ---
 
 *See also: [[decisions/product/the-design-mix-keeps-the-old-layout]] · [[decisions/product/the-public-look-is-chosen-in-a-trial]]*
