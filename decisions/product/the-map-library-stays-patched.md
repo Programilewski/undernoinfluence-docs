@@ -25,6 +25,8 @@ A security fix for a shipped library is taken even across a major version, and i
 
 **Amended 2026-09-14 — measured, and the weight won back without a rollback.** The phone measurement this record required showed the library was 19% of the discovery map's bytes; tiles and the opening view were the rest. MapLibre is now served unbundled from `/vendor/maplibre-gl/<version>/` (copied by `vite.config.js`), so the worker imports the shared module the page already downloaded — 422 KB gzipped became 302 KB — and the discovery map opens on the venues instead of on Poland. **This depends on the server sending long cache headers for `/vendor/` and `/build/`**: without them the worker downloads the shared module a second time (measured). On a phone the library is prefetched only when the browser reports a good connection.
 
+**Amended 2026-12-11 — pinned to 6.12.x (Paweł, after the map stack review).** From 6.13 MapLibre ships its worker self-contained and the shared module as an empty stub, so serving it unbundled no longer shares code between the page and the worker: on 6.16 the first map cost 434 KB gzipped, on 6.12 it costs 300 KB (measured on a built bundle behind the production cache rule). The only advisory against the library, the sanitiser bypass this record answered, was fixed in 6.4.1, so the pin gives up no security fix. It is left the moment a new advisory needs a later version, by this record's own first rule; the weight is then paid again and written down.
+
 ## What this prevents
 
 Prevents shipping a public site with a known critical advisory in its most visible component, and prevents the quieter failure the upgrade exposed: a version bump that passes every test, deploys cleanly and shows every visitor a blank map.
