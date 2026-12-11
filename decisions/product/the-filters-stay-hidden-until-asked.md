@@ -27,6 +27,8 @@ The filters are hidden on every screen until "Filtry" is tapped. On a desktop th
 
 The "Filtry" button shows how many filters are on, and "Wyczyść" sits beside it whenever any is, so a hidden filter is never a forgotten one.
 
+**Amended 2026-12-11 — the open filters read as a table on a desktop (Paweł).** Stacked, title over chips, four sections took about 300 px above the list. Each section is now one row with its title in a fixed column beside its chips; where the list is wide enough for two sections side by side (about 1360 px) they form two aligned columns. Wrapping the sections freely was tried first and rejected: as short, but the titles scattered, and people look for a table. The phone's sheet is unchanged.
+
 ## What this prevents
 
 A list that starts below a wall of chips, and a filter left on without the visitor seeing it.
