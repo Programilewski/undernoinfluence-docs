@@ -6,7 +6,7 @@ description: "09.12: below city zoom (9) the map draws no basemap, only Poland's
 
 **Date:** 2026-12-09
 **Status:** Decided
-**Executed:** 2026-12-09 in code (not committed when written)
+**Executed:** 2026-12-09 in code (not committed when written); its no-tiles rule superseded 2026-12-11
 **Area:** UI/UX | Discovery | Performance
 
 ---
@@ -46,3 +46,7 @@ The minimum zoom is 4.5, not 5: at 5 Poland is about 458 px wide, wider than a 3
 ---
 
 *See also: [[decisions/product/the-map-shows-cities-before-venues]] · [[decisions/product/vector-basemap-on-openfreemap]] · [[decisions/product/the-venue-list-lives-at-lokale]]*
+
+## Superseded in part 2026-12-11
+
+With our own light tiles ([[decisions/product/the-map-tiles-are-our-own]]) the country view draws six quiet `overview-*` layers below zoom 9 — water, rivers, regions, motorways, towns and cities — over Poland's outline, because Paweł found the outline alone "still one blob". The whole-Poland view on a phone costs 52 KB. `check:map` now allows only the overview layers below zoom 9, ending at 9. The outline, the minimum zoom and the measurements above stand.

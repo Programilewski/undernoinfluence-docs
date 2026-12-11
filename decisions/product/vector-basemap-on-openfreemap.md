@@ -2,7 +2,7 @@
 
 **Date:** 2026-08-27
 **Status:** Decided
-**Executed:** 2026-09-01
+**Executed:** 2026-09-01; superseded in part 2026-12-11 — the tiles are our own
 **Area:** UI/UX | Infrastructure
 
 ---
@@ -81,3 +81,7 @@ extract-based fallback changes shape.
 See also: [[decisions/product/dark-map-tile-provider]] — superseded by this record ·
 [[decisions/product/carto-named-as-recipient]] · [[decisions/product/single-palette-no-theming]] ·
 [[decisions/product/inline-venue-map-data]]
+
+## Superseded in part 2026-12-11
+
+The supplier half of this record is replaced by [[decisions/product/the-map-tiles-are-our-own]]: the self-hosted fallback named above was executed before launch, as plain tile files from a monthly Planetiler build rather than a PMTiles archive, and the labels are drawn in the browser with Poppins, so neither the glyph server nor the sprite sheet is needed. MapLibre, the style kept in the repository and the dim palette stand. OpenFreeMap left the privacy policy on 11.12, a day after the tile address changed, against this record's same-commit rule. `uni-dark-openfreemap.json` keeps the style on OpenFreeMap's tiles as a manual fallback. The homepage showcase picture was rendered from OpenFreeMap's tiles in September and keeps its credit until it is rendered again.
