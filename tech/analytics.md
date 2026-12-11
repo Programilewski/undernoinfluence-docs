@@ -102,7 +102,7 @@ de-duplicated on `Filters::fingerprint()`. See
 
 Browser-only events (captured through `resources/js/discovery.js`, never written to `events`):
 `filter_applied` (filter_type, filter_value), `venue_navigate_clicked`, card impressions,
-`map_area_searched`, `default_city_change_tapped` ("Zmień" on the default-city line, 09.12). **Known defect carried since 14.08:** an anonymous visitor has three different
+`map_area_searched`, `default_city_change_tapped` ("Zmień" on the default-city line, 09.12), `map_toggled` (to, and since 11.12 `already_drawn` and `built_in_background`: does building the phone map behind the list save the wait?), `map_failed` (11.12: `reason` no_webgl2 / library / context_lost, `page` discovery / venue — how many visitors cannot see a map at all). **Known defect carried since 14.08:** an anonymous visitor has three different
 identities across the server layer, the frontend and PostHog, which breaks funnel reading. Fix it
 before real traffic arrives — the history cannot be reconstructed afterwards.
 
