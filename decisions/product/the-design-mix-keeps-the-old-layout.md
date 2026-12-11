@@ -5,8 +5,8 @@ description: "09.12: a third design branch, design/mix — the look and layout f
 # The design mix keeps the old layout
 
 **Date:** 2026-12-09
-**Status:** Decided — on a branch, not merged
-**Executed:** 2026-12-09 on the `design/mix` branch (local, not pushed)
+**Status:** Decided — chosen 2026-12-11 as the public look
+**Executed:** 2026-12-11 — merged into main (main holds exactly design/mix), pushed; not deployed
 **Area:** UI/UX
 
 ---
@@ -34,6 +34,11 @@ Losing the fixes along with a look Paweł was not sure of, or shipping a look by
 ## Revisit when
 
 A colour scheme and fonts are chosen in the trial bar: then one branch is merged and the others are deleted.
+
+
+## Chosen 2026-12-11
+
+Paweł picked `design/mix` over `design/trial` and `design/before-trial`. Main now holds exactly its content, through a merge rather than a blend, so none of the trial's colours or fonts came along. The other two branches stay, not deleted, kept for inspiration.
 
 ---
 

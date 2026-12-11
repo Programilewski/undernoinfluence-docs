@@ -5,13 +5,18 @@ description: "09.12: the public site's colours and fonts are chosen by Paweł on
 # The public look is chosen in a trial
 
 **Date:** 2026-12-09
-**Status:** Open — the scheme and the fonts are not chosen yet
-**Executed:** 2026-12-09 in code, the trial bar local only (committed on the PC, not pushed or deployed)
+**Status:** Decided 2026-12-11 — the trial was not chosen; the look is design/mix
+**Executed:** superseded 2026-12-11 — by the choice of design/mix; the trial stays on `design/trial`
 **Area:** UI/UX | Brand
 
 ## Amendment 09.12 (night): a third branch
 
 Paweł asked for a mix of the two versions: the old layout, with only the trial's fixes. That is the `design/mix` branch ([[decisions/product/the-design-mix-keeps-the-old-layout]]); the trial bar is not on it. Three branches now wait for the choice: `design/before-trial`, `design/trial`, `design/mix`.
+
+
+## Decided 2026-12-11
+
+The trial's colour schemes and fonts were not chosen: Paweł picked `design/mix`, the look from before the trial with only its fixes ([[decisions/product/the-design-mix-keeps-the-old-layout]]). The trial bar, its 17 schemes and 45 fonts never reached main. `design/trial` is kept for inspiration.
 
 ---
 
