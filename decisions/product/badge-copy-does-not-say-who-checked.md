@@ -3,6 +3,7 @@
 **Date:** 2026-10-27
 **Status:** Decided
 **Executed:** 2026-10-27 — home, how it works, FAQ, glossary and terms reworded; "Zespół UNI sprawdził" and "ktoś od nas" are gone
+**Amended:** 2026-12-13 — the badge and its copy are hidden until V2; the copy is rewritten for the V2 meaning before the switch. See [[decisions/product/sprawdzona-karta-waits-for-v2]]
 **Area:** Brand | Venues | UI/UX
 
 ---

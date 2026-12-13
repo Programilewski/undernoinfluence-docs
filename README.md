@@ -65,8 +65,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 288 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 122 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `decisions/` | 289 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `journals/` | 123 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
@@ -74,9 +74,9 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 |---|---|---|
 | [README.md](roadmap/README.md) | What roadmap/ holds: the version plans and the backlog, and how to read their statuses. | 2026-10-07 |
 | [pre-launch-checklist.md](roadmap/pre-launch-checklist.md) | Things whose cost of change spikes on launch day. | 2026-08-20 |
-| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-11 |
+| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-13 |
 | [v1.md](roadmap/v1.md) | V1, Data Authority MVP: what it is and what is exposed at launch. | 2026-08-27 |
-| [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | — |
+| [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | 2026-12-13 |
 | [v2.md](roadmap/v2.md) | V2, Engagement and Trust Loop: features and entry triggers. | ≤ 2026-09-22 |
 | [v3.md](roadmap/v3.md) | V3, Expansion and Monetisation: the entry gate and features. | 2026-12-01 |
 

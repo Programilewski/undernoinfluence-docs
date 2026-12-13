@@ -3,6 +3,7 @@
 **Date:** 2026-10-06
 **Status:** Decided — the direction, and the first step (the evidence model). The shape of the evidence model (questions E1–E3) and the badge rules themselves are Open
 **Executed:** no — nothing built
+**Amended:** 2026-12-13 — "Sprawdzona karta" now waits for V2 behind the owner switch, and any accepted check counts for it, the owner's included; see [[decisions/product/sprawdzona-karta-waits-for-v2]]
 **Area:** Data Model | Venues | UI/UX
 
 ---

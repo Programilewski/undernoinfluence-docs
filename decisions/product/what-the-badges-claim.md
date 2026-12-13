@@ -3,6 +3,7 @@
 **Date:** 2026-09-16
 **Status:** Decided
 **Executed:** 2026-09-16 — the table below is read from the code, not from intent. **Re-audited 2026-09-21** against `venue-tile.blade.php` line by line; two missing elements added and a `Ships in` column added. Every element on a tile today is V1
+**Superseded:** 2026-12-13 in part by [[decisions/product/sprawdzona-karta-waits-for-v2]] — "Sprawdzona karta" is hidden from every public page until V2, and then means UNI's word that the card was checked, by the admin, an automated check or the owner
 **Area:** UI/UX | Venues | Brand
 
 ---

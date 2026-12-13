@@ -58,6 +58,7 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/sprawdzona-karta-waits-for-v2]] | "Sprawdzona karta" is UNI's word that a card was checked recently, whoever checked it (admin, automated check or owner); hidden from every public page until V2 behind `UNI_OWNER_ACCESS`; the admin's checks keep being recorded; on the V2 switch checklist | Decided 13.12, hidden 13.12; V2 rule not built |
 | [[decisions/product/the-discovery-page-has-no-district-filter]] | No district filter on /lokale: only Warsaw had districts (GUGiK's cadastre gives no finer unit for Gdańsk, Wrocław, Poznań); the map and the nearest sort answer "where" in every city; districts stay for landing pages and the venue's locative | Decided and built 11.12 on design/mix, not pushed |
 | [[decisions/product/the-map-opens-on-a-city]] | The map opens on a city: the address, else the remembered city, else Warsaw framed with "Pokazujemy lokale w Warszawie · Zmień"; no IP guessing; the server remembers a bubble's city; city_source and discovery_city_changed judge the default | Decided and built 09.12 on design/mix, not pushed |
 | [[decisions/product/the-country-view-fits-poland]] | Zoomed out a phone sees all of Poland (min zoom 4.5, wide pan bounds); "Szukaj w tym obszarze" only after the visitor moves the map; city bubbles by √count from 44 px, a tap frames the city | Decided and built 09.12 on design/mix, not pushed |

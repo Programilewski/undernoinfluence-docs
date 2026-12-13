@@ -65,7 +65,7 @@ On 06.10 it was decided that badges become rules over recorded evidence (the bad
 These reframe fault 1, and they are the starting point when it is picked up again.
 
 - **No permanent manual check.** A badge is a rule over recorded facts; an admin going through a menu is V1 scaffolding, not the model.
-- **The target meaning of "Sprawdzona karta": a venue its owner manages counts as checked.** UNI trusts the owner. **This reverses a written claim:** the what-the-badges-claim record (16.09) says the badge means "a person checked this menu within the last six months", and the 15.08 split made it independent of "Zarządza właściciel". Both are to be revised in the V2 badge step, not before.
+- **The target meaning of "Sprawdzona karta": a venue its owner manages counts as checked.** UNI trusts the owner. **This reverses a written claim:** the what-the-badges-claim record (16.09) says the badge means "a person checked this menu within the last six months", and the 15.08 split made it independent of "Zarządza właściciel". Both are to be revised in the V2 badge step, not before. **13.12, Paweł:** widened — the badge is UNI's word that the card was checked, whoever checked it: the admin, an automated check or the owner; and it is hidden until V2 ([[decisions/product/sprawdzona-karta-waits-for-v2]]).
 - **"Zarządza właściciel" means a claim was approved** for that venue. Revisit with the badge in V2.
 - **No source labels on public pages** ("according to the menu", "according to the venue"). Visitors see dates, not provenance.
 - **Owners are not asked for a menu link or any justification** when they add, edit or confirm. Every owner action is already recorded as theirs (`added_by`, the offer log), and that is UNI's answer in a dispute: the venue changed it.
