@@ -45,8 +45,9 @@ Amended 2026-09-19 — the list the Rules above promise, in one place. Anything 
 | Admin: "send a set-password link" on a user | Hidden | Shown for accounts that can use the panel | `Admin/Resources/Users/Pages/EditUser.php` |
 | The claim-approval e-mail | Says what changed on the venue page and where menu changes go; no panel, no password | Sends the owner into the panel | `ClaimApproved::toMail()` |
 | The set-password e-mail after approving a request | Not sent | Sent when approval made the account | `ApproveVenueClaimAction` |
+| The "Sprawdzona karta" badge (13.12): on venue pages, tiles, list rows and map pins, its discovery filter (`?sprawdzone` is ignored), the city page's count, the homepage's certainty card and summary sentence, and its explanation on /slownik, /jak-to-dziala and /regulamin. Postponed to V2 because its V2 meaning (any accepted check, the owner's included) replaces the V1 admin-only one | Absent; the admin's checks are still recorded (`is_verified`, `last_menu_check_at`) | Shown | `Venue::verifiedBadgeIsShown()` and the `shows_verified_badge` accessor |
 
-**Not governed, deliberately:** recording a claim in the admin and approving it ([[decisions/product/admin-recorded-claims-v1]]), and the "Zarządza właściciel" badge, which follows an approved claim, not the switch.
+**Not governed, deliberately:** recording a claim in the admin and approving it ([[decisions/product/admin-recorded-claims-v1]]), and the "Zarządza właściciel" badge, which follows an approved claim, not the switch. "Sprawdzona karta" is the other way round since 13.12: it is in the table above.
 
 ## What this prevents
 
