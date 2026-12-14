@@ -74,7 +74,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 |---|---|---|
 | [README.md](roadmap/README.md) | What roadmap/ holds: the version plans and the backlog, and how to read their statuses. | 2026-10-07 |
 | [pre-launch-checklist.md](roadmap/pre-launch-checklist.md) | Things whose cost of change spikes on launch day. | 2026-08-20 |
-| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-13 |
+| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-14 |
 | [v1.md](roadmap/v1.md) | V1, Data Authority MVP: what it is and what is exposed at launch. | 2026-08-27 |
 | [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | 2026-12-13 |
 | [v2.md](roadmap/v2.md) | V2, Engagement and Trust Loop: features and entry triggers. | ≤ 2026-09-22 |
@@ -111,7 +111,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | Document | What it is for | Updated |
 |---|---|---|
 | [README.md](tech/README.md) | What tech/ is: how the system is built. | 2026-10-07 |
-| [analytics.md](tech/analytics.md) | Analytics: event capture, entitlements, the GDPR approach. | 2026-12-11 |
+| [analytics.md](tech/analytics.md) | Analytics: event capture, entitlements, the GDPR approach. | 2026-12-14 |
 | [architecture.md](tech/architecture.md) | Architecture. Empty template stub. | 2026-08-18 |
 | [badges-and-menu.md](tech/badges-and-menu.md) | Every menu operation by admin and owner, every badge and ordering, and what moves them. | 2026-12-13 |
 | [bpmn-notes.md](tech/bpmn-notes.md) | Where BPMN is useful in UNI: notes for modelling multi-actor flows. | ≤ 2026-09-22 |
