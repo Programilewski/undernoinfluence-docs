@@ -1,5 +1,5 @@
 ---
-description: "14.12: every public line is written for a stranger on a phone: no \"UNI\" (the name is Under No Influence; titles end \"| Under No Influence\" or drop the brand), no notes about how the site is built (legends, \"w bazie\", \"katalog\", \"przełącznik\"), no volunteered statements about money or alcohol policy; a test guards it."
+description: "14.12: every public line is written for a stranger on a phone: no \"UNI\" (the name is Under No Influence; titles end \"| Under No Influence\" or drop the brand), no notes about how the site is built (legends, \"w bazie\", \"katalog\", \"przełącznik\"), no volunteered statements about money or alcohol policy, no promises about the data; a test guards it."
 ---
 
 # Public copy speaks to the visitor, never to the builder
@@ -25,7 +25,7 @@ The second. Every public page is read as a stranger on a phone reads it, and any
 
 ## Rules
 
-No public page says "UNI", in text or in its title. A title ends "| Under No Influence" when the whole stays within 65 characters, and drops the brand otherwise (never a shortened brand). Pages do not explain the site's internals: no "baza", "katalog", "przełącznik", "przypisana dzielnica", no legends saying what a preview is. No sentence volunteers how the site earns money or a view on alcohol policy; a sentence like that is cut, never polished (see the no-paid-placement page section, which says only that nobody pays for a place on the list). Pages are the basics: a plain heading, one line saying what the page offers, the content; no eyebrow labels, slogans or "Czym to nie jest" sections. The legal pages are left to the legal pass for wording, but they too do not say "UNI". A test checks twelve public pages for "UNI" and for a list of builder words, so a regression fails CI.
+No public page says "UNI", in text or in its title. A title ends "| Under No Influence" when the whole stays within 65 characters, and drops the brand otherwise (never a shortened brand). Pages do not explain the site's internals: no "baza", "katalog", "przełącznik", "przypisana dzielnica", no legends saying what a preview is. No sentence volunteers how the site earns money or a view on alcohol policy; a sentence like that is cut, never polished (see the no-paid-placement page section, which says only that nobody pays for a place on the list). No line promises what the data cannot keep (Paweł, 14.12: "you keep making promises"): not "aktualne karty", not "prawdziwa karta", not "każdą pozycję zatwierdza człowiek" (false once owners edit their own menus); a line says what the page shows, e.g. the hero's "Sprawdź, gdzie zamówisz piwo, wino albo drinka bez alkoholu i co dokładnie jest w karcie." Pages are the basics: a plain heading, one line saying what the page offers, the content; no eyebrow labels, slogans or "Czym to nie jest" sections. The legal pages are left to the legal pass for wording, but they too do not say "UNI". A test checks twelve public pages for "UNI" and for a list of builder words, so a regression fails CI.
 
 ## What this prevents
 
