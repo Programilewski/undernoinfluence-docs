@@ -65,8 +65,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 289 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 123 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `decisions/` | 297 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `journals/` | 124 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
@@ -113,7 +113,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [README.md](tech/README.md) | What tech/ is: how the system is built. | 2026-10-07 |
 | [analytics.md](tech/analytics.md) | Analytics: event capture, entitlements, the GDPR approach. | 2026-12-11 |
 | [architecture.md](tech/architecture.md) | Architecture. Empty template stub. | 2026-08-18 |
-| [badges-and-menu.md](tech/badges-and-menu.md) | Every menu operation by admin and owner, every badge and ordering, and what moves them. | 2026-10-07 |
+| [badges-and-menu.md](tech/badges-and-menu.md) | Every menu operation by admin and owner, every badge and ordering, and what moves them. | 2026-12-13 |
 | [bpmn-notes.md](tech/bpmn-notes.md) | Where BPMN is useful in UNI: notes for modelling multi-actor flows. | ≤ 2026-09-22 |
 | [change-flows.md](tech/change-flows.md) | What every admin and owner panel action writes and sets off, with ten faults. | 2026-10-28 |
 | [dependencies.md](tech/dependencies.md) | Dependency inventory and risk notes. Draft. | 2026-10-09 |

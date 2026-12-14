@@ -1,7 +1,11 @@
+---
+description: "08.10: a venue's date is the day someone vouched for the offer in the panel (admin or owner), not the day the menu was read; since 14.12 it reads \"Oferta potwierdzona\", not \"Zaktualizowano\"."
+---
+
 # "Zaktualizowano" means the day someone vouched for the offer
 
 **Date:** 2026-10-08
-**Status:** Decided
+**Status:** Decided; the public word superseded 14.12 by [[decisions/product/the-date-reads-oferta-potwierdzona]] (the meaning stands)
 **Executed:** yes, 08.10.2026
 **Area:** Venues | Data Model
 
@@ -33,4 +37,4 @@ When one click stops being enough to vouch for a whole venue: the backlog row "o
 
 ---
 
-*See also: [[tech/change-flows]] (fault 9) · [[decisions/product/badges-are-rules-over-recorded-evidence]] · [[decisions/product/one-ordering-for-every-venue-list]] · [[ops/adding-a-venue]]*
+*See also: [[decisions/product/the-date-reads-oferta-potwierdzona]] · [[tech/change-flows]] (fault 9) · [[decisions/product/badges-are-rules-over-recorded-evidence]] · [[decisions/product/one-ordering-for-every-venue-list]] · [[ops/adding-a-venue]]*

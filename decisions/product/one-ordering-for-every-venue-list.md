@@ -1,8 +1,12 @@
+---
+description: "07.10: every page that lists venues orders them by one rule rewarding a generous offer and a confirmed one; since 14.12 the confirmed state ranks first (within 90 days, then older, then never), then breadth."
+---
+
 # One ordering for every list of venues
 
 **Date:** 2026-10-07
-**Status:** Decided (direction); the formula is open
-**Executed:** no
+**Status:** Decided; the first part of the formula decided 14.12 (the confirmed state ranks first), the diminishing returns on breadth still open
+**Executed:** partly, 14.12 (not yet released): the confirmed state ranks first on every default list
 **Area:** Scoring | Venues
 
 ---
@@ -22,6 +26,10 @@ Everywhere venues are listed, one ordering pushes the best venues to the top. Fo
 ## Rules
 
 The same rule orders venues on every page that lists them; a page may narrow what "the offer" counts to its own subject (a category page counts that category, a drink page that drink, as category-aware-sort already does) but never swaps in a different rule. Confirmed availability is rewarded as a state, such as confirmed within the freshness window, not as recency: a click today must not outrank one from last week, so no daily action can buy position (ranking-is-never-for-sale). An owner's edit or click time is never itself a ranking signal. A generous offer is rewarded with diminishing returns, so near-duplicates and further variants of the same drink add less than a new kind of drink. Sorts a visitor chooses, such as nearest or by name, stay as they are; this governs the default order. Nothing paid enters the rule, ever.
+
+## The formula, 14.12
+
+Paweł: "The date should affect the ranking." The first key of every default ordering is the confirmation state: offer confirmed within the freshness window (90 days), then confirmed before it, then never confirmed. Green and yellow dates rank alike: it is a state, not recency, so a click today does not outrank one from last week. Within each state the previous ordering follows: breadth (items on the menu), then the number of categories, then whether the venue has house drinks, then the name; with a category filter, the count in that category first. It applies to the discovery list, the district and category pages, Suchy Styczeń and the drink pages, where the state is that drink's own confirmation; the drink pages' old rule, newest confirmation first, was exactly the daily-click lever this record names. The visitor's own sorts (nearest, by name) ignore it. Still open: diminishing returns on breadth, so near-duplicates add less than a new kind of drink.
 
 ## What this prevents
 
