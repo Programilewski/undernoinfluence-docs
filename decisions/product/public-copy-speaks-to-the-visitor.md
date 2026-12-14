@@ -36,3 +36,7 @@ Copy that a visitor reads as machine-written or as addressed to someone else, wh
 If "UNI" becomes a name the public uses for the site. When the final copy pass before production is written (see the copy-is-written-last record): it follows these rules.
 
 *See also:* [[decisions/product/public-copy-is-written-last]], [[decisions/product/one-page-says-how-uni-works]], [[decisions/product/dry-january-is-a-permanent-page]], [[decisions/product/contact-is-an-address-and-a-form]]
+
+## Amended 2026-12-14 (evening)
+
+No public line talks about how much anyone drinks or says that drinking alcohol is fine. Paweł, on "Dwa piwa bezalkoholowe zamiast czwartego zwykłego to dla nas taki sam sukces…": "lets not even mention alcoholic beers here"; on its replacement, "Cieszy nas każdy napój bez alkoholu, który ktoś zamówi — jeden w ciągu wieczoru czy wszystkie": "it sounds like we are fine with someone drinking alcohol, dont mention such things". The whole paragraph, "Nikogo nie namawiamy do rzucenia alkoholu i nie oceniamy, ile ktoś pije" included, left "Poznaj nas". Harm reduction stays the mission; it is not argued in public copy, in either direction. A test on /poznaj-nas keeps those lines out.

@@ -1,5 +1,5 @@
 ---
-description: "17.09: /suchy-styczen is a permanent address refreshed each year, never rebuilt; since 14.12 a plain page: heading, one line, where to go, what to order."
+description: "17.09: /suchy-styczen is a permanent address refreshed each year, never rebuilt; since 14.12 a plain page titled \"Dry January (suchy styczeń)\", linked from the footer only (never the menu)."
 ---
 
 # Dry January is a permanent address, refreshed yearly and never rebuilt
@@ -60,3 +60,7 @@ The v1-content-and-pages briefing confirmed the page and settled two things arou
 ## Amended 2026-12-14
 
 Paweł: "The suchy styczeń page looks ai generated too." The page is now the basics: the heading "Suchy styczeń" (also the query), one line naming the month with "Dry January" and what the page offers, "Gdzie wyjść" (the venue list and its link to the map) and "Co zamawiać" (the categories). Gone: the slogan heading, the four reason cards, the "poproszę colę" line and "Czym to nie jest". The address and the yearly-refresh rule are unchanged. See [[decisions/product/public-copy-speaks-to-the-visitor]].
+
+## Amended 2026-12-14 (evening)
+
+**Superseded in part:** the menu half. Paweł: "we can have suchy styczeń page, but dont add it to nav, maybe in the footer. The title could be 'Dry january (suchy styczeń)'." The page is linked from the footer only, all year, as "Dry January (suchy styczeń)"; it never joins the bar or the drawer, and the seasonal window that put it there (December and January) is deleted with its tests. Its heading and title are "Dry January (suchy styczeń)" (the title drops the brand to stay within 65 characters), and the intro starts "To miesiąc bez alkoholu." The permanent address and the yearly refresh stand. The rule above that "two non-alcoholic drinks alongside two alcoholic ones is stated as the success it is" no longer holds: no public line says that drinking alcohol is fine (see [[decisions/product/public-copy-speaks-to-the-visitor]], amended 14.12).

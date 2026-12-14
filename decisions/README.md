@@ -58,6 +58,8 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-about-page-is-poznaj-nas]] | The page about the site is "Poznaj nas" at /poznaj-nas: a welcome, four questions with ghost scenes, one answer, the real tile as the example, the note on brands; data sources and "what is not here" removed | Decided and built 14.12 |
+| [[decisions/product/zero-zero-stands-out-on-the-menu]] | 0.0% is a bold purple pill on the menu and leads each group; the homepage asks "A wszystko jest równo 0.0%?" over one card opening the zero filter | Decided and built 14.12 |
 | [[decisions/product/public-copy-speaks-to-the-visitor]] | Public copy is written for a stranger: no "UNI" (titles end "\| Under No Influence" or drop the brand), no builder notes or legends, no volunteered money or policy statements; pages are the basics; a test guards it | Decided and built 14.12 |
 | [[decisions/product/contact-is-an-address-and-a-form]] | /kontakt is a heading, the address and a form; messages land in the admin under Prośby as "Wiadomości"; the sender's address anonymised 12 months after handling | Decided and built 14.12 |
 | [[decisions/product/the-menu-starts-with-home-and-marks-the-current-page]] | "Strona główna" first in both menus; current page underlined in the bar, faint fill and a short bar at the box's right end in the drawer; a four-column footer; purple text uses the lighter purples | Decided and built 14.12 |
