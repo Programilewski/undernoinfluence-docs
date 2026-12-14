@@ -35,4 +35,9 @@ Writing the same pages two or three times while the system under them still move
 
 If production gets a date that leaves no room for a copy pass after the rehearsal.
 
+
+## Amended 2026-12-14
+
+On Paweł's request a copy pass was run on 14.12 across the public pages (his humanizing brief: natural Polish, no AI transitions, change only what needs changing), followed by the visitor-not-builder sweep ([[decisions/product/public-copy-speaks-to-the-visitor]]). Whether this replaces the planned pre-production pass or that pass still runs over the finished system is open; the legal pages were not touched and stay in it.
+
 *See also:* [[decisions/product/one-page-says-how-uni-works]], [[decisions/product/production-waits-for-the-pitstop]]

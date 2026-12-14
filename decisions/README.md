@@ -58,6 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/public-copy-speaks-to-the-visitor]] | Public copy is written for a stranger: no "UNI" (titles end "\| Under No Influence" or drop the brand), no builder notes or legends, no volunteered money or policy statements; pages are the basics; a test guards it | Decided and built 14.12 |
+| [[decisions/product/contact-is-an-address-and-a-form]] | /kontakt is a heading, the address and a form; messages land in the admin under Prośby as "Wiadomości"; the sender's address anonymised 12 months after handling | Decided and built 14.12 |
+| [[decisions/product/the-menu-starts-with-home-and-marks-the-current-page]] | "Strona główna" first in both menus; current page underlined in the bar, faint fill and a short bar at the box's right end in the drawer; a four-column footer; purple text uses the lighter purples | Decided and built 14.12 |
 | [[decisions/product/the-date-reads-oferta-potwierdzona]] | A venue's date reads "Oferta potwierdzona 8 dni temu": green to 30 days, yellow to 90, red after and in months; "dziś"/"wczoraj" by calendar day; filter "Oferta potwierdzona w ciągu …" | Decided and built 14.12 |
 | [[decisions/product/the-venue-count-shows-only-when-narrowed]] | "N lokali" heads the list only when a filter or search narrows it; no count over the map; "Pokaż N lokali" in the sheet stays, with loading dots while it updates | Decided and built 14.12 |
 | [[decisions/product/clearing-filters-stays-a-chip]] | Clearing filters stays the "Wyczyść" chip beside "Filtry N"; an X inside the Filtry button rejected on research; a removable active-filter chip row built, tried and removed | Decided 14.12 |

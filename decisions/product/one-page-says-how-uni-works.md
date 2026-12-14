@@ -1,5 +1,5 @@
 ---
-description: "02.12: /jak-to-dziala (\"Jak działa UNI\") is the one page about UNI itself — it took in /o-nas and the FAQ's own answers, which are removed; definitions live only on /slownik; the public freshness signals are the date and the badge. Supersedes faq-gets-its-own-page."
+description: "02.12, renamed \"Jak to działa\" and cut to the basics 14.12: /jak-to-dziala is the one page about UNI itself — it took in /o-nas and the FAQ's own answers, which are removed; definitions live only on /slownik; the public freshness signals are the date and the badge. Supersedes faq-gets-its-own-page."
 ---
 
 # One page says how UNI works; the FAQ and /o-nas are folded into it
@@ -39,3 +39,7 @@ In V1 the things a visitor needs to trust UNI — where venues come from, that a
 ## Still open
 
 Every static page is a draft written from the code. The wording of /, /jak-to-dziala, /slownik, /suchy-styczen and /kontakt still needs Paweł's read on the home server, preferably with the static-copy-audit skill.
+
+## Amended 2026-12-14
+
+The page is called "Jak to działa" everywhere (bar, drawer, footer, homepage, Suchy styczeń, glossary), not "Jak działa UNI": a visitor does not know the short name (Paweł: "nobody will know what UNI is"). It was rebuilt as the basics: one heading, one line ("Pokazujemy lokale, w których zamówisz coś bezalkoholowego … Bez recenzji i gwiazdek."), seven plain sections (skąd są dane, data przy lokalu, bezalkoholowe to nie zawsze zero, dlaczego nie ma marek, ceny i godziny, kolejność na liście, coś się nie zgadza). Gone: the eyebrow, the problem/solution cards, the worked examples, the "Czego tu świadomie nie ma" grid, the owner box, and the sentence about how the site earns money. The address /jak-to-dziala and the anchors linked from elsewhere are unchanged. See [[decisions/product/public-copy-speaks-to-the-visitor]].

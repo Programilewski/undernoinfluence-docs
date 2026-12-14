@@ -35,4 +35,9 @@ Rewriting a legal page after every change to the system, and a published policy 
 
 If production gets a date that leaves no room for the copy pass, or if anything goes public before production that collects personal data.
 
+
+## Amended 2026-12-14
+
+The contact form added on 14.12 ([[decisions/product/contact-is-an-address-and-a-form]]) is a new processing of personal data: the policy must cover it (what is kept, for the reply only, the address emptied 12 months after handling) and must name the data controller.
+
 *See also:* [[decisions/product/public-copy-is-written-last]], [[decisions/product/analytics-are-on-from-launch]]

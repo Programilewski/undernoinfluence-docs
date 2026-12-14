@@ -1,3 +1,7 @@
+---
+description: "17.09: /suchy-styczen is a permanent address refreshed each year, never rebuilt; since 14.12 a plain page: heading, one line, where to go, what to order."
+---
+
 # Dry January is a permanent address, refreshed yearly and never rebuilt
 
 **Date:** 2026-09-17
@@ -52,3 +56,7 @@ A page that starts from zero every year. A stub indexed as thin in September and
 ## Amended 2026-12-02
 
 The v1-content-and-pages briefing confirmed the page and settled two things around it. **It does not move the launch date**: the page has to be indexed weeks before the season and production is not live on 02.12, so this January it is a link to share, and a page that has lived through one season by next December. Its "Częste pytania" button now points to "Jak działa UNI", since /faq is gone ([[decisions/product/one-page-says-how-uni-works]]). Its venue list now counts each venue's own drinks, which it missed before.
+
+## Amended 2026-12-14
+
+Paweł: "The suchy styczeń page looks ai generated too." The page is now the basics: the heading "Suchy styczeń" (also the query), one line naming the month with "Dry January" and what the page offers, "Gdzie wyjść" (the venue list and its link to the map) and "Co zamawiać" (the categories). Gone: the slogan heading, the four reason cards, the "poproszę colę" line and "Czym to nie jest". The address and the yearly-refresh rule are unchanged. See [[decisions/product/public-copy-speaks-to-the-visitor]].
