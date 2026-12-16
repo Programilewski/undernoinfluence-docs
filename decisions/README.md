@@ -58,6 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-drink-page-answers-where-to-order]] | A classic's page: one header, then "Gdzie zamówić w {miasto}" and a short list of venues with the drink's date coloured as on the list; classics on the venue menu set like every line | Decided and built 16.12 |
+| [[decisions/product/poznaj-nas-ghost-waves-once]] | Poznaj nas header: welcome one size in the text colour, all five venue types, the ghost waving his left arm once per session; sections 64 px apart, no icon tiles | Decided and built 16.12 |
+| [[decisions/product/poznaj-nas-shows-instead-of-tells]] | Poznaj nas: the squares, the brands and the freshness blocks become a sentence and an animation each; at most two things move, steps hold to be read, the ghost stays | Decided and built 16.12 |
 | [[decisions/product/the-hero-says-what-the-site-is]] | The hero: H1 "Bez % na 100%", Paweł's line naming the six categories and the venue types, one button; the six categories circle the ghost as linked 0% icons, his eye on the one in front | Decided and built 16.12 |
 | [[decisions/product/the-hero-ring-can-be-spun]] | The ring can be dragged and flicked; flicks build up; past 2 turns a second the ghost gets dizzy (spiral eye, sway) and the badges drift out and back | Decided and built 16.12 |
 | [[decisions/product/the-homepage-map-names-no-venue]] | The homepage map: "To gdzie są te lokale?", placeholder rows not invented venues, live-map pins, a count of every venue drawn, "Sprawdź mapę" | Decided and built 16.12 |
