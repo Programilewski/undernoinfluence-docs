@@ -1,3 +1,7 @@
+---
+description: "16.12 research result: which authenticator app for UNI's admin and the accounts behind it (Ente Auth recommended), where passkeys and hardware keys fit; basis of the-admin-second-factor."
+---
+
 # Authenticator App and Passkey Decision for a Solo Admin
 
 Prepared 2026-12-16 for a one-person Laravel 13 / Filament 5.11 operation in Poland. Every fact below was checked on 2026-12-16 unless another date is stated.
