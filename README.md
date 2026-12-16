@@ -65,7 +65,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 310 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `decisions/` | 311 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
 | `journals/` | 125 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
@@ -220,7 +220,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Document | What it is for | Updated |
 |---|---|---|
-| [prompts/2fa-app-choice.md](research/prompts/2fa-app-choice.md) | Prompt: which authenticator app (and whether passkeys or a hardware key) a solo founder should use for UNI's admin panel and the accounts behind it — threats, recovery, platforms, EU, cost (16.12). | — |
+| [prompts/2fa-app-choice.md](research/prompts/2fa-app-choice.md) | Prompt: which authenticator app (and whether passkeys or a hardware key) a solo founder should use for UNI's admin panel and the accounts behind it — threats, recovery, platforms, EU, cost (16.12). | 2026-12-16 |
 | [prompts/analytics-self-exclusion.md](research/prompts/analytics-self-exclusion.md) | Prompt: who is excluded from analytics an owner pays for. | ≤ 2026-09-22 |
 | [prompts/classics-versus-house-drinks.md](research/prompts/classics-versus-house-drinks.md) | Prompt: where a classic drink ends and a venue's own creation begins, and how to list both without inviting gaming. | 2026-10-07 |
 | [prompts/community-reciprocity-2.md](research/prompts/community-reciprocity-2.md) | Prompt: a community that is served, not harvested (second version). Superseded by runs 1–3. | 2026-10-03 |
@@ -232,7 +232,9 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [prompts/llm-fitness-for-uni.md](research/prompts/llm-fitness-for-uni.md) | Test battery: which model for which UNI job. | 2026-10-03 |
 | [prompts/nav-versus-footer.md](research/prompts/nav-versus-footer.md) | Prompt: what belongs in the nav and what in the footer. | ≤ 2026-09-22 |
 | [prompts/owner-verification.md](research/prompts/owner-verification.md) | Prompt: verifying venue owners without a phone call. | ≤ 2026-09-22 |
+| [prompts/tailnet-hardening.md](research/prompts/tailnet-hardening.md) | Prompt: how a solo founder should harden the Tailscale network that is the outer door to UNI's admin panel — identity, device approval, Tailnet Lock, ACLs, key expiry, and how the browser reaches /admin on production (16.12). | — |
 | [results/analytics-self-exclusion.md](research/results/analytics-self-exclusion.md) | Result: exclude owners' own visits from billed views. | ≤ 2026-09-22 |
+| [results/Authenticator App and Passkey Decision for a Solo Admin.md](research/results/Authenticator%20App%20and%20Passkey%20Decision%20for%20a%20Solo%20Admin.md) | **no description** | — |
 | [results/classics-versus-house-drinks-own-research.md](research/results/classics-versus-house-drinks-own-research.md) | Result: classics versus house drinks, Claude's own research (Warsaw menus, Polish search behaviour, the codebase), merged with the first result into one recommendation: a classic is a brandless product, a variant is a house drink linked to it. | 2026-10-08 |
 | [results/classics-versus-house-drinks.md](research/results/classics-versus-house-drinks.md) | Result (Polish): classics as a curated layer over venue menu items, linked as exact or variant; the threshold, a starting list for Poland, owner gaming, owner-panel wording. | 2026-10-07 |
 | [results/community-reciprocity-2-partial.md](research/results/community-reciprocity-2-partial.md) | Result: partial answer to the second community prompt, 02.10. | 2026-10-03 |
