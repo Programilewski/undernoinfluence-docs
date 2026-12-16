@@ -58,6 +58,11 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-hero-says-what-the-site-is]] | The hero: H1 "Bez % na 100%", Paweł's line naming the six categories and the venue types, one button; the six categories circle the ghost as linked 0% icons, his eye on the one in front | Decided and built 16.12 |
+| [[decisions/product/the-hero-ring-can-be-spun]] | The ring can be dragged and flicked; flicks build up; past 2 turns a second the ghost gets dizzy (spiral eye, sway) and the badges drift out and back | Decided and built 16.12 |
+| [[decisions/product/the-homepage-map-names-no-venue]] | The homepage map: "To gdzie są te lokale?", placeholder rows not invented venues, live-map pins, a count of every venue drawn, "Sprawdź mapę" | Decided and built 16.12 |
+| [[decisions/product/poznaj-nas-questions-share-one-answer]] | Poznaj nas: the four questions and their answer are one card; no ghost picture shows drinks | Decided and built 16.12 |
+| [[decisions/product/the-city-map-is-not-indexed]] | `/lokale/{city}` is noindex-follow; `/{city}` ranks, titled "Bary z napojami bezalkoholowymi w …" (never "Bary bezalkoholowe"); category pages use the searched phrase | Decided 15.12, built |
 | [[decisions/product/the-about-page-is-poznaj-nas]] | The page about the site is "Poznaj nas" at /poznaj-nas: a welcome, four questions with ghost scenes, one answer, the real tile as the example, the note on brands; data sources and "what is not here" removed | Decided and built 14.12 |
 | [[decisions/product/zero-zero-stands-out-on-the-menu]] | 0.0% is a bold purple pill on the menu and leads each group; the homepage asks "A wszystko jest równo 0.0%?" over one card opening the zero filter | Decided and built 14.12 |
 | [[decisions/product/public-copy-speaks-to-the-visitor]] | Public copy is written for a stranger: no "UNI" (titles end "\| Under No Influence" or drop the brand), no builder notes or legends, no volunteered money or policy statements; pages are the basics; a test guards it | Decided and built 14.12 |

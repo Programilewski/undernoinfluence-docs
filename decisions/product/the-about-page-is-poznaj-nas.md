@@ -36,3 +36,5 @@ An about page that explains the machine to a visitor who came to find a drink, a
 At the pre-production copy pass; and if the ghost scenes do not read on Paweł's phone (they are a first draft).
 
 *See also:* [[decisions/product/one-page-says-how-uni-works]], [[decisions/product/public-copy-speaks-to-the-visitor]], [[decisions/product/dry-january-is-a-permanent-page]]
+
+*Amended 2026-12-16 by [[decisions/product/poznaj-nas-questions-share-one-answer]]: the questions and the answer are one card; the "smaki i wybór" scene is a long menu, not a book.*

@@ -39,6 +39,8 @@ real page in the cluster with its own address. A filter earns a page of its own 
 is evidence people type it, and the only evidence that counts is Search Console after launch,
 not a guess before it.
 
+**Amended 15.12.2026:** a single city (`/lokale/{city}`) is no longer indexable either; it competed with the city page for the same searches. See [[decisions/product/the-city-map-is-not-indexed]].
+
 ## What this prevents
 
 Prevents fifty venues generating thousands of thin pages that compete with each other and dilute
