@@ -2,7 +2,7 @@
 
 **Date:** 2026-09-16
 **Status:** Decided
-**Executed:** partly — the owner panel's optional TOTP is built (18.09: `->profile()`, recoverable app authentication, never required), behind the panel's switch; on `/admin` the nginx allowlist, required TOTP and the failure counter are still deploy and pre-launch steps — the two `users` columns TOTP needs now exist, so `/admin` needs only its panel configuration
+**Executed:** partly — in the code 16.12.2026: `/admin` requires TOTP with recovery codes (an admin without it is sent to set it up before anything opens) and has `->profile()`; both panels' login waits per account after five failures, 30 s doubling to 15 min, cleared by a successful sign-in (`LoginFailureCounter`). The nginx allowlist is in the playbook and runs at the first deploy. The owner panel's optional TOTP was built 18.09
 **Area:** Venues | Compliance
 
 ---
