@@ -65,7 +65,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 307 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `decisions/` | 310 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
 | `journals/` | 125 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
@@ -220,6 +220,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Document | What it is for | Updated |
 |---|---|---|
+| [prompts/2fa-app-choice.md](research/prompts/2fa-app-choice.md) | Prompt: which authenticator app (and whether passkeys or a hardware key) a solo founder should use for UNI's admin panel and the accounts behind it — threats, recovery, platforms, EU, cost (16.12). | — |
 | [prompts/analytics-self-exclusion.md](research/prompts/analytics-self-exclusion.md) | Prompt: who is excluded from analytics an owner pays for. | ≤ 2026-09-22 |
 | [prompts/classics-versus-house-drinks.md](research/prompts/classics-versus-house-drinks.md) | Prompt: where a classic drink ends and a venue's own creation begins, and how to list both without inviting gaming. | 2026-10-07 |
 | [prompts/community-reciprocity-2.md](research/prompts/community-reciprocity-2.md) | Prompt: a community that is served, not harvested (second version). Superseded by runs 1–3. | 2026-10-03 |
