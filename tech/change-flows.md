@@ -81,7 +81,7 @@ The full tables (every menu operation by admin and owner, every badge, and the o
 | Action | What is written | What follows | Recorded |
 |---|---|---|---|
 | **"Dodaj produkt"** | Pivot row with `source_url` and `checked_at` (both required), then `confirmed_at` = now, `added_by` = **admin** | Menu follow-up (all four steps) | Offer log |
-| **"Potwierdź"** (still on the menu) | `confirmed_at` = now, new `source_url` and `checked_at` | Mark fresh only | **No offer log** |
+| **"Potwierdź"** (still on the menu) | `confirmed_at` = now, new `source_url` and `checked_at` | Mark fresh only | Offer log `product_confirmed`, with the date and source (17.12) |
 | **"Usuń"** / bulk "Usuń zaznaczone" | Pivot row deleted | Menu follow-up per product | Offer log |
 
 ### Venues — house drinks (`Venues/RelationManagers/DrinksRelationManager`)
@@ -106,7 +106,7 @@ The full tables (every menu operation by admin and owner, every badge, and the o
 | **Product create / import** | The product; `is_active` and `is_approved` default true | Has a public drink page once a live venue carries it | Not recorded |
 | **Product edit**: name, brand, category, ABV fields, description | The fields | Shows on every venue carrying it at once. A category change moves the product between category listings | Not recorded |
 | **Product edit**: `is_active` off | The flag | The drink page and brand page drop it (404). **The venue page still lists it, the score still counts it, and the gate still treats it as something to serve** | Not recorded |
-| **Product delete** (one or bulk) | Product, its aliases and **every venue link** deleted by the database | **No menu follow-up.** The hourly net later fixes scores and takes emptied venues offline | **No offer log for any venue that carried it** |
+| **Product delete** (one or bulk) | Product, its aliases and every venue link | Since 17.12 each venue that had it: score recounted, offline if nothing is left; the offer is not marked fresh, because nobody looked at the menu | Offer log `product_removed` with the product's name and `reason: product_deleted`, which trends ignore |
 | **Alias** create / delete | `product_aliases` row | Changes what the menu importer and resolver match | Not recorded |
 | **Brand** create / edit / delete | The brand. Delete is **refused** by the database while any product uses it | Brand page | Not recorded |
 | **Producer** create / edit / delete; associate / dissociate brands | The producer and the brand's `producer_id` | Internal only: producers are never public (producers-stay-internal) | Not recorded |
@@ -184,7 +184,7 @@ Reachable only when `UNI_OWNER_ACCESS` is on. An owner sees and edits only venue
 
 | Action | What is written | What follows | Recorded |
 |---|---|---|---|
-| **"Nadal w ofercie"** (once a day per product) | `confirmed_at` = now | Mark fresh: "Zaktualizowano dziś". The drink page says "Potwierdzone dziś" | PostHog `product_confirmed`; **no offer log** |
+| **"Nadal w ofercie"** (once a day per product) | `confirmed_at` = now | Mark fresh: "Zaktualizowano dziś". The drink page says "Potwierdzone dziś" | PostHog `product_confirmed`; offer log `product_confirmed`, as owner_reported (17.12) |
 
 ### My venue — house drinks (`Owner/.../DrinksRelationManager`)
 
@@ -208,7 +208,7 @@ Ranked by consequence. Each one is a description, not yet a decision. The mode o
 | **1** | **An owner's word looks the same as a UNI check.** Owner products and proposal products carry no source or date; owner house drinks cannot even be told apart from admin ones (`venue_drinks` has no `added_by`). "Sprawdzona karta" is decided per venue and covers every row, including those added after the check. Owner confirmations reset "Zaktualizowano" and print "Potwierdzone" on drink pages | The badge's one promise, "a person from UNI checked this card", becomes false the day an owner adds something. Backlog item 1; High before the switch is flipped | Provenance per row (add `added_by` to `venue_drinks`), "od lokalu" on owner rows, the badge dated to its check. Discussed as option B on 06.10 |
 | **2** | **Demoting an owner in the user form leaves their venue claimed.** The role changes, the venue keeps `is_claimed` and `claimed_by`, the public badge stays, and nobody can log in to manage it | The exact orphan state `UserObserver` was written to prevent, through a door it does not watch. It is also the only way to take a venue from an owner short of deleting their account | A "Odbierz lokal" action on the venue (release, audited), and the role change refused or releasing too while venues are attached |
 | **3** | **A retired product (`is_active` off) stays on venue pages.** The drink page 404s, but the venue page lists it, the score counts it and the gate keeps a venue live on it. Owners and admins can also still attach it | Two public pages disagree about the same drink; a venue can stay live on nothing real | Decide what "retired" means (probably: not shown, not counted, not attachable) and apply it in one scope |
-| **4** | **Deleting a product writes no offer history** for the venues that carried it, and their scores stay wrong until the hourly run | The record says the offer history must have no holes, because disputes and trend reports read it | Before delete, run the menu follow-up for each venue carrying it, or refuse deletion while any venue does (retire instead) |
+| **4** | **RESOLVED 17.12.** **Deleting a product writes no offer history** for the venues that carried it, and their scores stay wrong until the hourly run | The record says the offer history must have no holes, because disputes and trend reports read it | Before delete, run the menu follow-up for each venue carrying it, or refuse deletion while any venue does (retire instead) |
 | **5** | **An owner's self-erasure is instant and total.** One typed word deletes the venue listing UNI built from public sources, with its menu history, and no admin sees it first | Erasing the owner's personal data and removing a public listing of a business are two different things; the first does not obviously require the second, and the second loses data UNI collected itself | Decide: should owner self-erasure release the venue (drop the owner, their data, the badge) rather than delete it? A product decision, not a code one |
 | **6** | **Approving a proposal always creates a new product.** No search for an existing one, no way to link the proposal to it | Duplicates in the catalogue ("Heineken 0.0" twice), split drink pages, split counts | On approval, offer "link to an existing product" with the resolver's best matches |
 | **7** | **The owner never learns what happened to a proposal.** No e-mail, and the panel does not list proposals | The owner's only way to add a missing drink is a black hole | A short list of their proposals with status in the panel; e-mail on decision |
@@ -216,7 +216,7 @@ Ranked by consequence. Each one is a description, not yet a decision. The mode o
 | **9** | ~~**Admin attach marks the venue fresh "today" even when `checked_at` is in the past**~~ **Closed 08.10 as intended** | "Zaktualizowano" is the day someone vouched in the panel, not the day the menu was read; the menus import now dates every row with the import day | The updated-means-vouched-for record |
 | **10** | **Small unrecorded changes**: owner contact edits, report status changes, feature-flag edits and the inline toggle, user role changes, slug edits, claim edits after approval | Each is the kind of question a dispute asks later ("who changed our phone number?") | Extend the venue audit with contact fields; audit the report and flag actions; lock claim fields once decided |
 
-**Not faults, but worth knowing:** the admin "Potwierdź" and the owner "Nadal w ofercie" write no offer log (a confirmation changes nothing on the menu, so this is arguably right); (`venue_products.is_available`, which nothing set, was dropped 17.12); `venues.is_active` defaults to **true** in the database, so any future path that creates a venue outside the admin form and the importer publishes it unless it sets the flag itself.
+**Not faults, but worth knowing:** the admin "Potwierdź" and the owner "Nadal w ofercie" write an offer log row since 17.12, under their own action that no trend counts; (`venue_products.is_available`, which nothing set, was dropped 17.12); `venues.is_active` defaults to **true** in the database, so any future path that creates a venue outside the admin form and the importer publishes it unless it sets the flag itself.
 
 ## Open questions
 
@@ -224,7 +224,7 @@ Ranked by consequence. Each one is a description, not yet a decision. The mode o
 |---|---|---|
 | Q1 | Should an owner's own erasure delete the venue, or release it? (finding 5) | Release by default, delete only on an admin's decision |
 | Q2 | What does a retired product mean on a venue page? (finding 3) | Gone everywhere: not shown, not counted, not attachable |
-| Q3 | May a product with venues on it be deleted at all? (finding 4) | No: retire it instead, and allow deletion only of unused products |
+| Q3 | May a product with venues on it be deleted at all? (finding 4) | No: retire it instead, and allow deletion only of unused products *17.12: deleting now leaves a full history, so this is a choice and no longer a fault.* |
 | Q4 | Does every badge renewal need a source URL, like every product does? (finding 8) | Yes, one URL for the card that was checked |
 
 *See also: freshness-and-verification.md (the two signals in depth) · the catalogue-links-change-through-one-path, venue-activation-gate, what-the-badges-claim, actions-own-their-side-effects and admin-recorded-claims-v1 records · `database/schema.md` in the application, for what a database delete takes with it.*

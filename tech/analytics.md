@@ -77,22 +77,25 @@ indexed in time, weeks before the traffic it was built for arrives.
 | `venue_category_viewed` | A category accordion opened | venue_id, category |
 | `venue_directions_clicked` | "Nawiguj" tapped | venue_id, venue_name, venue_slug |
 | `venue_website_clicked`, `venue_instagram_clicked`, `venue_maps_clicked` | Outbound link tapped | venue_id, type |
-| `discovery_viewed` | The venue list and map loaded | city_slug, **city_source** (`url` / `param` / `cookie` / `default`, since 09.12: how the map's city was decided), entry_source, device |
+| `discovery_viewed` | The venue list and map loaded | city_slug, **city_source** (`url` / `param` / `cookie` / `default`, since 09.12: how the map's city was decided), entry_source, device; since 17.12 also the list state below, so the filters it opened with |
 | `discovery_city_changed` | **Since 09.12:** a city chosen on the page, in the filter or by a city bubble | city_slug, via (`filter` / `map_bubble`), city_source, seconds_since_open — the share of `default` views changed within 60 s judges the Warsaw default ([[decisions/product/the-map-opens-on-a-city]]) |
-| `discovery_searched` | A search is **committed** — typing settles for 1s, or Enter | query, result_count |
-| `discovery_category_filtered` | Category filter changed | categories, result_count |
-| `discovery_empty_results` | A filter state returns nothing, **once per distinct filter state** | full filter state |
+| `discovery_searched` | A search is **committed**: typing settles for 1 s, Enter, or it came in the link | **via** (`typed` / `link`), the list state |
+| `discovery_category_filtered` | A category **chosen** (never unticked), or arrived with in a link | **added** (what was just chosen: the only list to count from), via (`filter` / `link`), category_slugs (everything on), the list state |
+| `discovery_filter_added` | **Since 17.12:** another filter switched on: venue type, strict 0.0%, freshness, a badge | added (`venue_type:bar`, `strict_zero`, `freshness:30`…), via, the list state |
+| `discovery_empty_results` | A filter state returns nothing, **once per distinct filter state** | the list state. A fact about a choice already counted, never a second choice |
 | `discovery_sort_changed` | Sort changed | sort |
 | `category_browsed` | Category landing page loaded | category, entry_source, device |
 | `home_viewed` | **Since 17.12:** the home page loaded | entry_source, device |
 | `city_viewed` | City overview page loaded | city_slug, venue_count, entry_source, device |
 | `district_viewed` | District page loaded | city_slug, district_slug, venue_count, entry_source, device |
 | `dry_january_viewed` | `/suchy-styczen` loaded | venue_count, entry_source, device |
-| `drink_viewed` | A shared recipe's page loaded (the only drink pages since 27.10) | product_slug, venue_count, variant_count, entry_source, device |
+| `drink_viewed` | A shared recipe's page loaded (the only drink pages since 27.10) | product_id (since 17.12), product_slug, venue_count, variant_count, entry_source, device |
 | ~~`brand_viewed`~~ | **Retired 27.10:** brand pages were removed (no-brand-names-on-public-drink-labels). Old rows stay in the tables | brand_slug, venue_count |
 | `user_logged_in` | Panel login | user_id |
 
 **Since 17.12:** the landing pages above keep the channel and the device, as the list already did. The list's searches and filters (`discovery_searched`, `discovery_category_filtered`, `discovery_empty_results`, `map_area_searched`) carry `city_id`, the column the owner reports read, and `city_from`, which says how it is known: `filter` (the one city chosen) or `map` (none chosen, and the map was showing that city; Paweł, 17.12). A map zoomed out past one city, a map the visitor never had on screen (a phone's list) and several chosen cities leave it empty. `result_count_in_city` is how many results were in that city, because a list with no city chosen holds every city's venues; the daily summary counts "found nothing" from it.
+
+**The list state (17.12)** goes on every list event: query, categories, venue_types, cities, sort, freshness_filter, strict_zero_only, verified_only, owner_managed_only, map, city_from, and what was found: result_count, result_count_in_city and present_venue_ids (the venues on the list, in order). Until then strict 0.0% was known only when nothing was found, the venue type never, and the venues shown only for typed searches. A link's category is counted when the browser asks for it, so it belongs to the city on the map, and a reload or Back is not a new choice. A quick Enter is logged after the list has answered it.
 
 **Corrected 2026-08-30.** `discovery_searched` used to fire on every debounced keystroke of the
 live-bound `search` property, so one search recorded a row per prefix — `piw`, `piwo bez`,
