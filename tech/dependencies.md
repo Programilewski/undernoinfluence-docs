@@ -26,8 +26,8 @@ nine production packages, and that is deliberate.
 | blade-ui-kit/blade-heroicons | — | Icon components | low | |
 | laravel/tinker | — | REPL | low | |
 
-Dev-only: `laravel/boost`, `laravel/pail`, `laravel/pint`, `rector/rector`, `phpunit/phpunit` 12.x,
-`mockery/mockery`, `fakerphp/faker`, `nunomaduro/collision`, `laramint/laravel-brain`.
+Dev-only: `laravel/boost`, `laravel/pail`, `laravel/pint`, `rector/rector`, `phpunit/phpunit` 13.x,
+`mockery/mockery`, `fakerphp/faker`, `nunomaduro/collision`. `laramint/laravel-brain` was removed on 17.12: nobody used it.
 
 **Not installed, despite what older docs claimed:** Spatie Permissions, Spatie Media Library,
 Spatie Sluggable, Intervention Image, Laravel Telescope, PostGIS, Redis-as-cache. Roles are an enum
