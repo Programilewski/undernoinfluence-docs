@@ -480,7 +480,39 @@ ssh uni-prod-bootstrap true                                    # must now FAIL: 
 
 **The site is closed from this run on** (`site_closed: true`, the the-site-is-closed-until-launch record). The username is `uni`; read the password on the box and keep it in the password manager: `ssh -l admin uni-prod sudo cat /etc/uni/site-password`. To choose another, replace that file and run the playbook with `--tags nginx`. **Check, after the deploy (7.8):** `/` answers 401, `/bot` and `/up` answer 200, `/admin` answers 404.
 
-**The admin host** (`admin.undernoinfluence.pl`) is served once its certificate is in `/etc/uni/admin-tls/` (`fullchain.pem`, `privkey.pem`, root only) and the playbook has run again; until then the panel is closed everywhere. It needs an `A` record to the VPS's Tailscale address and a certificate issued on the PC by an OVH DNS challenge. How it is renewed and copied is still to be written, before this step.
+**The admin host** (`admin.undernoinfluence.pl`), written 17.12. Until its certificate is on the box the panel is closed everywhere.
+
+1. **Join Tailscale** on the box: `sudo tailscale up --ssh=false`, then turn key expiry off for it in the admin console. `tailscale ip -4` prints its `100.x` address.
+2. **DNS at OVH:** an `A` record `admin` → that `100.x` address. No `AAAA`. **Check:** `dig +short admin.undernoinfluence.pl` from the PC, and from the phone on Wi-Fi and on mobile data (some routers drop answers that point at 100.x).
+3. **The OVH token**, made at `https://eu.api.ovh.com/createToken/`: rights `GET`, `PUT`, `POST`, `DELETE`, each on `/domain/zone/undernoinfluence.pl/*`, validity unlimited. It can change every record of the domain, so it stays on the PC and in the password manager, never on a server.
+
+```bash
+# ==== PC ====
+pipx install certbot && pipx inject certbot certbot-dns-ovh
+install -d -m 700 ~/.config/uni && install -m 600 /dev/null ~/.config/uni/ovh.ini
+nano ~/.config/uni/ovh.ini
+#   dns_ovh_endpoint = ovh-eu
+#   dns_ovh_application_key = …
+#   dns_ovh_application_secret = …
+#   dns_ovh_consumer_key = …
+cd /var/www/undernoinfluence && scripts/admin-certificate/renew.sh            # issues it and sends it to uni-prod
+ssh -t -l admin uni-prod sudo systemctl start uni-admin-cert.service           # or wait ten minutes
+cd ansible && ansible-playbook -i inventories/production provision.yml -K --tags nginx   # the admin host appears
+```
+
+4. **Renewal by itself**, once step 3 works:
+
+```bash
+# ==== PC ====
+mkdir -p ~/.config/systemd/user
+cp /var/www/undernoinfluence/scripts/admin-certificate/uni-admin-cert*.{service,timer} ~/.config/systemd/user/
+systemctl --user daemon-reload && systemctl --user enable --now uni-admin-cert.timer
+systemctl --user start uni-admin-cert.service && journalctl --user -u uni-admin-cert -n 5     # the key must work without a prompt
+```
+
+The timer runs daily while the PC is on and catches up after it was off. A failure shows a desktop notification; with 14 days left the server e-mails as well (`uni:check-certificates`). **Check:** `https://admin.undernoinfluence.pl/admin` opens on the PC with Tailscale on, and does not open with it off.
+
+Let's Encrypt's `dns-persist-01` (one permanent DNS record, no token, renewal on the server) was not in production on 17.12.2026. When it is, it replaces steps 3 and 4.
 
 Afterwards, lock the `ubuntu` account for good: `ssh -l admin uni-prod sudo usermod --lock --expiredate 1 ubuntu`.
 

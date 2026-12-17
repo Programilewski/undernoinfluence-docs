@@ -29,6 +29,8 @@ The panel keeps the path `/admin` and gets its own host, `admin.undernoinfluence
 
 The closed weeks are weeks, not months: a password does not hurt ranking, but a new domain only starts building it once the site is open. City pages under 20 venues and thin districts are noindex on their own, so the site can open with one good Warsaw batch. The password is generated on the box and lives only there. `site_closed` in the production inventory is the one switch. `admin_host` in the inventory and `UNI_ADMIN_DOMAIN` in the box's `.env` are the same name. The session cookie stays host-only (`SESSION_DOMAIN=null`): Paweł signs in on the admin host, and looks over the public pages there too, with the admin bar.
 
+The admin host's certificate is renewed from the PC through OVH's DNS, because Let's Encrypt cannot reach a Tailscale address and the OVH token can change every record of the domain, so it never sits on the server. The server installs only a valid certificate for that name, and e-mails when either certificate has 14 days or fewer left.
+
 ## What this prevents
 
 An empty catalogue as the first impression, for a person or for Google; a launch that happens by itself at the first deploy; a panel login form reachable from the internet because one of two settings was changed.
