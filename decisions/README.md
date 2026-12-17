@@ -58,6 +58,9 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-offer-history-keeps-what-a-drink-was]] | The history keeps a product's name and category from that day, every confirmation, and a removal from each venue when a product is deleted | Decided and built 17.12, not deployed |
+| [[decisions/product/demand-is-counted-once-when-it-is-chosen]] | A category or filter is counted once, when chosen or arrived with; unticking is not recorded; every list event keeps all filters and the venues shown; demand by city, not district | Decided and built 17.12, not deployed |
+| [[decisions/product/a-search-belongs-to-the-city-its-map-shows]] | With no city chosen, the city on the visitor's map, marked as such; never the default city | Decided and built 17.12, not deployed |
 | [[decisions/product/the-site-is-closed-until-launch]] | One nginx password in front of production until launch day; /bot, /up and static files open; the panel on admin.undernoinfluence.pl over Tailscale only | Decided, in the playbook 17.12; runs at the first provision |
 | [[decisions/product/php-is-limited-per-visitor]] | nginx limits PHP requests to 5 a second per visitor (burst 30, 4 at once, 429), IPv6 per /64, Tailscale and static files exempt; PHP-FPM 20 processes; no Cloudflare in V1 | Decided, in the playbook 16.12; runs at the first provision |
 | [[decisions/product/an-owner-photo-is-a-small-raster-image]] | An owner's label photo is JPEG, PNG or WebP, at most 8 MB, on the private disk; SVG refused | Decided and built 16.12 |

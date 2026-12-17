@@ -1,3 +1,7 @@
+---
+description: "No brand name appears on any public drink label; since 17.12 a house drink named after a brand is never approved in bulk."
+---
+
 # No brand names on any public drink label
 
 **Date:** 2026-10-19
@@ -36,6 +40,8 @@ Being the test case under the new penalty, at a fine UNI can't pay, for traffic 
 ## Revisit when
 
 The stay metric measured after launch falls below the threshold (to be defined before launch, e.g. venue page → directions click and a return within 30 days), or KCPU answers that naming brands without an alcoholic line is fine. Reopening brings back names only for brands that make no alcoholic drink, each with a date it was last checked, hidden automatically once that check is over 12 months old. Brands that share an alcohol name stay stripped.
+
+**Amended 2026-12-17.** A house drink's name is public, so one that contains a catalogue brand is never approved in bulk, and the forms warn about it. A person decides each one. On the branch `performance-audit-fixes`, not deployed.
 
 ---
 

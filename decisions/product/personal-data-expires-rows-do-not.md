@@ -1,3 +1,7 @@
+---
+description: "Retention empties the personal columns and keeps the row; since 17.12 the text of messages and report notes goes with the contact details."
+---
+
 # Personal data expires; the rows holding it do not
 
 **Date:** 2026-09-16
@@ -40,6 +44,8 @@ Prevents the product destroying its own irreplaceable history in the name of a r
 ## Revisit when
 
 A table appears whose anonymous remainder is genuinely worthless — at which point deleting the row is right and this record should say so for that table specifically, not be reversed wholesale.
+
+**Amended 2026-12-17 — the text goes with the address.** A contact message and the note on a report are emptied together with the contact details after twelve months, because the text can name a person. A contact message can also be deleted by hand.
 
 ---
 

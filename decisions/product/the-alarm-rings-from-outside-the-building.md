@@ -1,3 +1,7 @@
+---
+description: "An outside switch notices when the server or its worker stops; since 17.12 production errors, waiting reboots and contact messages are e-mailed too."
+---
+
 # The alarm rings from outside the building
 
 **Date:** 2026-09-16
@@ -48,6 +52,8 @@ Prevents the specific shape of failure this application is most exposed to: ever
 ## Revisit when
 
 A second thing genuinely needs monitoring — the nightly backup is the likely first — at which point it is a second check on the same free tier, not a different product. Revisit the provider if the free tier changes terms; revisit the mechanism never, because silence is the only failure signal that survives the server being gone.
+
+**Amended 2026-12-17.** Beside the outside ping: an error on production is e-mailed to the admins at most once an hour per place, with its class and line and never its text. A waiting reboot and a new contact message are e-mailed too. Alarms go out ahead of other queued mail, only a 200 counts as healthy, and a successful backup can ping an outside check of its own. On the branch `performance-audit-fixes`, not deployed.
 
 ---
 

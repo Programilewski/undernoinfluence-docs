@@ -1,3 +1,7 @@
+---
+description: "Searches record which venues were on the list, in order; since 17.12 so does every other list event."
+---
+
 # Discovery searches record which venues came back
 
 **Date:** 2026-08-24
@@ -30,5 +34,7 @@ Prevents the only genuinely sellable B2B metric from being unbuildable at the mo
 ## Revisit when
 
 The first paid tier is defined, or the stored searches show a pattern the current event shape cannot answer — such as repeated multi-product queries, which would decide whether a product-level filter is worth building.
+
+**Amended 2026-12-17 — every list event keeps the venues shown, not only a typed search.** A chosen category or filter, and the list's opening, carry them too. The cap is the list's own length, not twenty. See [[decisions/product/demand-is-counted-once-when-it-is-chosen]].
 
 See also: [[decisions/product/analytics-three-tiers]], [[decisions/product/no-pay-to-rank]], [[decisions/product/credibility-formula-opacity]]

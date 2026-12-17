@@ -1,3 +1,7 @@
+---
+description: "An offer-log row says what kind of knowledge it is, so a first import never reads as a trend; confirmations are logged since 17.12."
+---
+
 # An Offer-Log Row Records What Kind of Knowledge It Is, Not Who Typed It
 
 **Date:** 2026-09-09
@@ -36,6 +40,8 @@ It prevents the report we intend to sell from describing our own data-entry cale
 ## Revisit when
 
 Owners maintain their own offers at scale, at which point owner reports dominate and the inference rule matters much less. Or if cataloguing routinely spans several days per venue, which would make the day-boundary inference wrong often enough to replace rather than override.
+
+**Amended 2026-12-17.** Confirmations and unchanged menus are logged too, under their own actions, which no trend counts. A product deleted from the catalogue is logged as removed, as a kind trends ignore. See [[decisions/product/the-offer-history-keeps-what-a-drink-was]].
 
 ---
 
