@@ -2,7 +2,7 @@
 
 **Date:** 2026-09-16
 **Status:** Decided
-**Executed:** partly — in the code 16.12.2026: `/admin` requires TOTP with recovery codes (an admin without it is sent to set it up before anything opens) and has `->profile()`; both panels' login waits per account after five failures, 30 s doubling to 15 min, cleared by a successful sign-in (`LoginFailureCounter`). The nginx allowlist is in the playbook and runs at the first deploy. The owner panel's optional TOTP was built 18.09
+**Executed:** partly — in the code 16.12.2026: `/admin` requires TOTP with recovery codes (an admin without it is sent to set it up before anything opens) and has `->profile()`; both panels' login waits per account after five failures, 30 s doubling to 15 min, cleared by a successful sign-in (`LoginFailureCounter`). The nginx allowlist is in the playbook and runs at the first deploy. The owner panel's optional TOTP was built 18.09. 17.12: the panel has its own host in production, `admin.undernoinfluence.pl`, in the application and the playbook; its DNS record and certificate wait for runbook Phase 7
 **Area:** Venues | Compliance
 
 ---

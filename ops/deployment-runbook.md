@@ -478,6 +478,10 @@ ansible-playbook -i inventories/production provision.yml -K    # changed=0
 ssh uni-prod-bootstrap true                                    # must now FAIL: AllowUsers ended ubuntu's login
 ```
 
+**The site is closed from this run on** (`site_closed: true`, the the-site-is-closed-until-launch record). The username is `uni`; read the password on the box and keep it in the password manager: `ssh -l admin uni-prod sudo cat /etc/uni/site-password`. To choose another, replace that file and run the playbook with `--tags nginx`. **Check, after the deploy (7.8):** `/` answers 401, `/bot` and `/up` answer 200, `/admin` answers 404.
+
+**The admin host** (`admin.undernoinfluence.pl`) is served once its certificate is in `/etc/uni/admin-tls/` (`fullchain.pem`, `privkey.pem`, root only) and the playbook has run again; until then the panel is closed everywhere. It needs an `A` record to the VPS's Tailscale address and a certificate issued on the PC by an OVH DNS challenge. How it is renewed and copied is still to be written, before this step.
+
 Afterwards, lock the `ubuntu` account for good: `ssh -l admin uni-prod sudo usermod --lock --expiredate 1 ubuntu`.
 
 ### 7.4 GitHub deploy key — **not needed** (Finding 4)
@@ -500,10 +504,11 @@ DB_PASSWORD=<from /etc/uni/db-password on the VPS>
 SESSION_DRIVER=file
 SESSION_ENCRYPT=true
 SESSION_SECURE_COOKIE=true
-SESSION_DOMAIN=undernoinfluence.pl
+SESSION_DOMAIN=null
 
 HSTS_MAX_AGE=300
 UNI_OWNER_ACCESS=false
+UNI_ADMIN_DOMAIN=admin.undernoinfluence.pl
 
 POSTHOG_KEY=<the production project's key>
 POSTHOG_HOST=https://eu.i.posthog.com
@@ -577,7 +582,7 @@ Healthchecks.io was chosen on 16.09, in the-alarm-rings-from-outside-the-buildin
 
 ```bash
 # ==== PC ====
-curl -sI https://undernoinfluence.pl | head -1                                        # 200, valid certificate
+curl -sI https://undernoinfluence.pl | head -1                                        # 401 while closed, valid certificate
 curl -sI https://undernoinfluence.pl/vendor/maplibre-gl/6.9.0/maplibre-gl.mjs | grep -i content-type   # text/javascript (C7)
 ssh uni-prod "cd /var/www/undernoinfluence/current && php artisan tinker --execute 'echo route(\"home\"), PHP_EOL, json_encode(config(\"logging.channels.stack.channels\"));'"   # https://… and ["daily"] (D1, A4)
 ssh uni-prod "ps -eo user,comm | grep -E 'php|nginx' | sort | uniq -c"                # www-data for FPM workers and queue workers (A3)
@@ -593,6 +598,13 @@ Section 6 names OVH as the host. No Ploi line is needed.
 
 - **The admin-access-is-three-layers record:** the allowlist (open question 1), **required TOTP on `/admin`**, and the **per-account failure counter**. The last two are application work, done on the PC and shipped as a tag like anything else.
 - **DPAs filed** for OVH, Scaleway (mail + backups) and PostHog, and the vendors register updated with real entries.
+
+### Launch day — opening the site
+
+1. `site_closed: false` in `ansible/inventories/production/group_vars/all.yml`, committed.
+2. `ansible-playbook -i inventories/production provision.yml -K --tags nginx`
+3. **Check, from a phone off Wi-Fi:** `/` opens without a password, `/robots.txt` and `/sitemap.xml` answer 200, `/admin` answers 404, and `curl -sI https://undernoinfluence.pl | grep -i x-robots` shows no `noindex`.
+4. Search Console: submit the sitemap, then request indexing for the home page and `/warszawa`.
 
 **Phase 7 is done when:** the whole deploy checklist is green or explicitly deferred with a reason, and the monitor has been seen to alert when the worker stopped.
 

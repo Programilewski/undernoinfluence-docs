@@ -58,6 +58,7 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-site-is-closed-until-launch]] | One nginx password in front of production until launch day; /bot, /up and static files open; the panel on admin.undernoinfluence.pl over Tailscale only | Decided, in the playbook 17.12; runs at the first provision |
 | [[decisions/product/php-is-limited-per-visitor]] | nginx limits PHP requests to 5 a second per visitor (burst 30, 4 at once, 429), IPv6 per /64, Tailscale and static files exempt; PHP-FPM 20 processes; no Cloudflare in V1 | Decided, in the playbook 16.12; runs at the first provision |
 | [[decisions/product/an-owner-photo-is-a-small-raster-image]] | An owner's label photo is JPEG, PNG or WebP, at most 8 MB, on the private disk; SVG refused | Decided and built 16.12 |
 | [[decisions/product/the-drink-page-answers-where-to-order]] | A classic's page: one header, then "Gdzie zamówić w {miasto}" and a short list of venues with the drink's date coloured as on the list; classics on the venue menu set like every line | Decided and built 16.12 |
