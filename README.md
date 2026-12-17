@@ -76,7 +76,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [pre-launch-checklist.md](roadmap/pre-launch-checklist.md) | Things whose cost of change spikes on launch day. | 2026-08-20 |
 | [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-17 |
 | [v1.md](roadmap/v1.md) | V1, Data Authority MVP: what it is and what is exposed at launch. | 2026-08-27 |
-| [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | 2026-12-13 |
+| [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | 2026-12-17 |
 | [v2.md](roadmap/v2.md) | V2, Engagement and Trust Loop: features and entry triggers. | ≤ 2026-09-22 |
 | [v3.md](roadmap/v3.md) | V3, Expansion and Monetisation: the entry gate and features. | 2026-12-01 |
 
@@ -102,7 +102,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [rules/Classics and House Drinks.md](product/rules/Classics%20and%20House%20Drinks.md) | Classic drinks versus a venue's own creations: both researches summarised (07.10 external, 08.10 own) and how it was settled 08.10 as shared recipes. | 2026-10-08 |
 | [rules/Custom Drinks Rules.md](product/rules/Custom%20Drinks%20Rules.md) | Rules for house drinks. Built without photos. | ≤ 2026-09-22 |
 | [rules/Venue Rules.md](product/rules/Venue%20Rules.md) | What counts as a venue for UNI. | ≤ 2026-09-22 |
-| [scoring.md](product/scoring.md) | Scoring specification. Largely superseded; see ADR-008. | 2026-08-18 |
+| [scoring.md](product/scoring.md) | Scoring specification. Largely superseded; see ADR-008. | 2026-12-17 |
 | [spec.html](product/spec.html) | The product specification (single source of truth), with a drift banner listing later changes. | ≤ 2026-09-22 |
 | [what-uni-is.md](product/what-uni-is.md) | What UNI is today, in the present tense. The standing description. | 2026-09-25 |
 
@@ -111,11 +111,11 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | Document | What it is for | Updated |
 |---|---|---|
 | [README.md](tech/README.md) | What tech/ is: how the system is built. | 2026-10-07 |
-| [analytics.md](tech/analytics.md) | Analytics: event capture, entitlements, the GDPR approach. | 2026-12-14 |
+| [analytics.md](tech/analytics.md) | Analytics: event capture, entitlements, the GDPR approach. | 2026-12-17 |
 | [architecture.md](tech/architecture.md) | Architecture. Empty template stub. | 2026-08-18 |
 | [badges-and-menu.md](tech/badges-and-menu.md) | Every menu operation by admin and owner, every badge and ordering, and what moves them. | 2026-12-13 |
 | [bpmn-notes.md](tech/bpmn-notes.md) | Where BPMN is useful in UNI: notes for modelling multi-actor flows. | ≤ 2026-09-22 |
-| [change-flows.md](tech/change-flows.md) | What every admin and owner panel action writes and sets off, with ten faults. | 2026-10-28 |
+| [change-flows.md](tech/change-flows.md) | What every admin and owner panel action writes and sets off, with ten faults. | 2026-12-17 |
 | [dependencies.md](tech/dependencies.md) | Dependency inventory and risk notes. Draft. | 2026-12-17 |
 | [freshness-and-verification.md](tech/freshness-and-verification.md) | The freshness and verification badges exactly as implemented, 31.08. | 2026-10-28 |
 | [local-test-scenarios.md](tech/local-test-scenarios.md) | Every way data reaches UNI going wrong — search, sites, menus, the model, lists, geocoding — and every shape a public page must survive, ranked from most to least likely, each marked with the automated test that covers it and whether it can be seen on the PC. The inventory the local fake outside world is built from. | 2026-12-02 |
@@ -123,7 +123,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [obsidian-sync.md](tech/obsidian-sync.md) | Opening docs/ as an Obsidian vault and syncing it with Syncthing. | 2026-08-10 |
 | [reference-material.md](tech/reference-material.md) | Where third-party reference material went when it left the vault. | 2026-10-07 |
 | [repository-migration.md](tech/repository-migration.md) | The move to two fresh repositories. Executed 22.09. | 2026-09-22 |
-| [scheduled-work.md](tech/scheduled-work.md) | Every scheduled command and the queue worker, and what each one does. | 2026-09-29 |
+| [scheduled-work.md](tech/scheduled-work.md) | Every scheduled command and the queue worker, and what each one does. | 2026-12-17 |
 | [security.md](tech/security.md) | Security. Template stub; points to where controls are actually documented. | 2026-08-18 |
 | [stack.md](tech/stack.md) | The technology stack. | 2026-08-27 |
 | [test.bpmn](tech/test.bpmn) | A test BPMN diagram. | ≤ 2026-09-22 |
@@ -148,7 +148,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [README.md](business/README.md) | Business documentation folder: what each file covers. | 2026-05-13 |
 | [brd.docx](business/brd.docx) | The business requirements document as Word. | ≤ 2026-09-22 |
 | [brd.html](business/brd.html) | The business requirements document rendered as HTML. | ≤ 2026-09-22 |
-| [brd.md](business/brd.md) | Business requirements document v1.0, 19.06. | 2026-12-01 |
+| [brd.md](business/brd.md) | Business requirements document v1.0, 19.06. | 2026-12-17 |
 | [competitors.md](business/competitors.md) | Competitor and positioning notes. Draft. | 2026-05-13 |
 | [Growth Strategy.md](business/Growth%20Strategy.md) | Growth channels that run without ongoing effort. Contradicts some superseded records. | ≤ 2026-09-22 |
 | [metrics.md](business/metrics.md) | Business metrics. Empty template; the event catalogue in the journals is what exists. | 2026-08-18 |
@@ -156,7 +156,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [pricing.md](business/pricing.md) | Pricing assumptions and packaging. Draft. | 2026-12-07 |
 | [user-stories.docx](business/user-stories.docx) | The user stories as Word. | ≤ 2026-09-22 |
 | [user-stories.html](business/user-stories.html) | The user stories rendered as HTML. | ≤ 2026-09-22 |
-| [user-stories.md](business/user-stories.md) | User stories. Retired as a status document 17.09; the checkboxes are not maintained. | ≤ 2026-09-22 |
+| [user-stories.md](business/user-stories.md) | User stories. Retired as a status document 17.09; the checkboxes are not maintained. | 2026-12-17 |
 
 ### `brand/` — How it speaks and looks
 
@@ -180,11 +180,11 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [audits/eprivacy.md](compliance/audits/eprivacy.md) | ePrivacy / PKE audit, June. | 2026-07-24 |
 | [audits/gdpr.md](compliance/audits/gdpr.md) | GDPR compliance audit, June. | 2026-07-24 |
 | [audits/nis2.md](compliance/audits/nis2.md) | NIS2 applicability assessment, 22.06. | 2026-07-24 |
-| [breach-runbook.md](compliance/breach-runbook.md) | Data breach notification runbook: what counts, the 72-hour steps to UODO. | 2026-06-28 |
+| [breach-runbook.md](compliance/breach-runbook.md) | Data breach notification runbook: what counts, the 72-hour steps to UODO. | 2026-12-17 |
 | [compliance.md](compliance/compliance.md) | Law-compliance issues in the app ranked by risk, 10.06. | 2026-10-09 |
 | [correspondence/kcpu-2026.md](compliance/correspondence/kcpu-2026.md) | Correspondence with KCPU, 2026: the 18.10 e-mail, KCPU's 27.10 answer (DP.44.237.2026), the 27.10 follow-up and KCPU's 10.11 answer, verbatim. | 2026-11-11 |
 | [data-map.md](compliance/data-map.md) | How data enters, moves and leaves. Stub. | 2026-05-13 |
-| [one-persons-request.md](compliance/one-persons-request.md) | One person asks what we hold about them, or asks us to delete it: where to look, what to delete, what to answer, and what stays in the backups. | — |
+| [one-persons-request.md](compliance/one-persons-request.md) | One person asks what we hold about them, or asks us to delete it: where to look, what to delete, what to answer, and what stays in the backups. | 2026-12-17 |
 | [privacy-notice.md](compliance/privacy-notice.md) | Privacy notice. Stub; the policy gets written from the app. | 2026-05-13 |
 | [ropa.md](compliance/ropa.md) | Record of processing activities (Art. 30). Stub with many TODOs. | 2026-05-13 |
 | [the-compliance-hour.md](compliance/the-compliance-hour.md) | Nine compliance items, about 75 minutes. Not yet run. | 2026-09-29 |

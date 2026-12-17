@@ -7,6 +7,12 @@
 
 ---
 
+## Amendment 17.12: confirmed, and the newer agents added
+
+Paweł was asked again before launch whether the search agents should be let in, since they can send visitors, and kept them blocked. Added to robots.txt: ChatGPT-User, Claude-SearchBot, Claude-User, Perplexity-User. The last is reported to ignore robots.txt, as a person's own request.
+
+---
+
 ## Problem
 
 AI crawlers fall into two categories: training bots (harvest content to train models) and citation bots (crawl for real-time search/answer engines like Perplexity or ChatGPT Search). Both consume UNI's manually verified venue data without contributing to UNI's discovery goals. The data UNI collects is the core asset — allowing any AI to absorb it freely undermines the value of building it.
