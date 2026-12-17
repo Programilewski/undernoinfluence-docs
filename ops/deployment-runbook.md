@@ -482,7 +482,7 @@ ssh uni-prod-bootstrap true                                    # must now FAIL: 
 
 **The admin host** (`admin.undernoinfluence.pl`), written 17.12. Until its certificate is on the box the panel is closed everywhere.
 
-1. **Join Tailscale** on the box: `sudo tailscale up --ssh=false`, then turn key expiry off for it in the admin console. `tailscale ip -4` prints its `100.x` address.
+1. **Join Tailscale** on the box: `sudo tailscale up --advertise-tags=tag:prod --ssh=false --accept-dns=false --accept-routes=false`. The tag is what the access rules act on (Paweł's devices reach it on 443 only, it reaches none of them); without it the server would count as one of his own devices. A tagged device's key does not expire; check that in the admin console. **Check, on the VPS:** `curl -m 5 http://<the PC's 100.x address>:8000` times out. `tailscale ip -4` prints its `100.x` address.
 2. **DNS at OVH:** an `A` record `admin` → that `100.x` address. No `AAAA`. **Check:** `dig +short admin.undernoinfluence.pl` from the PC, and from the phone on Wi-Fi and on mobile data (some routers drop answers that point at 100.x).
 3. **The OVH token**, made at `https://eu.api.ovh.com/createToken/`: rights `GET`, `PUT`, `POST`, `DELETE`, each on `/domain/zone/undernoinfluence.pl/*`, validity unlimited. It can change every record of the domain, so it stays on the PC and in the password manager, never on a server.
 
