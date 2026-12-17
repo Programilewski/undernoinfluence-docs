@@ -16,6 +16,7 @@ Each item is `[ ]` open or `[x]` done, with the date. Anything newly put behind 
 - [ ] **"Sprawdzona karta" has its V2 rule and its V2 copy** (hidden in V1 since 13.12). The badge means UNI's word that the card was checked recently, whoever checked it: the admin, an automated check or the owner. Before it turns on: decide what counts as an owner check (managing the venue, or an explicit action such as "Nadal w ofercie") and what counts as an automated check (the menu source re-read and matching, above what threshold); build the rule over recorded evidence (checks as rows, not the `is_verified` flag); rewrite the copy it brings back, which still says "sprawdzona pozycja po pozycji": the homepage's certainty card, /slownik, /jak-to-dziala, /regulamin. Backlog: "Fault 1, reframed 07.10" in [undone-inventory.md](undone-inventory.md), V2. Code: `Venue::verifiedBadgeIsShown()`.
 - [ ] **Owner-side faults fixed** (demoting an owner leaves the venue claimed, self-erasure deletes the venue, and the rest in `tech/change-flows.md`). Backlog: "Owner-side faults", V2.
 - [ ] **A venue's date is the oldest confirmation among its drinks**, so one owner click cannot refresh a whole venue. [[decisions/product/a-venue-is-as-fresh-as-its-oldest-drink]]
+- [ ] **The owner reports' search lists read right.** Searches carry a city only since 17.12, so check that a city's report shows them, and decide about visitors who never choose a city. `tech/analytics.md`
 - [ ] **A soft-delete window on owner self-erasure.** undone-inventory.md, section E.
 
 ## 2. On the day

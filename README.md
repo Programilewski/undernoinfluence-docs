@@ -65,8 +65,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 311 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 125 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `decisions/` | 314 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `journals/` | 126 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
@@ -74,7 +74,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 |---|---|---|
 | [README.md](roadmap/README.md) | What roadmap/ holds: the version plans and the backlog, and how to read their statuses. | 2026-10-07 |
 | [pre-launch-checklist.md](roadmap/pre-launch-checklist.md) | Things whose cost of change spikes on launch day. | 2026-08-20 |
-| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-16 |
+| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-17 |
 | [v1.md](roadmap/v1.md) | V1, Data Authority MVP: what it is and what is exposed at launch. | 2026-08-27 |
 | [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | 2026-12-13 |
 | [v2.md](roadmap/v2.md) | V2, Engagement and Trust Loop: features and entry triggers. | ≤ 2026-09-22 |
@@ -116,7 +116,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [badges-and-menu.md](tech/badges-and-menu.md) | Every menu operation by admin and owner, every badge and ordering, and what moves them. | 2026-12-13 |
 | [bpmn-notes.md](tech/bpmn-notes.md) | Where BPMN is useful in UNI: notes for modelling multi-actor flows. | ≤ 2026-09-22 |
 | [change-flows.md](tech/change-flows.md) | What every admin and owner panel action writes and sets off, with ten faults. | 2026-10-28 |
-| [dependencies.md](tech/dependencies.md) | Dependency inventory and risk notes. Draft. | 2026-10-09 |
+| [dependencies.md](tech/dependencies.md) | Dependency inventory and risk notes. Draft. | 2026-12-17 |
 | [freshness-and-verification.md](tech/freshness-and-verification.md) | The freshness and verification badges exactly as implemented, 31.08. | 2026-10-28 |
 | [local-test-scenarios.md](tech/local-test-scenarios.md) | Every way data reaches UNI going wrong — search, sites, menus, the model, lists, geocoding — and every shape a public page must survive, ranked from most to least likely, each marked with the automated test that covers it and whether it can be seen on the PC. The inventory the local fake outside world is built from. | 2026-12-02 |
 | [migration-lessons.md](tech/migration-lessons.md) | The rules the Fedora migration taught. Read before any environment move. | 2026-08-26 |
@@ -134,9 +134,9 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | Document | What it is for | Updated |
 |---|---|---|
 | [adding-a-venue.md](ops/adding-a-venue.md) | How a venue gets into UNI: what qualifies, where to find candidates, what to record, and the steps in the admin, one at a time or in a batch. | 2026-10-09 |
-| [deploy-checklist.md](ops/deploy-checklist.md) | Run before calling a deploy finished, every line with its reason. | 2026-10-09 |
-| [deployment-plan.md](ops/deployment-plan.md) | The eight deployment phases, home server and production side by side. Not executed yet. | 2026-09-29 |
-| [deployment-runbook.md](ops/deployment-runbook.md) | Every command for each deployment phase, on both servers. | 2026-12-03 |
+| [deploy-checklist.md](ops/deploy-checklist.md) | Run before calling a deploy finished, every line with its reason. | 2026-12-17 |
+| [deployment-plan.md](ops/deployment-plan.md) | The eight deployment phases, home server and production side by side. Not executed yet. | 2026-12-17 |
+| [deployment-runbook.md](ops/deployment-runbook.md) | Every command for each deployment phase, on both servers. | 2026-12-17 |
 | [going-to-production.md](ops/going-to-production.md) | What the Fedora migration's rules mean for the production servers. | 2026-09-08 |
 | [home-server-setup.md](ops/home-server-setup.md) | Putting UNI on the home server, step by step with checks. | 2026-09-30 |
 | [migrating-to-a-new-machine.md](ops/migrating-to-a-new-machine.md) | Runbook for rebuilding the dev environment on another machine. Executed 25.08. | 2026-08-26 |
@@ -184,6 +184,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [compliance.md](compliance/compliance.md) | Law-compliance issues in the app ranked by risk, 10.06. | 2026-10-09 |
 | [correspondence/kcpu-2026.md](compliance/correspondence/kcpu-2026.md) | Correspondence with KCPU, 2026: the 18.10 e-mail, KCPU's 27.10 answer (DP.44.237.2026), the 27.10 follow-up and KCPU's 10.11 answer, verbatim. | 2026-11-11 |
 | [data-map.md](compliance/data-map.md) | How data enters, moves and leaves. Stub. | 2026-05-13 |
+| [one-persons-request.md](compliance/one-persons-request.md) | One person asks what we hold about them, or asks us to delete it: where to look, what to delete, what to answer, and what stays in the backups. | — |
 | [privacy-notice.md](compliance/privacy-notice.md) | Privacy notice. Stub; the policy gets written from the app. | 2026-05-13 |
 | [ropa.md](compliance/ropa.md) | Record of processing activities (Art. 30). Stub with many TODOs. | 2026-05-13 |
 | [the-compliance-hour.md](compliance/the-compliance-hour.md) | Nine compliance items, about 75 minutes. Not yet run. | 2026-09-29 |

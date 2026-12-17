@@ -69,12 +69,39 @@ The clock starts when **you** (the controller) become **aware** that a breach ha
 ## 4. Containment Checklist
 
 - [ ] Revoke any compromised credentials (admin panel, DB, server SSH keys)
-- [ ] Rotate `APP_KEY` if session tokens may be compromised (`php artisan key:generate` — invalidates all sessions)
+- [ ] If `APP_KEY` may have leaked: the sequence in **4a** below. `key:generate` alone changes nothing on a server, because the configuration is cached
 - [ ] If DB credentials leaked: change PostgreSQL password + update `.env` on server
 - [ ] If admin panel was accessed: review `audit_logs` table for actions taken
 - [ ] Take a snapshot of relevant logs before they rotate
 - [ ] If attacker had write access: compare DB against latest backup to identify modifications
 - [ ] Block the attack vector (patch, close port, revoke token)
+
+### 4a. Replacing a leaked secret
+
+**`APP_KEY`** (written 17.12, not rehearsed). The admin's second factor is encrypted with it, so it is cleared in the same step; otherwise nobody gets into `/admin`. `/admin` answers only on Tailscale, which is what protects it until the factor is set up again.
+
+```bash
+# ==== VPS, as deploy ====
+cd /var/www/undernoinfluence/current
+php artisan key:generate --force
+psql -h 127.0.0.1 -U prod_uni_app prod_uni -c "update users set app_authentication_secret = null, app_authentication_recovery_codes = null;"
+php artisan config:cache
+sudo systemctl reload php8.5-fpm && php artisan reload
+```
+
+Then sign in to `/admin`, set the second factor up again, save the new recovery codes, and copy `shared/.env` into the password manager. Everybody is signed out, and links already sent by e-mail stop working.
+
+| Secret | Where a new one comes from | Where it goes |
+|---|---|---|
+| Database password | `alter role prod_uni_app password '…'` as `postgres` | `/etc/uni/db-password` and `DB_PASSWORD` |
+| Scaleway mail key | Scaleway console → IAM | `MAIL_PASSWORD` |
+| Scaleway backup key | Scaleway console → IAM, application `uni-backup-writer` | `BACKUP_S3_KEY`, `BACKUP_S3_SECRET` |
+| Backup archive password | The password manager | `BACKUP_ARCHIVE_PASSWORD`; keep the old one until the last archive made with it has rotated out |
+| Anthropic, Brave, Bright Data | Each provider's console | Its line in `shared/.env` |
+| OVH DNS token | OVH's API page: revoke, then create | The PC's certificate file (runbook 7.3) |
+| SSH key | `ssh-keygen` on the PC | The playbook's key list, then one playbook run |
+
+After any change in `shared/.env`: `php artisan config:cache`, reload PHP-FPM, `php artisan reload`.
 
 ---
 
@@ -171,5 +198,5 @@ pawel.milewski00@gmail.com
 | UODO notification portal | https://uodo.gov.pl/p/formularz-naruszen |
 | Incident register | `docs/compliance/incidents/README.md` |
 | Audit log (admin actions) | `/admin` → Audit Log, or `audit_logs` table |
-| Rotate APP_KEY | `php artisan key:generate` (invalidates all sessions) |
+| Rotate APP_KEY, and every other secret | Section 4a |
 | Check for DB modifications | Compare against latest `pg_dump` backup |

@@ -9,6 +9,10 @@ description: "04.12: a category tile on the home page opens the map with that ca
 **Executed:** 2026-12-04 in code (not yet deployed)
 **Area:** UI/UX | Venues
 
+## Amendment 17.12: opening a link is not a choice
+
+Opening `/lokale/{city}` no longer remembers the city (the privacy audit). Somebody following a link has chosen nothing yet, and the privacy policy says the cookie appears only after a choice. Ticking one city in the filter and tapping a city bubble still do. This replaces that part of the Rules below.
+
 ## Amendment 09.12 (night): the server remembers a bubble's city
 
 A city bubble no longer writes `uni_city` from the map's script: it asks the server, which sets the same cookie, because Safari drops a cookie a script wrote after seven days without a visit. Built on `design/mix`; see [[decisions/product/the-map-opens-on-a-city]].

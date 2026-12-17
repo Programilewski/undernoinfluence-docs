@@ -584,6 +584,8 @@ dep deploy production --tag=<the tag uni-home runs> --first-deploy
 ssh -l admin uni-prod sudo supervisorctl restart 'uni-worker:*'
 ```
 
+**Then copy the finished `shared/.env` into the password manager** (added 17.12, the ops audit). This is the first moment it holds `APP_KEY`, and the backups leave `.env` out on purpose. Without that key a rebuilt server cannot read the admin's second factor. Do it again after every later change to the file.
+
 ### 7.9 First admin (A10)
 
 ```bash
@@ -606,7 +608,56 @@ php artisan backup:list
 
 Restore it into an empty scratch database on the same box (never staging), using the procedure rehearsed on 18.09: download, `7z x` with the password, `createdb scratch_restore`, `psql scratch_restore < db-dumps/…sql`, compare row counts table by table, `dropdb scratch_restore`.
 
+### 7.10a Restore production
+
+Written 17.12 (the ops audit) and **not rehearsed yet**. Case A is the one to rehearse, on the home server, before launch. When only part of the data is wrong (one venue, one bad bulk edit), restore the archive into `scratch_restore` as in 7.10 and copy the rows back instead.
+
+**Case A — the server is fine, the database is damaged.**
+
+```bash
+# ==== VPS, as deploy ====
+cd /var/www/undernoinfluence/current
+php artisan down
+
+# ==== VPS, as admin ====
+sudo supervisorctl stop 'uni-worker:*'
+sudo mv /etc/cron.d/uni /root/uni.cron                      # no job may run against a half-loaded database
+sudo -u postgres pg_dump -Fc prod_uni | sudo tee /root/damaged.dump >/dev/null   # keep the damaged copy
+sudo ls -lh /root/damaged.dump                              # not empty, before going on
+```
+
+Download the archive chosen in the Scaleway console, unpack it with `7z x` and the archive password, then:
+
+```bash
+# ==== VPS, as admin ====
+sudo -u postgres dropdb prod_uni
+sudo -u postgres createdb -O prod_uni_app -T template0 -E UTF8 prod_uni
+
+# ==== VPS, as deploy, in the unpacked archive ====
+psql -h 127.0.0.1 -U prod_uni_app -v ON_ERROR_STOP=1 prod_uni < db-dumps/<the .sql file>
+cd /var/www/undernoinfluence/current
+php artisan migrate --force                                 # only does something if the code is newer than the archive
+```
+
+Put the uploaded files back only if they are missing too: the archive holds `storage/app/public` and `storage/app/private`, which belong in `shared/storage/app/`. Fetched menu files are not in it; they are fetched again on their cycle.
+
+**Before opening the site: repeat every erasure and deletion made since the archive was taken.** The old copy brings those people's data back. The list is in the erasure requests' mail thread and in the damaged copy's `audit_logs`.
+
+```bash
+# ==== VPS, as admin ====
+sudo mv /root/uni.cron /etc/cron.d/uni
+sudo supervisorctl start 'uni-worker:*'
+# ==== VPS, as deploy ====
+php artisan cache:clear && php artisan up
+```
+
+**Check:** the venue count in `/admin` is what the archive's date should give, a venue page opens with its picture, the scheduler widget is green within five minutes. Delete `/root/damaged.dump` and the unpacked archive once nothing more is needed from them: both hold personal data.
+
+**Case B — the server is gone.** If OVH's automated backup of the VPS is on and recent, restoring it from OVH's panel is faster: it brings back the whole disk, `.env` included. Otherwise: a new VPS, 7.2 and 7.3 (the playbook), `shared/.env` from the password manager with **the old `APP_KEY`** and the new `DB_PASSWORD` from `/etc/uni/db-password`, the DNS records to the new address, 7.8 without `--first-deploy`, then Case A from `dropdb` on, uploaded files included. Without the old `APP_KEY`, follow the key steps in `compliance/breach-runbook.md`, section 4.
+
 ### 7.11 Monitor
+
+Two checks at the outside service, both by e-mail: `UNI_HEALTHCHECK_PING_URL` (every five minutes) and, since 17.12, `UNI_BACKUP_PING_URL` (once a day, pinged only by a backup that succeeded; give it a few hours' grace). `MAIL_MAILER` must be `smtp` on production: every other alarm travels by mail, and a deploy now stops if it is not.
 
 Healthchecks.io was chosen on 16.09, in the-alarm-rings-from-outside-the-building record, so that decision is already settled. Create one check with a 5-minute period and a 10-minute grace, and set `UNI_HEALTHCHECK_PING_URL` in `shared/.env`. Then run `php artisan config:cache`, or deploy again. **Check:** the first ping arrives within five minutes. Then prove the alarm works: `sudo supervisorctl stop 'uni-worker:*'`, wait for the alert, and start the workers again.
 

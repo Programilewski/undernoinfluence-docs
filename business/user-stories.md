@@ -636,7 +636,7 @@ Acceptance criteria use **Given / When / Then** where helpful.
 <summary>Acceptance Criteria</summary>
 
 - [ ] The owner panel allows adding products from the global catalog to their venue's `venue_products` pivot
-- [ ] The owner panel allows removing products from their venue (sets `is_available = false` on the pivot, does not delete the product from the global catalog)
+- [ ] The owner panel allows removing products from their venue (removes the pivot row, does not delete the product from the global catalog)
 - [ ] The owner can add house-recipe drinks: name (required), base category (required), description (optional)
 - [ ] All changes are logged in `venue_offer_logs` with `added_by = venue_owner` and a timestamp
 - [ ] Changes are reflected on the public venue profile on the next page request — no admin approval gate
@@ -900,9 +900,9 @@ Acceptance criteria use **Given / When / Then** where helpful.
 
 - [ ] The venue edit form has a "Dodaj produkt" relationship manager (Filament repeater or table action)
 - [ ] The product selector offers a searchable autocomplete over all `is_approved = true` products in the global catalog
-- [ ] Selecting a product creates a `venue_products` pivot record with `added_by = admin` and `is_available = true`
+- [ ] Selecting a product creates a `venue_products` pivot record with `added_by = admin`
 - [ ] Linking a product that is already linked to the venue shows a validation error: "Ten produkt jest już przypisany do tego lokalu"
-- [ ] Removing the link sets `is_available = false` on the pivot — it does not delete the product from the global catalog
+- [ ] Removing the link deletes the pivot row — it does not delete the product from the global catalog
 
 </details>
 

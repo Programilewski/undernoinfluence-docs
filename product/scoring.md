@@ -38,7 +38,7 @@ the same supplier.
 ### What affects bar width
 - Number of distinct products in the category (primary driver)
 - Diversity of brands/producers (boosts score)
-- Availability: only `is_available = true` products count
+- Availability: a drink on the menu counts; one taken off is removed from it (there is no "unavailable" flag since 17.12)
 - Data confidence (stale products don't contribute fully — see §3)
 
 ### What does NOT affect bar width
@@ -83,7 +83,7 @@ Criteria:
 > *Lokal z potwierdzoną ofertą bezalkoholową.*
 
 Criteria:
-- At least one `is_available` product in any category
+- At least one product in any category
 - That product has been confirmed as real at some point (not auto-imported without verification)
 - Data is not entirely stale (at least one product confirmed within **365 days**)
 

@@ -533,7 +533,7 @@ These are the source for B2B owner dashboard in V2.
 | NFR | Requirement |
 |-----|-------------|
 | NFR-08 | Architecture must support 1,000 venues without code changes |
-| NFR-09 | Must support multi-city with a single env flag change (`UNI_MULTI_CITY=true`) |
+| NFR-09 | Must support multi-city: a city goes live by being active with venues in it (the `UNI_MULTI_CITY` flag was removed 17.12) |
 
 ### Security
 
@@ -626,7 +626,6 @@ These are the source for B2B owner dashboard in V2.
 |--------|------|-------|
 | `venue_id` | FK → venues | |
 | `product_id` | FK → products | |
-| `is_available` | boolean | Currently stocked |
 | `added_by` | enum | admin / venue_owner / proposal_approved / seed |
 | `added_at` | timestamp | |
 
@@ -919,7 +918,7 @@ Items accepted into V1 with known limitations. Each must be resolved before the 
 | Analytics | First-party events + PostHog | Google Analytics | Data ownership; no third-party cookies; GDPR-cleaner |
 | URL structure | Flat `/miejsce/{slug}` | `/{city}/miejsce/{slug}` | Avoids 301s on multi-city expansion |
 | AI crawler policy | Block all | Allow | Data moat; UNI data not for LLM training |
-| Multi-city gate | Env flag (`UNI_MULTI_CITY`) | Feature branch | One-line flip; no code change for expansion |
+| Multi-city gate | None: an active city with venues is live (flag removed 17.12) | Env flag | The flag was never on, and on it listed cities with nothing in them |
 | Auth in V1 | Stripped (no auth) | Included | Validate demand before GDPR complexity |
 
 ### C — Glossary

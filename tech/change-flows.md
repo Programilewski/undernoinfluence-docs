@@ -216,7 +216,7 @@ Ranked by consequence. Each one is a description, not yet a decision. The mode o
 | **9** | ~~**Admin attach marks the venue fresh "today" even when `checked_at` is in the past**~~ **Closed 08.10 as intended** | "Zaktualizowano" is the day someone vouched in the panel, not the day the menu was read; the menus import now dates every row with the import day | The updated-means-vouched-for record |
 | **10** | **Small unrecorded changes**: owner contact edits, report status changes, feature-flag edits and the inline toggle, user role changes, slug edits, claim edits after approval | Each is the kind of question a dispute asks later ("who changed our phone number?") | Extend the venue audit with contact fields; audit the report and flag actions; lock claim fields once decided |
 
-**Not faults, but worth knowing:** the admin "Potwierdź" and the owner "Nadal w ofercie" write no offer log (a confirmation changes nothing on the menu, so this is arguably right); `venue_products.is_available` exists and nothing reads or writes it; `venues.is_active` defaults to **true** in the database, so any future path that creates a venue outside the admin form and the importer publishes it unless it sets the flag itself.
+**Not faults, but worth knowing:** the admin "Potwierdź" and the owner "Nadal w ofercie" write no offer log (a confirmation changes nothing on the menu, so this is arguably right); (`venue_products.is_available`, which nothing set, was dropped 17.12); `venues.is_active` defaults to **true** in the database, so any future path that creates a venue outside the admin form and the importer publishes it unless it sets the flag itself.
 
 ## Open questions
 
