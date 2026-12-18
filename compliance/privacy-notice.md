@@ -140,7 +140,7 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 
 **4. The mailbox's retention — 12 months after the matter is closed (decided 18.12).** No quarterly clean-up is promised, because none runs today. The 18.12 proposal, kept for the record: No law sets a period for support e-mail, and published schedules range from 4 months to 2 years. The common figure for contact-form mail is 12 months. The proposal is to match the app: delete a thread 12 months after its last message, by hand, on the first of each quarter (the mailbox has no rule the app can run). Say no and the row comes out of the table.
 
-**5. PostHog.** 30 days confirmed by Paweł 18.12. "Discard client IP data" is on (Paweł, 18.12), so punkt 4 says the IP is not stored. Still open: which PostHog entity is the contracting party, and whether its DPA is accepted.
+**5. PostHog.** 30 days confirmed by Paweł 18.12. "Discard client IP data" is on (Paweł, 18.12), so punkt 4 says the IP is not stored. The party is PostHog Inc., a US company (Paweł, 18.12); the data sits in its EU Cloud in Frankfurt. Still open: whether its DPA is accepted, and whether punkt 8 names PostHog Inc. with the EU-US Data Privacy Framework as the safeguard for access from the US.
 
 **6. Outside the repository.**
 - **OVH** hosts the domain's DNS and mail (MX `mx1–3.mail.ovh.net`), so OVH is the mailbox provider for both the replies and the correspondence. It is named in punkt 4.
@@ -156,7 +156,7 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 | # | Item | Where |
 |---|---|---|
 | 2 | Legal basis for answering messages (f) and for erasure requests (c) | §3 |
-| 4 | PostHog: entity, DPA, EU-only storage | §4, §8 |
+| 4 | PostHog Inc.: DPA accepted; punkt 8 names the DPF for access from the US | §4, §8 |
 | 5 | DPAs: PostHog; Anthropic's read. OVH signed 18.12; Scaleway's is part of its General Terms, accepted with the account (only the Object Storage free trial ended, 18.12) | §4 |
 | 6 | Session and `uni_city` cookies as strictly necessary | §5 |
 | 8 | Anthropic's SCC module and DPF, after reading its DPA | §8 |

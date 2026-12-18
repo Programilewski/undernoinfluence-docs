@@ -26,7 +26,7 @@ status: draft — built from audits/2026-12-18-privacy-data-map.md; the public c
 |---|---|---|---|---|---|
 | OVH | VPS, domain, mailbox | All | Server in Warsaw, PL; mailbox EU (`urn:v1:eu:resource:emailDomain`) | Signed (18.12) | None needed if EU |
 | Scaleway | Transactional Email; Object Storage for backups | 3, 9 | France (fr-par) | Part of Scaleway's General Terms, accepted with the account; the Object Storage free trial ended 18.12, billing only | None needed |
-| PostHog | Product analytics, after consent | 4 | EU cloud `[CONFIRM: entity]` | `[CONFIRM: accepted]` | `[CONFIRM: SCCs or DPF for the US parent]` |
+| PostHog Inc. (US) | Product analytics, after consent | 4 | EU Cloud, AWS Frankfurt | `[CONFIRM: accepted]` | US company: EU-US Data Privacy Framework per its privacy policy `[CONFIRM: DPF list entry; SCCs in the DPA]` |
 | Anthropic | Reading menu files | 7 | US | In the Commercial Terms, accepted with them; text not yet read | SCCs in the DPA `[CONFIRM: module, DPF]` |
 | Tailscale | Admin's private network | 8 | `[CONFIRM]` | `[CONFIRM]` | `[CONFIRM]` |
 
@@ -149,5 +149,5 @@ Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps
 | # | Item |
 |---|---|
 | 2 | DPAs: PostHog, Tailscale; Anthropic's DPA read. OVH signed 18.12; Scaleway's in its General Terms |
-| 3 | PostHog entity; Tailscale region. PostHog discards client IP (18.12); OVH mailbox in the EU |
+| 3 | Tailscale region. PostHog Inc. is the party (18.12) and discards client IP; OVH mailbox in the EU |
 | 4 | Legal bases for activities 1 and 3; Art. 14(5)(b) for activity 7 |
