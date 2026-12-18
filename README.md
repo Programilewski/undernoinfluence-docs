@@ -74,7 +74,7 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 |---|---|---|
 | [README.md](roadmap/README.md) | What roadmap/ holds: the version plans and the backlog, and how to read their statuses. | 2026-10-07 |
 | [pre-launch-checklist.md](roadmap/pre-launch-checklist.md) | Things whose cost of change spikes on launch day. | 2026-08-20 |
-| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-17 |
+| [undone-inventory.md](roadmap/undone-inventory.md) | The backlog: every open item, sorted into Launch, After launch, V2 and V3. | 2026-12-18 |
 | [v1.md](roadmap/v1.md) | V1, Data Authority MVP: what it is and what is exposed at launch. | 2026-08-27 |
 | [v2-switch-checklist.md](roadmap/v2-switch-checklist.md) | Everything that must be done before, on and after the day UNI_OWNER_ACCESS is switched on: V2's day-one checklist. | 2026-12-17 |
 | [v2.md](roadmap/v2.md) | V2, Engagement and Trust Loop: features and entry triggers. | ≤ 2026-09-22 |
@@ -337,5 +337,5 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Document | What it is for | Updated |
 |---|---|---|
-| [udits/2026-12-18-privacy-data-map.md](audits/2026-12-18-privacy-data-map.md) | What personal data the app collects, stores and sends on 18.12, read from the code: the data map, recipients, what fires before consent, and how the live policy differs. Input for the privacy notice and the ROPA. | — |
+| [udits/2026-12-18-privacy-data-map.md](audits/2026-12-18-privacy-data-map.md) | What personal data the app collects, stores and sends on 18.12, read from the code: the data map, recipients, what fires before consent, and how the live policy differs. Input for the privacy notice and the ROPA. | 2026-12-18 |
 <!-- index:end -->
