@@ -65,7 +65,7 @@ Nie sprzedajemy danych i nie przekazujemy ich nikomu w celach reklamowych. Poni�
 | **PostHog** | Analityka, wyłącznie po Twojej zgodzie | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania (PostHog go nie zapisuje) | Serwery w UE `[CONFIRM: podmiot i umowa]` |
 | **Anthropic** | Odczytuje pliki publicznych kart menu i zwraca listę napojów bezalkoholowych | Treść karty menu, z danymi osobowymi, jeśli przypadkiem na niej są. Żadnych danych osób odwiedzających Serwis | USA (punkt 8) |
 
-Każdy z tych podmiotów działa na podstawie umowy powierzenia przetwarzania danych `[CONFIRM: OVH podpisana 18.12; Scaleway do odnowienia z kontem; PostHog]`. Czcionki i mapy są serwowane z naszego serwera, więc żaden zewnętrzny dostawca czcionek ani map nie widzi Twojego adresu IP.
+Każdy z tych podmiotów działa na podstawie umowy powierzenia przetwarzania danych `[CONFIRM: PostHog]`. Czcionki i mapy są serwowane z naszego serwera, więc żaden zewnętrzny dostawca czcionek ani map nie widzi Twojego adresu IP.
 
 ## 5. Pliki cookie i localStorage
 
@@ -157,7 +157,7 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 |---|---|---|
 | 2 | Legal basis for answering messages (f) and for erasure requests (c) | §3 |
 | 4 | PostHog: entity, DPA, EU-only storage | §4, §8 |
-| 5 | DPAs: Scaleway renewed with the account (lapsed with Object Storage, 18.12); PostHog; Anthropic read. OVH signed | §4 |
+| 5 | DPAs: PostHog; Anthropic's read. OVH signed 18.12; Scaleway's is part of its General Terms, accepted with the account (only the Object Storage free trial ended, 18.12) | §4 |
 | 6 | Session and `uni_city` cookies as strictly necessary | §5 |
 | 8 | Anthropic's SCC module and DPF, after reading its DPA | §8 |
 | 9 | Effective date: the launch day | §10 |
