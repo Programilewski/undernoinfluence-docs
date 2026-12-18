@@ -62,8 +62,8 @@ Nie sprzedajemy danych i nie przekazujemy ich nikomu w celach reklamowych. Poni�
 |---|---|---|---|
 | **OVH** | Serwer, na którym działa Serwis, domena i skrzynka pocztowa kontakt@ | Wszystkie dane opisane w tej polityce, korespondencja e-mail | Serwer w Polsce (Warszawa); skrzynka w UE |
 | **Scaleway** | Wysyłka automatycznych e-maili (np. potwierdzenie usunięcia danych) i przechowywanie zaszyfrowanych kopii zapasowych | Adres e-mail i treść wiadomości; zaszyfrowana kopia bazy danych | Francja |
-| **PostHog** | Analityka, wyłącznie po Twojej zgodzie | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania (PostHog go nie zapisuje) | Serwery w UE `[CONFIRM: podmiot i umowa]` |
-| **Anthropic** | Odczytuje pliki publicznych kart menu i zwraca listę napojów bezalkoholowych | Treść karty menu, z danymi osobowymi, jeśli przypadkiem na niej są. Żadnych danych osób odwiedzających Serwis | USA (punkt 8) |
+| **PostHog** (PostHog Inc., USA; dane w UE, Frankfurt) | Analityka, wyłącznie po Twojej zgodzie | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania (PostHog go nie zapisuje) | Serwery w UE `[CONFIRM: podmiot i umowa]` |
+| **Anthropic** (Anthropic Ireland Limited, Irlandia) | Odczytuje pliki publicznych kart menu i zwraca listę napojów bezalkoholowych | Treść karty menu, z danymi osobowymi, jeśli przypadkiem na niej są. Żadnych danych osób odwiedzających Serwis | Także poza EOG, m.in. USA (punkt 8) |
 
 Każdy z tych podmiotów działa na podstawie umowy powierzenia przetwarzania danych `[CONFIRM: PostHog]`. Czcionki i mapy są serwowane z naszego serwera, więc żaden zewnętrzny dostawca czcionek ani map nie widzi Twojego adresu IP.
 
@@ -108,9 +108,11 @@ Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (u
 
 ## 8. Przekazywanie danych poza Europejski Obszar Gospodarczy
 
-Anthropic, który odczytuje pliki kart menu, przetwarza je w USA. Podstawą przekazania są standardowe klauzule umowne zatwierdzone przez Komisję Europejską, zawarte w umowie powierzenia Anthropic `[CONFIRM: uwaga 7]`. Nie przekazujemy mu danych osób odwiedzających Serwis — wyłącznie treść kart, które lokale same publikują.
+**Anthropic**, który odczytuje pliki kart menu, przetwarza je także poza Europejskim Obszarem Gospodarczym, m.in. w USA. Podstawą przekazania są standardowe klauzule umowne zatwierdzone przez Komisję Europejską, włączone do umowy powierzenia przetwarzania danych z Anthropic. Nie przekazujemy mu danych osób odwiedzających Serwis — wyłącznie treść kart, które lokale same publikują.
 
-Pozostałe dane przechowujemy w Unii Europejskiej `[CONFIRM: PostHog]`.
+**PostHog** przechowuje dane analityczne w UE, ale jako spółka amerykańska może je przetwarzać także w USA. Podstawą jest udział PostHog Inc. w programie EU-US Data Privacy Framework, dla którego Komisja Europejska stwierdziła odpowiedni stopień ochrony, oraz standardowe klauzule umowne w umowie powierzenia przetwarzania danych z PostHog `[CONFIRM: DPA podpisana w aplikacji PostHog]`.
+
+Pozostałe dane przechowujemy w Unii Europejskiej.
 
 ## 9. Bezpieczeństwo
 
@@ -147,7 +149,7 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 - **The home server** matters only if it ever holds a copy of production data. If it does, it is another place the personal data lives, outside the backups' encryption and rotation, and every period in punkt 6 has to hold there too. It is not a recipient (it is yours), so it does not go in the policy, but it goes in the ROPA's security measures and the breach runbook. The simple rule is to give the home server a production copy only with `contact_messages`, `venue_inaccuracy_reports` and `venue_erasure_requests` emptied.
 - **Spreadsheets** — the admin panel has no exporters, so only something you copy by hand reaches one. Venue data is not personal; e-mail addresses are. A sheet with addresses is a copy the anonymisation never reaches, and a Google Sheet would add Google as a recipient. The rule: no personal data in spreadsheets, or delete the sheet within the same 12 months.
 
-**7. Why Anthropic's DPA matters.** Menu files can carry a manager's phone or a sole trader's name, so Anthropic processes personal data on your behalf. That requires an Art. 28 contract, and sending it to the US requires a Chapter V safeguard. Anthropic's DPA, with the SCCs, is part of its Commercial Terms and was accepted with them, so the contract exists. Reading it settles what punkt 8 may say: which SCC module, whether Anthropic also relies on the EU-US Data Privacy Framework, how long API inputs are kept, and its subprocessors. Without that, punkt 8 states a safeguard nobody has checked. It is a one-hour read, not a blocker to the sourcing work.
+**7. Anthropic's DPA — read 18.12 (by Claude, for Paweł).** Menu files can carry a manager's phone or a sole trader's name, so Anthropic processes personal data on our behalf. What the documents say: EEA customers contract with **Anthropic Ireland, Limited** (Commercial Terms, preamble). The DPA (effective 24.02.2025) "is incorporated into and forms part of" the Commercial Terms — no signature. Transfers: the SCCs, Module Two (controller to processor) and/or Module Three, "hereby incorporated by reference and will be deemed to have been executed" (§I.1), Irish law (Sched. 3). **No mention of the Data Privacy Framework.** Subprocessors include GCP, AWS and Azure, "Worldwide" (trust.anthropic.com/subprocessors), so processing outside the EEA, the US included, is real. Retention: API inputs and outputs deleted within 30 days, except where flagged for the Usage Policy (up to 2 years) or required by law (Privacy Center article 7996866, 01.07.2026); everything within 30 days of the contract ending (DPA §H.1). Punkt 4 and 8 rewritten to match.
 
 **8. Device storage.** The live page cites Art. 5(3) of Directive 2002/58/EC. In Poland that is now implemented by the Prawo komunikacji elektronicznej (in force since 10.11.2024). Which cookie counts as strictly necessary is the reviewer's decision, `uni_city` especially.
 
@@ -159,5 +161,4 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 | 4 | PostHog Inc.: DPA accepted; punkt 8 names the DPF for access from the US | §4, §8 |
 | 5 | DPAs: PostHog; Anthropic's read. OVH signed 18.12; Scaleway's is part of its General Terms, accepted with the account (only the Object Storage free trial ended, 18.12) | §4 |
 | 6 | Session and `uni_city` cookies as strictly necessary | §5 |
-| 8 | Anthropic's SCC module and DPF, after reading its DPA | §8 |
 | 9 | Effective date: the launch day | §10 |

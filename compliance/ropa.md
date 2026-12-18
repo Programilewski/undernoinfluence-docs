@@ -26,8 +26,8 @@ status: draft — built from audits/2026-12-18-privacy-data-map.md; the public c
 |---|---|---|---|---|---|
 | OVH | VPS, domain, mailbox | All | Server in Warsaw, PL; mailbox EU (`urn:v1:eu:resource:emailDomain`) | Signed (18.12) | None needed if EU |
 | Scaleway | Transactional Email; Object Storage for backups | 3, 9 | France (fr-par) | Part of Scaleway's General Terms, accepted with the account; the Object Storage free trial ended 18.12, billing only | None needed |
-| PostHog Inc. (US) | Product analytics, after consent | 4 | EU Cloud, AWS Frankfurt | `[CONFIRM: accepted]` | US company: EU-US Data Privacy Framework per its privacy policy `[CONFIRM: DPF list entry; SCCs in the DPA]` |
-| Anthropic | Reading menu files | 7 | US | In the Commercial Terms, accepted with them; text not yet read | SCCs in the DPA `[CONFIRM: module, DPF]` |
+| PostHog Inc. (US) | Product analytics, after consent | 4 | EU Cloud, AWS Frankfurt | `[CONFIRM: accepted]` | US company: EU-US Data Privacy Framework per its privacy policy DPA §10: processes in the US; DPF participant (§10.3) and module 2 SCCs (§10.4) |
+| Anthropic Ireland, Limited (EEA customers) | Reading menu files | 7 | Worldwide via GCP, AWS, Azure; US included | DPA of 24.02.2025, incorporated into the Commercial Terms (read 18.12) | SCCs Module Two/Three incorporated (DPA §I.1); no DPF. API inputs and outputs deleted within 30 days, up to 2 years if flagged |
 | Tailscale | Admin's private network | 8 | `[CONFIRM]` | `[CONFIRM]` | `[CONFIRM]` |
 
 Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps, Healthchecks.io — they receive search queries, venue facts or a health ping, never data about a person (the 17.12 privacy audit).
@@ -104,7 +104,7 @@ Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps
 - **Data categories:** a venue's public name, address, website, phone and e-mail as the venue publishes them; menu files, which may carry a phone number or name in their footer. Nothing personal is extracted: `sourcing_candidates` and `place_listings` never hold a person's name, firm name or NIP.
 - **Legal basis:** Art. 6(1)(f). Source: the venue's own public pages (Art. 14 information through the policy and the `/bot` page) `[CONFIRM: Art. 14(5)(b) reliance for incidental menu data]`.
 - **Recipients:** Anthropic (menu text and images, read twice); the public (the listing itself).
-- **Transfers outside the EEA:** US, Anthropic — SCCs in its DPA `[CONFIRM]`.
+- **Transfers outside the EEA:** US and elsewhere, through Anthropic's subprocessors — SCCs Module Two/Three incorporated in its DPA (read 18.12).
 - **Retention:** venue data while the venue is listed; only the current menu file, deleted when replaced, rejected or erased, and never in the backups (`config/backup.php` excludes `sourcing/menus`).
 - **Source in code:** `SafeFetcher`, `AnthropicMessages`, `MenuSourceRecorder`, `EraseVenueAction`.
 
@@ -148,6 +148,6 @@ Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps
 
 | # | Item |
 |---|---|
-| 2 | DPAs: PostHog, Tailscale; Anthropic's DPA read. OVH signed 18.12; Scaleway's in its General Terms |
+| 2 | DPAs: PostHog (generate and sign in the app, Legal), Tailscale. OVH signed 18.12; Scaleway's in its General Terms; Anthropic's incorporated, read 18.12 |
 | 3 | Tailscale region. PostHog Inc. is the party (18.12) and discards client IP; OVH mailbox in the EU |
 | 4 | Legal bases for activities 1 and 3; Art. 14(5)(b) for activity 7 |
