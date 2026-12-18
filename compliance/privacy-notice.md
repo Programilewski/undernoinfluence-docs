@@ -14,7 +14,7 @@ status: draft for review — built from audits/2026-12-18-privacy-data-map.md; n
 
 ## 1. Kto odpowiada za Twoje dane
 
-Administratorem Twoich danych osobowych jest **Paweł Milewski**, który prowadzi serwis Under No Influence pod adresem undernoinfluence.pl. `[CONFIRM: adres do korespondencji — patrz uwaga 1 na końcu]`
+Administratorem Twoich danych osobowych jest **Paweł Milewski**, który prowadzi serwis Under No Influence pod adresem undernoinfluence.pl.
 
 W każdej sprawie dotyczącej danych napisz na **kontakt@undernoinfluence.pl**. Nie wyznaczyliśmy inspektora ochrony danych.
 
@@ -48,7 +48,7 @@ Do przeglądania Serwisu nie potrzebujesz konta. Serwis nie prowadzi rejestracji
 | Poprawienie danych lokalu po zgłoszeniu i odpowiedź | Adres e-mail, uwaga | Prawnie uzasadniony interes: rzetelne dane w Serwisie (art. 6 ust. 1 lit. f RODO) |
 | Obsługa żądania usunięcia danych i zachowanie dowodu, że zostało wykonane | Imię i nazwisko, e-mail, notatki | Obowiązek prawny (art. 6 ust. 1 lit. c w związku z art. 17 RODO) `[CONFIRM]` |
 | Bezpieczeństwo, wykrywanie automatycznego pobierania danych, usuwanie błędów | Logi serwera | Prawnie uzasadniony interes: ochrona Serwisu (art. 6 ust. 1 lit. f RODO) |
-| Analityka PostHog | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania | Zgoda (art. 6 ust. 1 lit. a RODO) |
+| Analityka PostHog | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania (PostHog go nie zapisuje) | Zgoda (art. 6 ust. 1 lit. a RODO) |
 | Prowadzenie listy lokali i aktualnej oferty napojów bezalkoholowych | Publiczne dane lokalu, plik karty menu | Prawnie uzasadniony interes: pokazanie, gdzie można zamówić napój bezalkoholowy (art. 6 ust. 1 lit. f RODO) |
 | Anonimowe statystyki | Zdarzenia bez identyfikatora | Nie są danymi osobowymi |
 
@@ -60,12 +60,12 @@ Nie sprzedajemy danych i nie przekazujemy ich nikomu w celach reklamowych. Poni�
 
 | Podmiot | Co robi | Jakie dane | Gdzie |
 |---|---|---|---|
-| **OVH** | Serwer, na którym działa Serwis, domena i skrzynka pocztowa kontakt@ | Wszystkie dane opisane w tej polityce, korespondencja e-mail | Serwer w Polsce (Warszawa); skrzynka `[CONFIRM: region]` |
+| **OVH** | Serwer, na którym działa Serwis, domena i skrzynka pocztowa kontakt@ | Wszystkie dane opisane w tej polityce, korespondencja e-mail | Serwer w Polsce (Warszawa); skrzynka w UE |
 | **Scaleway** | Wysyłka automatycznych e-maili (np. potwierdzenie usunięcia danych) i przechowywanie zaszyfrowanych kopii zapasowych | Adres e-mail i treść wiadomości; zaszyfrowana kopia bazy danych | Francja |
-| **PostHog** | Analityka, wyłącznie po Twojej zgodzie | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania | Serwery w UE `[CONFIRM: podmiot i umowa]` |
+| **PostHog** | Analityka, wyłącznie po Twojej zgodzie | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania (PostHog go nie zapisuje) | Serwery w UE `[CONFIRM: podmiot i umowa]` |
 | **Anthropic** | Odczytuje pliki publicznych kart menu i zwraca listę napojów bezalkoholowych | Treść karty menu, z danymi osobowymi, jeśli przypadkiem na niej są. Żadnych danych osób odwiedzających Serwis | USA (punkt 8) |
 
-Każdy z tych podmiotów działa na podstawie umowy powierzenia przetwarzania danych `[CONFIRM: każda zaakceptowana]`. Czcionki i mapy są serwowane z naszego serwera, więc żaden zewnętrzny dostawca czcionek ani map nie widzi Twojego adresu IP.
+Każdy z tych podmiotów działa na podstawie umowy powierzenia przetwarzania danych `[CONFIRM: OVH podpisana 18.12; Scaleway do odnowienia z kontem; PostHog]`. Czcionki i mapy są serwowane z naszego serwera, więc żaden zewnętrzny dostawca czcionek ani map nie widzi Twojego adresu IP.
 
 ## 5. Pliki cookie i localStorage
 
@@ -87,7 +87,7 @@ Po upływie tych terminów usuwamy dane osobowe, a zostaje wyłącznie zapis bez
 |---|---|
 | Adres e-mail i treść wiadomości z formularza kontaktowego | 12 miesięcy od jej obsłużenia, a jeśli nie została obsłużona — od jej otrzymania |
 | Adres e-mail i uwaga ze zgłoszenia nieaktualnych danych | 12 miesięcy od zamknięcia zgłoszenia, a jeśli nie zostało zamknięte — od jego otrzymania |
-| Korespondencja w skrzynce kontakt@ | 12 miesięcy od ostatniej wiadomości w wątku `[CONFIRM: uwaga 4]` |
+| Korespondencja w skrzynce kontakt@ | 12 miesięcy od zamknięcia sprawy |
 | Żądanie usunięcia profilu lokalu | Dane osoby zgłaszającej usuwamy po wykonaniu żądania; po odmowie — 12 miesięcy od niej |
 | Logi serwera | 30 dni |
 | Dane w PostHog | 30 dni; identyfikator w Twojej przeglądarce — do 12 miesięcy albo do wycofania zgody |
@@ -122,11 +122,7 @@ Pozostałe dane przechowujemy w Unii Europejskiej `[CONFIRM: PostHog]`.
 
 Żaden system nie jest całkowicie bezpieczny. Jeśli dojdzie do naruszenia, które może Ci zagrozić, poinformujemy Cię o tym.
 
-## 10. Dzieci
-
-Serwis nie jest skierowany do osób poniżej 16 lat. Nie pytamy o wiek i go nie sprawdzamy, bo do przeglądania Serwisu nie potrzeba żadnych danych. Jeśli masz mniej niż 16 lat, nie włączaj analityki w ustawieniach cookies — zgodę może za Ciebie wyrazić rodzic lub opiekun. Jeśli jesteś rodzicem i uważasz, że Twoje dziecko przesłało nam swoje dane, napisz do nas — usuniemy je.
-
-## 11. Zmiany polityki
+## 10. Zmiany polityki
 
 Gdy zmienimy sposób przetwarzania danych, zaktualizujemy tę politykę i datę poniżej. Zmiana obowiązuje od opublikowania nowej wersji.
 
@@ -136,15 +132,15 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 
 ## Review notes (English)
 
-**1. The controller's name — required.** GDPR Art. 13(1)(a) requires "the identity and the contact details of the controller"; for a person acting on their own account, the identity is their name, so leaving it out is not an option while you are the controller. A home address is a separate question. Art. 13 is satisfied by a working contact channel, and the e-mail already is one. The Polish e-services act (UŚUDE, Art. 5 ust. 2) asks a *usługodawca* for name, place of residence and address, but its definition (Art. 2 pkt 6) covers only someone providing the service "prowadząc, chociażby ubocznie, działalność zarobkową lub zawodową". Whether V1, with no revenue, already counts is the reviewer's call. The way to avoid a home address on a public page is a correspondence address (a P.O. box or a virtual office), or a registered business later, when its address replaces yours. Your name is already on the live page and in the terms.
+**1. The controller's name — required; no address (decided 18.12).** Paweł: V1 is for building presence, so no address goes on the page; the name and kontakt@ meet Art. 13(1)(a). The rest of this note stays as the reasoning, for the day the service earns money: GDPR Art. 13(1)(a) requires "the identity and the contact details of the controller"; for a person acting on their own account, the identity is their name, so leaving it out is not an option while you are the controller. A home address is a separate question. Art. 13 is satisfied by a working contact channel, and the e-mail already is one. The Polish e-services act (UŚUDE, Art. 5 ust. 2) asks a *usługodawca* for name, place of residence and address, but its definition (Art. 2 pkt 6) covers only someone providing the service "prowadząc, chociażby ubocznie, działalność zarobkową lub zawodową". Whether V1, with no revenue, already counts is the reviewer's call. The way to avoid a home address on a public page is a correspondence address (a P.O. box or a virtual office), or a registered business later, when its address replaces yours. Your name is already on the live page and in the terms.
 
-**2. Scope.** Poland only, as decided 18.12. An expansion to other EU countries reopens punkt 8 (transfers), punkt 10 (the age differs by country) and the complaint authority.
+**2. Scope.** Poland only, as decided 18.12. An expansion to other EU countries reopens punkt 8 (transfers) and the complaint authority.
 
-**3. Children — the proposal and why.** Poland never used the Art. 8 option to lower the age of digital consent, so it is 16, and the planned 15-year limit for social-media accounts does not touch this. Art. 8 applies only where consent is the basis for an information society service offered directly to a child. Here that is one thing, PostHog, so the section targets exactly that. No age check is proposed: a site with no accounts would have to collect data to verify age, which defeats minimisation, and Art. 8(2) asks for reasonable efforts "taking into consideration available technology". The risk here is low: a pseudonymous identifier, 30 days, analytics off by default. The section says the site is not aimed at under-16s, tells under-16s not to switch analytics on, and gives parents a deletion route. It mentions no drinks of any kind.
+**3. Children — section removed (decided 18.12).** Art. 8 applies only where both conditions hold — consent is the basis, and the service is offered directly to a child (EDPB Guidelines 05/2020, paragraphs 127 and 130) — and Art. 13 asks for no age statement. UNI is not aimed at children, so the policy states no age. The 18.12 proposal, kept for the record: Poland never used the Art. 8 option to lower the age of digital consent, so it is 16, and the planned 15-year limit for social-media accounts does not touch this. Art. 8 applies only where consent is the basis for an information society service offered directly to a child. Here that is one thing, PostHog, so the section targets exactly that. No age check is proposed: a site with no accounts would have to collect data to verify age, which defeats minimisation, and Art. 8(2) asks for reasonable efforts "taking into consideration available technology". The risk here is low: a pseudonymous identifier, 30 days, analytics off by default. The section says the site is not aimed at under-16s, tells under-16s not to switch analytics on, and gives parents a deletion route. It mentions no drinks of any kind.
 
-**4. The mailbox's retention — a proposal.** No law sets a period for support e-mail, and published schedules range from 4 months to 2 years. The common figure for contact-form mail is 12 months. The proposal is to match the app: delete a thread 12 months after its last message, by hand, on the first of each quarter (the mailbox has no rule the app can run). Say no and the row comes out of the table.
+**4. The mailbox's retention — 12 months after the matter is closed (decided 18.12).** No quarterly clean-up is promised, because none runs today. The 18.12 proposal, kept for the record: No law sets a period for support e-mail, and published schedules range from 4 months to 2 years. The common figure for contact-form mail is 12 months. The proposal is to match the app: delete a thread 12 months after its last message, by hand, on the first of each quarter (the mailbox has no rule the app can run). Say no and the row comes out of the table.
 
-**5. PostHog.** 30 days confirmed by Paweł 18.12. Still open: which PostHog entity is the contracting party, whether its DPA is accepted, and whether "Discard client IP data" is on. If it is on, punkt 3 can say the IP is not stored.
+**5. PostHog.** 30 days confirmed by Paweł 18.12. "Discard client IP data" is on (Paweł, 18.12), so punkt 4 says the IP is not stored. Still open: which PostHog entity is the contracting party, and whether its DPA is accepted.
 
 **6. Outside the repository.**
 - **OVH** hosts the domain's DNS and mail (MX `mx1–3.mail.ovh.net`), so OVH is the mailbox provider for both the replies and the correspondence. It is named in punkt 4.
@@ -159,12 +155,9 @@ Obowiązuje od: `[CONFIRM: data wdrożenia]`
 
 | # | Item | Where |
 |---|---|---|
-| 1 | Correspondence address, or a decision that the e-mail is enough | §1 |
 | 2 | Legal basis for answering messages (f) and for erasure requests (c) | §3 |
-| 3 | Mailbox region at OVH | §4 |
-| 4 | PostHog: entity, DPA, IP setting, EU-only storage | §4, §8 |
-| 5 | Every processor's DPA accepted: OVH, Scaleway, PostHog, Anthropic | §4 |
+| 4 | PostHog: entity, DPA, EU-only storage | §4, §8 |
+| 5 | DPAs: Scaleway renewed with the account (lapsed with Object Storage, 18.12); PostHog; Anthropic read. OVH signed | §4 |
 | 6 | Session and `uni_city` cookies as strictly necessary | §5 |
-| 7 | Mailbox retention of 12 months, and the quarterly deletion | §6 |
 | 8 | Anthropic's SCC module and DPF, after reading its DPA | §8 |
-| 9 | Effective date | §11 |
+| 9 | Effective date: the launch day | §10 |

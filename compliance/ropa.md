@@ -14,7 +14,7 @@ status: draft — built from audits/2026-12-18-privacy-data-map.md; the public c
 
 ## Controller
 
-- **Controller:** Paweł Milewski, operating undernoinfluence.pl `[CONFIRM: correspondence address]`
+- **Controller:** Paweł Milewski, operating undernoinfluence.pl; no postal address published in V1 (decided 18.12), contact by e-mail
 - **Contact for data protection:** kontakt@undernoinfluence.pl
 - **Representative (Art. 27):** not applicable — the controller is in the EU
 - **Data protection officer:** none appointed `[CONFIRM: not required — no large-scale monitoring, no special categories]`
@@ -24,8 +24,8 @@ status: draft — built from audits/2026-12-18-privacy-data-map.md; the public c
 
 | Processor | Service | Activities | Data location | DPA | Transfer safeguard |
 |---|---|---|---|---|---|
-| OVH | VPS, domain, mailbox | All | Server in Warsaw, PL; mailbox `[CONFIRM: region]` | Part of OVH's terms `[CONFIRM: accepted]` | None needed if EU |
-| Scaleway | Transactional Email; Object Storage for backups | 3, 9 | France (fr-par) | `[CONFIRM: accepted]` | None needed |
+| OVH | VPS, domain, mailbox | All | Server in Warsaw, PL; mailbox EU (`urn:v1:eu:resource:emailDomain`) | Signed (18.12) | None needed if EU |
+| Scaleway | Transactional Email; Object Storage for backups | 3, 9 | France (fr-par) | Lapsed with the Object Storage (18.12); renewed with the account `[CONFIRM: renewed]` | None needed |
 | PostHog | Product analytics, after consent | 4 | EU cloud `[CONFIRM: entity]` | `[CONFIRM: accepted]` | `[CONFIRM: SCCs or DPF for the US parent]` |
 | Anthropic | Reading menu files | 7 | US | In the Commercial Terms, accepted with them; text not yet read | SCCs in the DPA `[CONFIRM: module, DPF]` |
 | Tailscale | Admin's private network | 8 | `[CONFIRM]` | `[CONFIRM]` | `[CONFIRM]` |
@@ -40,7 +40,7 @@ Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps
 - **Legal basis:** Art. 6(1)(f), answering the message `[CONFIRM]`.
 - **Recipients:** OVH (server and mailbox); Scaleway (encrypted backups).
 - **Transfers outside the EEA:** none.
-- **Retention:** `contact_messages.contact_email` and `message` emptied 12 months after `reviewed_at`, or after arrival if never handled (`uni:anonymise-expired-data`, `uni.retention.contact_months`). Mailbox threads: 12 months after the last message, deleted by hand each quarter `[CONFIRM: proposed 18.12]`.
+- **Retention:** `contact_messages.contact_email` and `message` emptied 12 months after `reviewed_at`, or after arrival if never handled (`uni:anonymise-expired-data`, `uni.retention.contact_months`). Mailbox threads: 12 months after the matter is closed, deleted by hand (decided 18.12).
 - **Source in code:** `ContactMessageController`, `StoreContactMessageRequest`, `AnonymiseExpiredData`.
 
 ## 2. Venue inaccuracy reports
@@ -69,7 +69,7 @@ Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps
 
 - **Purpose:** understand how the site is used.
 - **Data subjects:** visitors who accept analytics; never signed-in accounts, never internal traffic.
-- **Data categories:** random browser identifier (`ph_*` cookie and localStorage), pages viewed, clicks (autocapture), page leave; the IP address in transit through the `/goblin` proxy. Search text is stripped from URLs before sending. Session recording, heatmaps, surveys, dead clicks and performance capture are off (`PostHogOptionsArePinnedTest`).
+- **Data categories:** random browser identifier (`ph_*` cookie and localStorage), pages viewed, clicks (autocapture), page leave; the IP address in transit through the `/goblin` proxy, not stored: "Discard client IP data" is on in the project (Paweł, 18.12). Search text is stripped from URLs before sending. Session recording, heatmaps, surveys, dead clicks and performance capture are off (`PostHogOptionsArePinnedTest`).
 - **Legal basis:** Art. 6(1)(a) consent; device storage needs consent under the Prawo komunikacji elektronicznej.
 - **Recipients:** PostHog.
 - **Transfers outside the EEA:** `[CONFIRM: none if EU cloud only; the US parent's access is covered by its DPA]`.
@@ -141,15 +141,13 @@ Not processors of personal data: Brave Search, Bright Data, GUGiK, Overture Maps
 - Personal data anonymised on schedule (`uni:anonymise-expired-data`, daily).
 - A strict content security policy; no third-party scripts before consent; fonts and maps self-hosted.
 - Server configuration from Ansible, run from the PC.
-- **The home server:** if it ever holds a copy of production data, it carries the same retention, and the copy has `contact_messages`, `venue_inaccuracy_reports` and `venue_erasure_requests` emptied first `[CONFIRM: rule proposed 18.12]`.
-- **Spreadsheets:** no personal data is copied into one; the admin panel has no exporters `[CONFIRM: rule proposed 18.12]`.
+- **The home server:** if it ever holds a copy of production data, it carries the same retention, and the copy has `contact_messages`, `venue_inaccuracy_reports` and `venue_erasure_requests` emptied first. Guidance, not a strict rule for now (decided 18.12).
+- **Spreadsheets:** no personal data is copied into one; the admin panel has no exporters. Guidance, not a strict rule for now (decided 18.12).
 
 ## Open items
 
 | # | Item |
 |---|---|
-| 1 | Correspondence address for the controller |
-| 2 | DPAs accepted with OVH, Scaleway, PostHog, Tailscale; Anthropic's DPA read |
-| 3 | OVH mailbox region; PostHog entity and IP setting; Tailscale region |
+| 2 | DPAs: Scaleway renewed, PostHog, Tailscale; Anthropic's DPA read. OVH signed 18.12 |
+| 3 | PostHog entity; Tailscale region. PostHog discards client IP (18.12); OVH mailbox in the EU |
 | 4 | Legal bases for activities 1 and 3; Art. 14(5)(b) for activity 7 |
-| 5 | Mailbox retention, home-server copy and spreadsheet rules (proposed 18.12) |

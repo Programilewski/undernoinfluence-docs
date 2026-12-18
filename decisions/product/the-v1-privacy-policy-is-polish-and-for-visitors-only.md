@@ -6,10 +6,11 @@ description: "18.12: the V1 privacy policy is written in Polish from what the co
 
 **Date:** 2026-12-18
 **Status:** Decided
-**Executed:** partly — 18.12 the page `/polityka-prywatnosci`, the draft `compliance/privacy-notice.md` and the record `compliance/ropa.md` rewritten on the branch `delete-warning-and-strict-csp`; not merged or deployed. Left: the `[CONFIRM]` items (address, mailbox retention, DPAs with OVH, Scaleway and PostHog, the PostHog IP setting, the OVH mailbox region, the effective date)
+**Executed:** partly — 18.12 the page `/polityka-prywatnosci`, the draft `compliance/privacy-notice.md` and the record `compliance/ropa.md` rewritten, merged into `main`; the evening's answers applied (see the amendment). Left: the Scaleway account renewed with its DPA, PostHog's entity and DPA, Anthropic's DPA read, the effective date set on launch day
 **Area:** Analytics | Brand
 
 ---
+
 
 ## Problem
 
@@ -26,6 +27,8 @@ Paweł chose the last: V1 is Poland only, in Polish, and the owner section is no
 ## Rules
 
 The code is the source and the policy follows it, never the reverse. Every processor appears by name (OVH, Scaleway, PostHog, Anthropic) and nobody who is not one. Retention periods on the page are read from the app's settings where they exist, so a changed setting changes the sentence, and tests fail if the page and the servers disagree on log retention or backup length. Anything not confirmed by Paweł stays marked `[CONFIRM]` in the draft and is listed as open; the ROPA is internal and never published.
+
+**Amended 2026-12-18 (evening) — Paweł's answers.** *No address* on the page: V1 is for building presence; the name and kontakt@ meet Art. 13(1)(a). *No section on children* and no age stated: Art. 8 needs both consent and a service offered directly to a child (EDPB Guidelines 05/2020, paragraphs 127 and 130), and UNI is not aimed at children; Art. 13 asks for no age. *The mailbox* is kept 12 months after the matter is closed — no quarterly clean-up promised, because none runs. *OVH's DPA is signed*, and its mailbox is in the EU. *PostHog discards client IP*, so the page says the address is not stored. *The effective date* is launch day. *The home-server copy and spreadsheet rules* in the ROPA stay guidance, not strict rules, for now. *Scaleway's Object Storage lapsed*, and with it the DPA; the backups' destination waits on its renewal. Tests in `PublishedPagesAreTrueTest` pin the mailbox wording, the IP sentence and the missing age section.
 
 ## What this prevents
 
