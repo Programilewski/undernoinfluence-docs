@@ -65,8 +65,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 
 | Folder | What it holds | Index |
 |---|---|---|
-| `decisions/` | 317 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
-| `journals/` | 126 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
+| `decisions/` | 318 decision records: why something is the way it is | [decisions/README.md](decisions/README.md) |
+| `journals/` | 127 session journals, one per working day, and the Canary Register | [journals/README.md](journals/README.md) |
 
 ### `roadmap/` — What is next, and what is not done
 
@@ -185,8 +185,8 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [correspondence/kcpu-2026.md](compliance/correspondence/kcpu-2026.md) | Correspondence with KCPU, 2026: the 18.10 e-mail, KCPU's 27.10 answer (DP.44.237.2026), the 27.10 follow-up and KCPU's 10.11 answer, verbatim. | 2026-11-11 |
 | [data-map.md](compliance/data-map.md) | How data enters, moves and leaves. Stub. | 2026-05-13 |
 | [one-persons-request.md](compliance/one-persons-request.md) | One person asks what we hold about them, or asks us to delete it: where to look, what to delete, what to answer, and what stays in the backups. | 2026-12-17 |
-| [privacy-notice.md](compliance/privacy-notice.md) | Privacy notice. Stub; the policy gets written from the app. | 2026-05-13 |
-| [ropa.md](compliance/ropa.md) | Record of processing activities (Art. 30). Stub with many TODOs. | 2026-05-13 |
+| [privacy-notice.md](compliance/privacy-notice.md) | The V1 privacy policy, drafted in Polish from the code on 18.12 — the source of the /polityka-prywatnosci page. A draft for review, not legal advice; open points marked [CONFIRM]. | 2026-12-18 |
+| [ropa.md](compliance/ropa.md) | Record of processing activities (Art. 30), filled for V1 from the code on 18.12: nine activities, their data, recipients, transfers, retention and safeguards. Internal, never published. Open points marked [CONFIRM]. | 2026-12-18 |
 | [the-compliance-hour.md](compliance/the-compliance-hour.md) | Nine compliance items, about 75 minutes. Not yet run. | 2026-09-29 |
 
 ### `learning/` — How the code works, explained
@@ -332,4 +332,10 @@ The thinking behind Under No Influence: plans, decisions, references, runbooks a
 | [VAULT REVIEW.md](archive/VAULT%20REVIEW.md) | An early review of the whole vault: strategy strong, tactics outdated. History only. | ≤ 2026-09-22 |
 | [vault-todos.md](archive/vault-todos.md) | An early todo list for the vault. Superseded by roadmap/undone-inventory.md. | ≤ 2026-09-22 |
 | [view.png](archive/view.png) | Screenshot of an old view. | ≤ 2026-09-22 |
+
+### Not in any folder
+
+| Document | What it is for | Updated |
+|---|---|---|
+| [udits/2026-12-18-privacy-data-map.md](audits/2026-12-18-privacy-data-map.md) | What personal data the app collects, stores and sends on 18.12, read from the code: the data map, recipients, what fires before consent, and how the live policy differs. Input for the privacy notice and the ROPA. | — |
 <!-- index:end -->

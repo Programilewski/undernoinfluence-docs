@@ -1,82 +1,170 @@
 ---
-description: "Privacy notice. Stub; the policy gets written from the app."
-version: 0.1
+description: "The V1 privacy policy, drafted in Polish from the code on 18.12 — the source of the /polityka-prywatnosci page. A draft for review, not legal advice; open points marked [CONFIRM]."
+version: 0.2
 owner: Paweł Milewski
-updated: 2026-05-13
-status: draft
+updated: 2026-12-18
+status: draft for review — built from audits/2026-12-18-privacy-data-map.md; not legal advice
 ---
 
-# Privacy Notice
+# Polityka prywatności — projekt (V1)
 
-Public privacy notice for users of the marketplace.
+> **Projekt do przeglądu, nie porada prawna.** Opisuje wyłącznie to, co robi kod na 18.12.2026 (gałąź `delete-warning-and-strict-csp`) i co potwierdził Paweł. Nie stwierdza zgodności z żadnym przepisem. Punkty oznaczone `[CONFIRM: …]` wymagają decyzji przed publikacją; ich lista jest na końcu, po angielsku. Zakres: V1, tylko Polska, bez sekcji dla właścicieli lokali (`UNI_OWNER_ACCESS` wyłączony). Strona `/polityka-prywatnosci` jest napisana z tego tekstu.
 
-## Controller
+---
 
-- Controller name: TODO
-- Registered address: TODO
-- Contact email: TODO
-- Data protection contact: TODO
+## 1. Kto odpowiada za Twoje dane
 
-## What Data We Collect
+Administratorem Twoich danych osobowych jest **Paweł Milewski**, który prowadzi serwis Under No Influence pod adresem undernoinfluence.pl. `[CONFIRM: adres do korespondencji — patrz uwaga 1 na końcu]`
 
-TODO: Describe in plain language the categories of data collected from:
+W każdej sprawie dotyczącej danych napisz na **kontakt@undernoinfluence.pl**. Nie wyznaczyliśmy inspektora ochrony danych.
 
-- visitors,
-- registered users,
-- business accounts,
-- venue or listing owners,
-- payment customers,
-- support contacts,
-- newsletter subscribers.
+## 2. Jakie dane zbieramy
 
-## Why We Use Data
+Do przeglądania Serwisu nie potrzebujesz konta. Serwis nie prowadzi rejestracji.
 
-TODO: Explain purposes in user-friendly language:
+### Dane, które nam podajesz
 
-- account creation and login,
-- marketplace listing and profile management,
-- communication between users and businesses,
-- payments, invoices, or billing,
-- fraud prevention and platform security,
-- analytics and product improvement,
-- marketing communications where consent is required.
+- **Formularz kontaktowy** — Twój adres e-mail i treść wiadomości.
+- **Zgłoszenie nieaktualnych danych lokalu** — jeśli zgłosisz nieaktualne dane lokalu, zapisujemy podany adres e-mail i Twoją uwagę, żeby móc odpowiedzieć.
+- **Wiadomości e-mail do nas** — adres, z którego piszesz, i treść korespondencji. Dotyczy to też żądania usunięcia profilu lokalu: zapisujemy wtedy imię i nazwisko, adres e-mail i notatki potrzebne do jego obsługi.
 
-## Legal Bases
+### Dane zbierane automatycznie
 
-TODO: Explain the legal bases in plain language, including contract, legal obligation, legitimate interest, and consent where applicable.
+- **Anonimowe statystyki** — co zostało wyświetlone lub kliknięte (np. profil lokalu, filtr, wyszukiwana fraza), kiedy, w którym mieście i z jakiego rodzaju urządzenia. Nie zapisujemy przy tym adresu IP, identyfikatora sesji, nazwy przeglądarki ani żadnego identyfikatora osoby. Z wyszukiwanych fraz usuwamy adresy e-mail i numery telefonów. Tych danych nie da się powiązać z Tobą.
+- **Logi serwera** — przy każdym żądaniu serwer zapisuje adres IP, nazwę przeglądarki, adres strony i stronę, z której przychodzisz.
+- **Analityka PostHog** — tylko jeśli się na nią zgodzisz (punkt 5).
+- **Lokalizacja** — tylko jeśli wybierzesz sortowanie „Najbliżej”, a przeglądarka zapyta Cię o zgodę. Współrzędne trafiają do serwera wyłącznie po to, żeby posortować wyniki — nie zapisujemy ich w bazie danych ani w logach.
 
-## Analytics
+### Dane z innych źródeł
 
-TBD: Describe analytics tools and events after implementation is confirmed.
+- **Publiczne dane lokali** — nazwa, adres, strona internetowa oraz telefon i e-mail lokalu, jeśli lokal sam je publikuje. Jeśli prowadzisz lokal jako osoba fizyczna, mogą to być Twoje dane.
+- **Karty menu** — nasz robot UNIbot czyta publiczne karty menu na stronach lokali, żeby sprawdzić, jakie napoje bezalkoholowe można w nich zamówić. Zapisujemy nazwy tych napojów, nie dane osobowe. Plik karty może jednak przypadkiem je zawierać, np. telefon albo imię i nazwisko osoby prowadzącej lokal w stopce. Dlatego trzymamy wyłącznie aktualny plik karty, dostępny tylko dla administratora.
 
-Related document: `../tech/analytics.md`.
+## 3. Po co używamy danych i na jakiej podstawie
 
-## Vendors
+| Cel | Dane | Podstawa prawna |
+|---|---|---|
+| Odpowiedź na wiadomość z formularza lub e-mail | Adres e-mail, treść | Prawnie uzasadniony interes: odpowiedź na Twoją wiadomość (art. 6 ust. 1 lit. f RODO) `[CONFIRM]` |
+| Poprawienie danych lokalu po zgłoszeniu i odpowiedź | Adres e-mail, uwaga | Prawnie uzasadniony interes: rzetelne dane w Serwisie (art. 6 ust. 1 lit. f RODO) |
+| Obsługa żądania usunięcia danych i zachowanie dowodu, że zostało wykonane | Imię i nazwisko, e-mail, notatki | Obowiązek prawny (art. 6 ust. 1 lit. c w związku z art. 17 RODO) `[CONFIRM]` |
+| Bezpieczeństwo, wykrywanie automatycznego pobierania danych, usuwanie błędów | Logi serwera | Prawnie uzasadniony interes: ochrona Serwisu (art. 6 ust. 1 lit. f RODO) |
+| Analityka PostHog | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania | Zgoda (art. 6 ust. 1 lit. a RODO) |
+| Prowadzenie listy lokali i aktualnej oferty napojów bezalkoholowych | Publiczne dane lokalu, plik karty menu | Prawnie uzasadniony interes: pokazanie, gdzie można zamówić napój bezalkoholowy (art. 6 ust. 1 lit. f RODO) |
+| Anonimowe statystyki | Zdarzenia bez identyfikatora | Nie są danymi osobowymi |
 
-TBD: List categories of vendors used to operate the service.
+Gdy podstawą jest prawnie uzasadniony interes, możesz wnieść sprzeciw (punkt 7).
 
-Detailed internal records are maintained in `vendors/README.md`.
+## 4. Komu przekazujemy dane
 
-## International Transfers
+Nie sprzedajemy danych i nie przekazujemy ich nikomu w celach reklamowych. Poniżej są wszystkie podmioty, które przetwarzają dane w naszym imieniu:
 
-TBD: Confirm whether any data is transferred outside the EEA and which safeguards apply.
+| Podmiot | Co robi | Jakie dane | Gdzie |
+|---|---|---|---|
+| **OVH** | Serwer, na którym działa Serwis, domena i skrzynka pocztowa kontakt@ | Wszystkie dane opisane w tej polityce, korespondencja e-mail | Serwer w Polsce (Warszawa); skrzynka `[CONFIRM: region]` |
+| **Scaleway** | Wysyłka automatycznych e-maili (np. potwierdzenie usunięcia danych) i przechowywanie zaszyfrowanych kopii zapasowych | Adres e-mail i treść wiadomości; zaszyfrowana kopia bazy danych | Francja |
+| **PostHog** | Analityka, wyłącznie po Twojej zgodzie | Losowy identyfikator przeglądarki, odwiedzane strony, kliknięcia, adres IP w trakcie przesyłania | Serwery w UE `[CONFIRM: podmiot i umowa]` |
+| **Anthropic** | Odczytuje pliki publicznych kart menu i zwraca listę napojów bezalkoholowych | Treść karty menu, z danymi osobowymi, jeśli przypadkiem na niej są. Żadnych danych osób odwiedzających Serwis | USA (punkt 8) |
 
-## Retention
+Każdy z tych podmiotów działa na podstawie umowy powierzenia przetwarzania danych `[CONFIRM: każda zaakceptowana]`. Czcionki i mapy są serwowane z naszego serwera, więc żaden zewnętrzny dostawca czcionek ani map nie widzi Twojego adresu IP.
 
-TODO: Describe how long user data, business data, billing records, analytics events, and logs are kept.
+## 5. Pliki cookie i localStorage
 
-## User Rights
+| Nazwa | Po co | Kiedy powstaje | Jak długo | Zgoda |
+|---|---|---|---|---|
+| Cookie sesji (nazwa z konfiguracji) i `XSRF-TOKEN` | Chronią formularze przed podszyciem się pod Twoją przeglądarkę. Sesja po stronie serwera nie zawiera adresu IP ani nazwy przeglądarki | Przy pierwszej wizycie | 120 minut bezczynności | Niepotrzebna — niezbędne do działania `[CONFIRM]` |
+| `uni_consent` | Zapamiętuje Twoją decyzję w sprawie analityki | Po wyborze w panelu cookies | 12 miesięcy | Niepotrzebna |
+| `uni_city` | Otwiera mapę na mieście wybranym przez Ciebie ostatnio | Dopiero po wyborze miasta na mapie | 12 miesięcy, znika po wyczyszczeniu wyboru | Niepotrzebna `[CONFIRM]` |
+| `uni_no_count` | Twoje wizyty nie zwiększają statystyk lokali | Gdy klikniesz „Nie licz moich wizyt” | 12 miesięcy | Niepotrzebna |
+| `ph_…_posthog` (cookie i localStorage) | Losowy identyfikator przeglądarki dla analityki PostHog | Tylko po Twojej zgodzie | Do 12 miesięcy | **Wymagana** |
 
-Users may have rights to access, correct, delete, restrict, object to processing, transfer their data, and withdraw consent where processing is based on consent.
+Przed Twoją zgodą skrypt PostHog nie jest ładowany i nic nie jest do niego wysyłane. Zgodę możesz wycofać w każdej chwili przez „Ustawienia cookies” w stopce strony. Usuwamy wtedy z Twojej przeglądarki wszystko, co zapisał PostHog.
 
-TODO: Add contact path and expected response process.
+## 6. Jak długo przechowujemy dane
 
-## Complaints
+Po upływie tych terminów usuwamy dane osobowe, a zostaje wyłącznie zapis bez nich (np. że wiadomość wpłynęła).
 
-Users may lodge a complaint with the Polish supervisory authority.
+| Dane | Okres |
+|---|---|
+| Adres e-mail i treść wiadomości z formularza kontaktowego | 12 miesięcy od jej obsłużenia, a jeśli nie została obsłużona — od jej otrzymania |
+| Adres e-mail i uwaga ze zgłoszenia nieaktualnych danych | 12 miesięcy od zamknięcia zgłoszenia, a jeśli nie zostało zamknięte — od jego otrzymania |
+| Korespondencja w skrzynce kontakt@ | 12 miesięcy od ostatniej wiadomości w wątku `[CONFIRM: uwaga 4]` |
+| Żądanie usunięcia profilu lokalu | Dane osoby zgłaszającej usuwamy po wykonaniu żądania; po odmowie — 12 miesięcy od niej |
+| Logi serwera | 30 dni |
+| Dane w PostHog | 30 dni; identyfikator w Twojej przeglądarce — do 12 miesięcy albo do wycofania zgody |
+| Kopie zapasowe | Najwyżej około 5 tygodni (7 dziennych i 4 tygodniowe). Dane usunięte z Serwisu znikają z kopii, gdy te są zastępowane nowszymi |
+| Plik karty menu | Tylko dopóki jest aktualny; usuwamy go, gdy zastąpi go nowszy, gdy lokal zostanie odrzucony albo poprosi o usunięcie |
+| Publiczne dane lokalu | Dopóki lokal jest w Serwisie |
+| Anonimowe statystyki | Bezterminowo — nie identyfikują nikogo |
 
-TODO: Add final wording and current authority contact details after legal review.
+## 7. Twoje prawa
 
-## Changes
+Masz prawo do dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przeniesienia. Możesz też wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie. Zgodę na analitykę możesz wycofać w każdej chwili; nie zmienia to zgodności z prawem tego, co działo się przed wycofaniem.
 
-TODO: Describe how users will be informed about material changes.
+Napisz na **kontakt@undernoinfluence.pl**. Odpowiadamy bez zbędnej zwłoki, najpóźniej w ciągu miesiąca.
+
+Właściciel lokalu może zgłosić żądanie usunięcia profilu lokalu i powiązanych danych e-mailem na ten sam adres. Usuwamy wtedy profil lokalu, jego dane kontaktowe, powiązane zgłoszenia, zdarzenia statystyczne dotyczące lokalu i pliki karty menu. Zostaje wyłącznie zapis, że żądanie wykonano, bez danych lokalu i danych kontaktowych.
+
+Masz też prawo złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).
+
+## 8. Przekazywanie danych poza Europejski Obszar Gospodarczy
+
+Anthropic, który odczytuje pliki kart menu, przetwarza je w USA. Podstawą przekazania są standardowe klauzule umowne zatwierdzone przez Komisję Europejską, zawarte w umowie powierzenia Anthropic `[CONFIRM: uwaga 7]`. Nie przekazujemy mu danych osób odwiedzających Serwis — wyłącznie treść kart, które lokale same publikują.
+
+Pozostałe dane przechowujemy w Unii Europejskiej `[CONFIRM: PostHog]`.
+
+## 9. Bezpieczeństwo
+
+- Połączenie z Serwisem jest szyfrowane (HTTPS).
+- Sesje po stronie serwera są szyfrowane i nie zawierają adresu IP.
+- Kopie zapasowe są szyfrowane (AES-256) przed wysłaniem.
+- Panel administracyjny nie jest dostępny z publicznego internetu.
+- Dane osobowe usuwamy automatycznie po upływie terminów z punktu 6.
+
+Żaden system nie jest całkowicie bezpieczny. Jeśli dojdzie do naruszenia, które może Ci zagrozić, poinformujemy Cię o tym.
+
+## 10. Dzieci
+
+Serwis nie jest skierowany do osób poniżej 16 lat. Nie pytamy o wiek i go nie sprawdzamy, bo do przeglądania Serwisu nie potrzeba żadnych danych. Jeśli masz mniej niż 16 lat, nie włączaj analityki w ustawieniach cookies — zgodę może za Ciebie wyrazić rodzic lub opiekun. Jeśli jesteś rodzicem i uważasz, że Twoje dziecko przesłało nam swoje dane, napisz do nas — usuniemy je.
+
+## 11. Zmiany polityki
+
+Gdy zmienimy sposób przetwarzania danych, zaktualizujemy tę politykę i datę poniżej. Zmiana obowiązuje od opublikowania nowej wersji.
+
+Obowiązuje od: `[CONFIRM: data wdrożenia]`
+
+---
+
+## Review notes (English)
+
+**1. The controller's name — required.** GDPR Art. 13(1)(a) requires "the identity and the contact details of the controller"; for a person acting on their own account, the identity is their name, so leaving it out is not an option while you are the controller. A home address is a separate question. Art. 13 is satisfied by a working contact channel, and the e-mail already is one. The Polish e-services act (UŚUDE, Art. 5 ust. 2) asks a *usługodawca* for name, place of residence and address, but its definition (Art. 2 pkt 6) covers only someone providing the service "prowadząc, chociażby ubocznie, działalność zarobkową lub zawodową". Whether V1, with no revenue, already counts is the reviewer's call. The way to avoid a home address on a public page is a correspondence address (a P.O. box or a virtual office), or a registered business later, when its address replaces yours. Your name is already on the live page and in the terms.
+
+**2. Scope.** Poland only, as decided 18.12. An expansion to other EU countries reopens punkt 8 (transfers), punkt 10 (the age differs by country) and the complaint authority.
+
+**3. Children — the proposal and why.** Poland never used the Art. 8 option to lower the age of digital consent, so it is 16, and the planned 15-year limit for social-media accounts does not touch this. Art. 8 applies only where consent is the basis for an information society service offered directly to a child. Here that is one thing, PostHog, so the section targets exactly that. No age check is proposed: a site with no accounts would have to collect data to verify age, which defeats minimisation, and Art. 8(2) asks for reasonable efforts "taking into consideration available technology". The risk here is low: a pseudonymous identifier, 30 days, analytics off by default. The section says the site is not aimed at under-16s, tells under-16s not to switch analytics on, and gives parents a deletion route. It mentions no drinks of any kind.
+
+**4. The mailbox's retention — a proposal.** No law sets a period for support e-mail, and published schedules range from 4 months to 2 years. The common figure for contact-form mail is 12 months. The proposal is to match the app: delete a thread 12 months after its last message, by hand, on the first of each quarter (the mailbox has no rule the app can run). Say no and the row comes out of the table.
+
+**5. PostHog.** 30 days confirmed by Paweł 18.12. Still open: which PostHog entity is the contracting party, whether its DPA is accepted, and whether "Discard client IP data" is on. If it is on, punkt 3 can say the IP is not stored.
+
+**6. Outside the repository.**
+- **OVH** hosts the domain's DNS and mail (MX `mx1–3.mail.ovh.net`), so OVH is the mailbox provider for both the replies and the correspondence. It is named in punkt 4.
+- **The home server** matters only if it ever holds a copy of production data. If it does, it is another place the personal data lives, outside the backups' encryption and rotation, and every period in punkt 6 has to hold there too. It is not a recipient (it is yours), so it does not go in the policy, but it goes in the ROPA's security measures and the breach runbook. The simple rule is to give the home server a production copy only with `contact_messages`, `venue_inaccuracy_reports` and `venue_erasure_requests` emptied.
+- **Spreadsheets** — the admin panel has no exporters, so only something you copy by hand reaches one. Venue data is not personal; e-mail addresses are. A sheet with addresses is a copy the anonymisation never reaches, and a Google Sheet would add Google as a recipient. The rule: no personal data in spreadsheets, or delete the sheet within the same 12 months.
+
+**7. Why Anthropic's DPA matters.** Menu files can carry a manager's phone or a sole trader's name, so Anthropic processes personal data on your behalf. That requires an Art. 28 contract, and sending it to the US requires a Chapter V safeguard. Anthropic's DPA, with the SCCs, is part of its Commercial Terms and was accepted with them, so the contract exists. Reading it settles what punkt 8 may say: which SCC module, whether Anthropic also relies on the EU-US Data Privacy Framework, how long API inputs are kept, and its subprocessors. Without that, punkt 8 states a safeguard nobody has checked. It is a one-hour read, not a blocker to the sourcing work.
+
+**8. Device storage.** The live page cites Art. 5(3) of Directive 2002/58/EC. In Poland that is now implemented by the Prawo komunikacji elektronicznej (in force since 10.11.2024). Which cookie counts as strictly necessary is the reviewer's decision, `uni_city` especially.
+
+## Open items
+
+| # | Item | Where |
+|---|---|---|
+| 1 | Correspondence address, or a decision that the e-mail is enough | §1 |
+| 2 | Legal basis for answering messages (f) and for erasure requests (c) | §3 |
+| 3 | Mailbox region at OVH | §4 |
+| 4 | PostHog: entity, DPA, IP setting, EU-only storage | §4, §8 |
+| 5 | Every processor's DPA accepted: OVH, Scaleway, PostHog, Anthropic | §4 |
+| 6 | Session and `uni_city` cookies as strictly necessary | §5 |
+| 7 | Mailbox retention of 12 months, and the quarterly deletion | §6 |
+| 8 | Anthropic's SCC module and DPF, after reading its DPA | §8 |
+| 9 | Effective date | §11 |

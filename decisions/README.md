@@ -58,6 +58,7 @@ Adopted 2026-09-16.
 
 | File | Decision | Status |
 |---|---|---|
+| [[decisions/product/the-v1-privacy-policy-is-polish-and-for-visitors-only]] | V1 policy in Polish, Poland only, no owner section, written from the code; PostHog 30 days; open points stay [CONFIRM] | Decided 18.12; page rewritten, not deployed |
 | [[decisions/product/the-offer-history-keeps-what-a-drink-was]] | The history keeps a product's name and category from that day, every confirmation, and a removal from each venue when a product is deleted | Decided and built 17.12, not deployed |
 | [[decisions/product/demand-is-counted-once-when-it-is-chosen]] | A category or filter is counted once, when chosen or arrived with; unticking is not recorded; every list event keeps all filters and the venues shown; demand by city, not district | Decided and built 17.12, not deployed |
 | [[decisions/product/a-search-belongs-to-the-city-its-map-shows]] | With no city chosen, the city on the visitor's map, marked as such; never the default city | Decided and built 17.12, not deployed |
